@@ -42,6 +42,8 @@ faqs:
     answer: "Usually, yes. New builds typically ship with a single wire shelf and rod, so most requests are straightforward reach-in upgrades right after closing, before the first round of moving boxes gets unpacked. In established Katy neighborhoods, closet requests are more often a resale refresh — replacing a dated or worn system before the home goes on the market."
   - question: "Do you install closet and pantry systems in Fulshear and Cypress, or just Katy?"
     answer: "Yes to both, along with Richmond. We install reach-in, pantry, and mudroom systems throughout Katy communities like Sunterra and Tamarron, in Fulshear, Cypress, and Richmond."
+  - question: "Can you take out the builder wire shelving in our new home and patch the wall before the new system goes in?"
+    answer: "Yes. New homes in communities like Sunterra and Tamarron usually come with one wire shelf and rod held by plastic anchors and clips. Those come out, the anchor holes are filled and touched up, and the new system is fastened into the studs. If the old shelving pulled chunks out of the drywall, that patch is quoted with the closet so the wall is finished before shelves cover it."
 ---
 
 Builder-basic wire shelving works fine for a season, but most closets outgrow it fast. Elevate Your Space installs reach-in closet systems, pantry and linen shelving, and mudroom organization for homes in Katy and Fulshear — wire, laminate, or wood, sized to the actual space instead of forced to fit a stock kit.
@@ -56,6 +58,44 @@ Builder-basic wire shelving works fine for a season, but most closets outgrow it
 ## What we install
 
 Wire and wood reach-in systems, pantry and linen-closet shelving, and mudroom or entry organization built around how you actually store things. We can install a kit you've already purchased, or plan a custom-fit layout when a closet has odd angles, a low header, or storage needs a boxed kit won't solve. Everything is anchored into studs wherever possible, with rated hardware sized to the material and expected load — not drywall alone holding up a loaded shelf.
+
+## Wire, laminate or wood: which one fits
+
+**Wire shelving** is the lightest and least expensive. Air moves through it, which helps in a pantry or linen closet. The downsides are the ridges it leaves in folded clothes and small items that tip through the gaps. Upgraded wire systems with adjustable standards are a real step up from a single fixed builder shelf.
+
+**Laminate or melamine** is the boxed-system look: flat panels, adjustable shelves, drawers and hanging sections. It is clean, easy to wipe, and comes in colors beyond white.
+
+**Painted wood** is built in the closet and scribed to the walls, so it fits an out-of-square corner, a sloped ceiling or an under-stair space that a box will not. It costs more in labor and reads as part of the house. The [curved under-stair shelving](/our-work/understair-curved-shelving/) is that kind of build, where the fit is the whole job.
+
+If you already have a layout from a closet design company, send it. We can quote building that layout, and tell you where it does or does not fit the actual walls.
+
+## Closet jobs, smallest to largest
+
+- **A reach-in upgrade.** The builder shelf and rod come out, and a system with double hanging, shelves and sometimes a drawer stack goes in. The most common request in new homes.
+- **Installing a kit you bought.** The kit is planned around your measurements, assembled, leveled and fastened to the studs.
+- **Pantry and linen closets.** Shelves at heights that suit what you store, with deeper shelves low and shallower shelves at eye level.
+- **Mudroom and entry storage.** Hooks, cubbies and a bench where bags and shoes land. When it becomes a built-in bench and lockers, it moves into [custom carpentry](/services/custom-carpentry/).
+- **A walk-in closet built wall by wall.** Each wall is planned on its own: hanging sections, shelf towers, drawer stacks, shoe shelves and corners.
+
+A closet project is also the natural time to replace a hinged closet door that blocks the shelves, or the floor inside the closet. See [door repair and installation](/services/door-repair-installation/) and [interior finish work and flooring](/services/flooring-and-decor/).
+
+## What changes the price
+
+- **Length of wall.** Closet systems are sized by the linear feet of wall they cover, and a walk-in has several walls.
+- **What goes on the wall.** Rods and shelves are the simplest pieces. Drawers, doors and shoe shelves add material and assembly.
+- **Material.** Wire, laminate and painted wood sit at very different points.
+- **Ceiling height.** A tall closet can take a third row of shelving, and work near the ceiling takes longer.
+- **Removing the old system.** Builder wire shelving leaves anchor holes behind; patching them is part of a clean result, and larger damage goes to [drywall repair](/services/drywall-repair/).
+- **Hardware.** If you want a specific pull or knob finish, you can choose and supply it and we install it.
+
+## What to send for an accurate estimate
+
+- A photo of each wall of the closet taken straight on, plus one from the doorway
+- The width of each wall, the depth of the closet and the ceiling height
+- The width of the door opening
+- What you need to store: long hanging, double hanging, folded clothes, shoes, pantry goods
+- The kit listing, or any layout or inspiration image you like
+- The address of the house
 
 ## Closet work around Katy and Fulshear
 

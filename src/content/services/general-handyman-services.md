@@ -34,6 +34,14 @@ faqs:
     answer: "We handle light fixture swaps and minor tasks. Licensed trade support is coordinated when required."
   - question: "Is there a minimum charge?"
     answer: "Contact us with your list for a clear estimate based on your specific projects."
+  - question: "Should I book a To-Do List Visit or ask for a quote?"
+    answer: "Book a To-Do List Visit when the list is all small, defined items, such as hanging things, assembling furniture, adjusting doors and patching a few holes, and you are happy for us to work through it in your priority order for the time you reserve. Ask for a quote when one item is large, when you want a fixed price per item, or when you are not sure what an item involves."
+  - question: "We are getting a Katy house ready to list. Can you work through the agent's punch list?"
+    answer: "Yes. Pre-sale lists are a regular request in established Katy neighborhoods such as Cinco Ranch: touch-up patches, sticking doors, loose hardware, caulk, a fixture that does not match. Send the list your agent or inspector gave you, with photos, and the date the photos or showings start, so we can tell you what fits one visit and what to do first."
+  - question: "Our new build is still covered by the builder. Should we send you those items?"
+    answer: "Send the builder anything their coverage includes first, since they are responsible for fixing their own defects. What we do for new-build owners is everything the builder does not: TV mounts, curtains, shelves, furniture, extra hardware and the changes that make the house yours. If you are unsure which side an item falls on, check the builder's closing paperwork before booking."
+  - question: "What if an item turns out bigger than it looked?"
+    answer: "We stop and tell you before going further. Opening a wall or pulling a fixture sometimes shows a problem nobody could see in a photo. You then choose: approve the extra work, leave that item for a separate estimate, or skip it. On a To-Do List Visit, extra time beyond what you booked happens only with your approval."
 ---
 General handyman work is the backbone of Elevate Your Space — the punch lists, small repairs, and multi-item visits that keep a home working without calling five different trades. If you have been putting off a list of “little things,” this is the service designed for busy homeowners who want one coordinated visit instead of a month of unfinished chores.
 
@@ -48,6 +56,48 @@ General handyman work is the backbone of Elevate Your Space — the punch lists,
 ## What a punch-list visit can include
 
 Drywall patches, door adjustments, hardware installs, fixture swaps, furniture assembly, garage storage, picture hanging, caulk touch-ups, and other items that fit a skilled handyman visit. We scope the whole list up front so you know what belongs in one appointment versus what needs a specialist. When the list is mostly small repairs, many homeowners prefer our [Handyman To-Do List Visit](/services/handyman-to-do-list/) for a reserved time block; larger or mixed scopes stay on a custom free estimate. Exterior items — a dragging gate, rotted fence posts, soft deck boards, trim rot where wood meets brick — belong with [outdoor carpentry](/services/outdoor-carpentry/).
+
+## Two ways to book a list
+
+There are two ways to hand us a list, and the right one depends on what is on it.
+
+**A reserved time block.** The [Handyman To-Do List Visit](/services/handyman-to-do-list/) reserves a handyman for a block of one, two, three or more hours, and the work goes in the order you list it. It suits a list of small, defined items where you would rather pay for time than wait on an itemized quote. The time reserves labor; it does not promise every item gets finished, which is why the order matters. Materials are extra unless we include them, and anything you are supplying should be in the house before the visit. Current visit pricing is on the [pricing page](/pricing/).
+
+**An itemized estimate.** For a longer list, a list with one big item on it, or a list where you want to know the price of each item before deciding, send it for a free estimate. Each item gets its own line, so you can say yes to some and leave others. When one item is much larger than the rest, such as a bathroom vanity in a list of patches, it gets its own line and usually its own conversation, and we will say so if a lighter option would do the job.
+
+## How to write a list we can price accurately
+
+The more specific each line, the fewer surprises on the day. For each item:
+
+- **What and where.** "Upstairs hall bath: towel bar pulled out of the wall" beats "fix bathroom".
+- **A photo.** One clear photo per item, taken close enough to see the problem and far enough back to see where it is.
+- **Counts.** How many pictures, how many doors, how many holes.
+- **What you already have.** If you bought the light fixture, the shelf or the hardware, say so and include the product link.
+- **What matters most.** Put the items in priority order. If time runs short, the top of the list gets done.
+
+## What makes a list take longer
+
+Not every line on a list is the same size. Hanging a picture or swapping a cabinet pull is quick once the tools are out. Anything that needs diagnosis, such as a door that will not latch or a drawer that keeps dropping off its slides, takes longer, because the cause has to be found before the fix. Items that need a part nobody has yet add a supply run. A list of ten quick items can take less time than three items that each need a diagnosis and a part. That is why photos matter: they let us size each item before the visit instead of on it.
+
+## What stays off a handyman list
+
+A handyman list covers the small repairs and installs that keep a house working. Some work is beyond it, and we will say so at the estimate rather than on the day:
+
+- New circuits, panel work and new in-wall wiring, which licensed electricians perform; see [electrical services](/services/electrical-services/) for how we coordinate it
+- Gas lines
+- Major plumbing, work that needs a permit, and structural repairs
+- Extensive water damage, or a problem whose cause is hidden inside a wall
+- Large renovations and multi-day projects, which go to a custom estimate
+
+## Lists we see around Katy and Fulshear
+
+- **Move-in lists in new builds.** In communities like [Sunterra](/service-areas/katy/sunterra-handyman/), [Tamarron](/service-areas/katy/tamarron-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/), the list is mostly additions: TV mounts, curtains, shelves, furniture and hardware. Defects the builder covers go to the builder first.
+- **Pre-sale lists.** In established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes, built anywhere from 1991 to 2015, the list is wear: patches, touch-ups, sticking doors, loose hardware and caulk, usually with a listing date attached.
+- **Active-adult homes.** In 55+ neighborhoods such as Heritage Grand in Cinco Ranch, Bonterra in Cross Creek Ranch and Lagos at Aliana, the request is usually for organized, scoped visits with minimal disruption: fixture updates, shelving and hardware refreshes.
+
+## When one job deserves its own page
+
+If your list is really one job, the specific service page will tell you more than this one: [TV mounting](/services/tv-mounting/), [furniture assembly](/services/furniture-assembly/), [picture hanging and floating shelves](/services/picture-hanging-floating-shelves/), [curtain installation](/services/curtain-installation/), [drywall repair](/services/drywall-repair/), [door repair and installation](/services/door-repair-installation/) and [ceiling fan installation](/services/ceiling-fan-installation/).
 
 ## How we keep visits efficient
 
