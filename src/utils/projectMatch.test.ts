@@ -36,6 +36,16 @@ assert.deepEqual(serviceProjectTags['painting'], ['accent-wall', 'cabinet-painti
   ]);
 }
 
+// Among tag matches, the page's first-listed tag leads: a TV-mounting job
+// comes before a media wall on the TV mounting page, whatever the input order.
+{
+  const input = [p('media-wall-job', ['media-wall']), p('tv-job', ['tv-mounting'])];
+  assert.deepEqual(slugs(matchProjectsForService('tv-mounting', input)), [
+    'tv-job',
+    'media-wall-job',
+  ]);
+}
+
 // A project matching both by serviceUrl and by tag appears once.
 {
   const input = [p('both', ['tile'], '/services/tile-installation/'), p('tag', ['tile'])];

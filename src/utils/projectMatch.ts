@@ -23,7 +23,11 @@ export const serviceProjectTags: Record<string, string[]> = {
   painting: ['accent-wall', 'cabinet-painting'],
 };
 
-/** Projects whose `serviceUrl` is the page come first, then projects with a mapped tag. */
+/**
+ * Projects whose `serviceUrl` is the page come first, then projects with a
+ * mapped tag. Among tag matches the page's first-listed tag leads (the list
+ * order in `serviceProjectTags` is closest match first); input order breaks ties.
+ */
 export function matchProjectsForService<T extends MatchableProject>(
   serviceSlug: string,
   projects: readonly T[],
@@ -31,10 +35,16 @@ export function matchProjectsForService<T extends MatchableProject>(
 ): T[] {
   const url = `/services/${serviceSlug}/`;
   const tags = serviceProjectTags[serviceSlug] ?? [];
+  const tagRank = (p: T): number => {
+    const ranks = p.data.tags.map((t) => tags.indexOf(t)).filter((i) => i >= 0);
+    return ranks.length > 0 ? Math.min(...ranks) : -1;
+  };
   const byUrl = projects.filter((p) => p.data.serviceUrl === url);
-  const byTag = projects.filter(
-    (p) => p.data.serviceUrl !== url && p.data.tags.some((t) => tags.includes(t)),
-  );
+  const byTag = projects
+    .filter((p) => p.data.serviceUrl !== url && tagRank(p) >= 0)
+    .map((p, index) => ({ p, index, rank: tagRank(p) }))
+    .sort((a, b) => a.rank - b.rank || a.index - b.index)
+    .map((x) => x.p);
   return [...byUrl, ...byTag].slice(0, limit);
 }
 
