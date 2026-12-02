@@ -37,7 +37,7 @@ faqs:
   - question: "Should I book before my furniture is delivered?"
     answer: "Book once the boxes are in the house, or when you have a firm delivery date. Assembly is planned around the piece count, and a visit set up for six pieces does not go well when two are still on a truck. If you are booking a To-Do List Visit, everything you want assembled should be on site before the visit, ideally in or near the room where it will live."
   - question: "What happens if a part is missing or damaged?"
-    answer: "We document it: a photo of the missing or damaged part, the box label and the part number from the instructions, so you can request a replacement from the retailer without guessing. The rest of the list keeps going. When the part arrives, finishing that piece is usually a much shorter job than the original build."
+    answer: "Tell us as soon as you spot it, or we will flag it during the build. A photo of the part, the box label and the part number from the instructions is what the retailer needs to send a replacement without guessing. The rest of the list keeps going. When the part arrives, finishing that piece is usually a much shorter job than the original build."
   - question: "Can you mount a floating TV console or wall shelf after assembling it?"
     answer: "Yes. Floating consoles and wall-hung units are assembled first and then mounted to studs, which makes them part assembly and part mounting. Send the product link and a photo of the wall with its outlets and cable plates, because the TV height and any plates on the wall decide where the console can go."
   - question: "We just closed on a new build in Jordan Ranch. Can you do assembly along with TV mounting and curtains?"

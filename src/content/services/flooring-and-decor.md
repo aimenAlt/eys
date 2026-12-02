@@ -60,7 +60,7 @@ Flooring-adjacent finish work, décor mounting, accent walls, board-and-batten d
 
 ## Flooring: what we take on and what we hand off
 
-The flooring work we take on is floating vinyl plank and click-lock laminate, room by room:
+Most of the flooring work we take on is floating vinyl plank and click-lock laminate, room by room:
 
 - **Remove and replace.** The old floor comes up and leaves the house, baseboards come off, underlayment goes down where the product calls for it, the new planks go in, and baseboards go back with shoe molding or quarter round over the edge gap.
 - **Single rooms and small floors.** A bedroom, a closet, a laundry room or an office, including a closet floor done alongside a closet door change.
