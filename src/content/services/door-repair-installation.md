@@ -40,6 +40,10 @@ faqs:
     answer: "Two things move door frames in this area: humidity swelling the wood itself, and expansive clay soil under the slab shifting slightly through wet and dry cycles. Neither one means the door or a past repair was done wrong — it's normal movement for this climate. If a door keeps drifting back out of alignment on roughly the same schedule, mention that when you contact us so we can look at the frame, not just the door."
   - question: "Do you handle door repair in Fulshear and Cypress, or just Katy?"
     answer: "Yes to both, along with Richmond. We repair and install doors throughout Katy, Fulshear communities like Tamarron and Jordan Ranch, Cypress neighborhoods including Bridgeland, and Richmond communities such as Veranda."
+  - question: "My front door sits in a brick opening. Can a new pre-hung door go in without touching the brick?"
+    answer: "Usually, yes, as long as the new unit is the same size as the old one. The old frame comes out, the new pre-hung door is set and shimmed in the existing opening, and it is sealed and trimmed to the brick. A door of a different size means changing the masonry opening, which is a different and larger job. Send photos from inside and outside, and the old door's width, before you order."
+  - question: "Do I need HOA approval to replace my front door?"
+    answer: "It depends on your community, and many master-planned neighborhoods around Katy and Fulshear do review exterior changes such as front doors and door colors. Check your HOA's guidelines or ask for approval before you buy the door. Interior doors and repairs that leave the outside looking the same are not usually part of that review."
 ---
 
 Doors take daily abuse — humidity, settling slabs, kids, pets, and years of open-and-close cycles. Elevate Your Space repairs, aligns, and installs doors across Katy, Fulshear and nearby cities so they close cleanly, latch securely, and look finished against your trim. If you need a handyman for sticky interior doors, misaligned hardware, or a new pre-hung swap, this is practical repair work that immediately improves how the house feels.
@@ -59,9 +63,74 @@ Interior doors, closet doors, hardware refreshes, strike-plate adjustments, hing
 
 On a typical visit we diagnose swing and latch issues, adjust or re-hang as needed, install new pre-hung units when you have purchased replacements, and test operation before we leave. Photos from both sides of the door, plus notes about sticking or hardware problems, help us prepare the right tools and hardware ahead of time.
 
+## Door jobs, simplest first
+
+**A door that sticks or will not latch.** This is usually the smallest job on the list. Hinge screws loosen, the door sags toward the latch side, and it starts rubbing the jamb or missing the strike. Driving longer screws through the hinge into the framing behind the jamb pulls it back, and moving the strike plate a fraction finishes the job. A door that rubs along its whole edge has usually swollen; it comes off, gets planed, and the cut edge is sealed so it does not take on moisture again.
+
+**A new slab in the existing frame.** When the frame is square and sound, you can replace only the door. A new slab arrives blank: no hinge mortises and no hole for the knob. It has to be marked from the old door, trimmed to the opening, mortised and bored. In an older frame that has moved out of square, a pre-hung unit is often the better buy.
+
+**A pre-hung door.** Door and frame come as one unit. The old door and jamb come out, the new unit is set plumb and square in the opening, shimmed and fastened, and the casing goes back on both sides. You can buy the door yourself and have us install it.
+
+**Closet and pantry doors.** Bifold and sliding doors that come off their track, hinged closet doors that drag on new flooring, and doors that swing into a shelf or a light switch. Turning a hinged closet door into a pocket door is possible, but it is a bigger job than it sounds: the wall beside the opening has to be opened for the pocket frame, then closed, textured and painted on both sides. If a switch sits where the pocket needs to go, licensed electricians perform the work of moving it.
+
+**Hardware and weatherstripping.** Knobs, levers, deadbolts, hinges and door stops, plus worn weatherstripping replaced. On an exterior door, daylight under the door is usually the bottom sweep as much as the threshold, so we look at both.
+
+**Trim and casing.** A replaced door often needs its casing taken off and put back, or replaced to match the rest of the house. That finish carpentry decides whether the swap looks original or patched. The [navy office built-ins and French doors](/our-work/navy-office-builtins/) project shows how much of a doorway is in the casing.
+
+**Rotted jambs.** Water sits where an exterior jamb meets the threshold, and that is where rot starts. A rotted foot can often be cut out and patched with new wood. A frame that is soft further up gets replaced.
+
+## Exterior doors
+
+Front and back doors are assessed case by case, because the opening decides the job. A front door set in brick has to fit the masonry opening that is already there, so the size of the new unit is not negotiable.
+
+Before you buy a pre-hung exterior door, check four things against the old one:
+
+- The width and height
+- Which way it swings, in or out
+- Which side the hinges are on
+- The jamb depth, so the new frame sits flush with the inside wall
+
+If you plan to reuse your handleset, check that the new door's bore holes and spacing match it. Send photos of the door from inside and outside before you order, and we will tell you what to look for on the label.
+
+In a master-planned community, a new front door style or color may need HOA approval. Check that before ordering, not after the door arrives.
+
 ## Local examples
 
 Gulf Coast humidity is tough on wood doors in [Cinco Ranch](/service-areas/katy/) and older Cypress neighborhoods — swings in moisture make wood doors expand and contract, while the expansive clay soils common across West Houston shift with rainfall and shrink in dry spells, gradually moving door frames just enough to throw off a latch or reveal. New production homes around Tamarron and [Jordan Ranch](/service-areas/fulshear/) more often need hardware and alignment tweaks after settling into daily use. [Veranda](/service-areas/richmond/) and similar Richmond communities often pair door work with outdoor living upgrades — fans, patio furniture assembly, and porch-facing finishes. In [Bridgeland](/service-areas/cypress/) and Towne Lake, French doors and interior upgrades show up frequently when families refresh a main living space.
+
+## Repair or replace?
+
+Repair makes sense when the door itself is solid and the frame is square. Sagging hinges, a latch that misses, a swollen edge and worn weatherstripping are all repairs, and replacing the door would not fix any of them on its own.
+
+Replacement makes sense when:
+
+- A hollow-core door has a hole punched through it or a crushed face. The face is a thin skin over a cardboard honeycomb, and patches show.
+- The frame is racked, split or soft with rot, so no amount of adjustment keeps the door closing cleanly.
+- You want a different door: a solid-core slab blocks far more sound than a hollow-core one, and a new style changes the room.
+
+If the same door keeps drifting out of alignment with the seasons, that points to the frame moving, not the door. Tell us the pattern and we look at the frame first.
+
+## What changes the price
+
+- **Adjustment or replacement.** Tightening hinges and moving a strike is a short task. Hanging a new door is a different job.
+- **Slab or pre-hung.** Fitting a blank slab to an old frame takes more hand work than setting a pre-hung unit, even though the slab costs less to buy.
+- **Frame condition.** An out-of-square opening, a split jamb or rot at the foot all add time before the door goes in.
+- **Interior or exterior.** Exterior doors are heavier and have thresholds, sweeps, weatherstripping and locks to deal with.
+- **Casing and paint.** Reusing the existing casing is less work than new casing, and a new door may need painting to match.
+- **How many doors.** Several doors handled in one visit share the setup and the trip.
+- **Who supplies the door, and haul-away.** If you buy the door, the install labor still counts. Removing the old door and frame from the house is part of the scope.
+
+A sticking door or a loose latch is often one line on a longer list. Door adjustments, minor hardware repairs and weatherstripping fit a [Handyman To-Do List Visit](/services/handyman-to-do-list/); the published visit prices are on the [pricing page](/pricing/).
+
+## What to send for an accurate estimate
+
+- A photo of the door from each side, closed, plus one with it open
+- Close-ups of the hinges, the latch and the strike plate
+- For a sticking door, where it rubs; for light under a door, a photo from inside with the door shut
+- The door width, and the height if it is not standard
+- If you bought the door already, the product listing or label
+- Anything close to the opening, such as a light switch or a wall return
+- The address of the house
 
 ## Free estimate and related pages
 
