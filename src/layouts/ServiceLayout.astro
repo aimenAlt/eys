@@ -9,6 +9,8 @@ import ServiceProcess from '../components/services/ServiceProcess.astro';
 import ServiceFAQ from '../components/services/ServiceFAQ.astro';
 import ServiceAreaCrossLinks from '../components/services/ServiceAreaCrossLinks.astro';
 import LocalAreaCTA from '../components/areas/local/LocalAreaCTA.astro';
+import RelatedProjects from '../components/projects/RelatedProjects.astro';
+import { getProjectsForService } from '../data/projects';
 import InlineEstimateBand from '../components/common/InlineEstimateBand.astro';
 import { absoluteUrl, localityShort, resolveOgImage } from '../data/business';
 import { resolveServiceHero } from '../data/images';
@@ -38,6 +40,8 @@ const description =
 const heroSrc = resolveServiceHero(data.slug, data.heroImage);
 const ogImage = resolveOgImage(data.heroImage ?? heroSrc);
 const ogImageAlt = data.heroImageAlt;
+
+const relatedProjects = await getProjectsForService(data.slug, 3);
 
 const communityLinks = featuredCommunities.map((c) => ({
   title: c.data.title,
@@ -103,6 +107,11 @@ const schemaGraph = [
         </div>
       </div>
     </section>
+    <RelatedProjects
+      projects={relatedProjects}
+      headingId="related-projects"
+      title={`Recent Projects: ${data.title}`}
+    />
     <ServiceAreaCrossLinks communities={communityLinks} />
     <ServiceFAQ faqs={data.faqs} />
     <LocalAreaCTA locationName={localityShort('&')} />

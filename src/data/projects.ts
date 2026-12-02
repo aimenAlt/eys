@@ -7,6 +7,7 @@ import {
 import { jobberProjectEstimateFormUrl } from './business';
 import { mediaWallEstimateJobberUrl } from './mediaWalls';
 import { highCeilingJobberUrl, regularCeilingJobberUrl } from './curtainLanding';
+import { matchProjectsForArea, matchProjectsForService } from '../utils/projectMatch';
 
 export type ProjectEntry = CollectionEntry<'projects'>;
 
@@ -21,6 +22,16 @@ export function isProjectLive(entry: ProjectEntry): boolean {
 export async function getLiveProjects(): Promise<ProjectEntry[]> {
   const all = await getCollection('projects', isProjectLive);
   return sortProjects(all);
+}
+
+/** Live projects that match a service page (own service first, then tags). */
+export async function getProjectsForService(slug: string, limit = 3): Promise<ProjectEntry[]> {
+  return matchProjectsForService(slug, await getLiveProjects(), limit);
+}
+
+/** Live projects with a verified location on this area page path. */
+export async function getProjectsForArea(path: string, limit = 3): Promise<ProjectEntry[]> {
+  return matchProjectsForArea(path, await getLiveProjects(), limit);
 }
 
 export function sortProjects(entries: ProjectEntry[]): ProjectEntry[] {

@@ -4,7 +4,7 @@ slug: "tv-mounting"
 published: true
 seoTitle: "TV Mounting in Katy & Fulshear | EYS"
 metaDescription: "Request secure TV mounting, careful placement and visible-cable planning for living rooms, bedrooms and home offices across Katy and Fulshear."
-heroTitle: "Professional TV Mounting"
+heroTitle: "TV Mounting in Katy & Fulshear"
 summary: "Clean, secure TV mounting for living rooms, bedrooms, media rooms, and fireplace walls."
 heroImage: "/images/services/tv-mounting.jpg"
 heroImageAlt: "Living-room feature wall with marble-look tile and dark vertical wood-slat accents"

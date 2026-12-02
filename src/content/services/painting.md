@@ -4,7 +4,7 @@ slug: "painting"
 published: true
 seoTitle: "Interior Painting in Katy & Fulshear | Elevate Your Space"
 metaDescription: "Interior painting and accent walls in Katy and Fulshear. Clean, precise paint work with full protection of your floors and furniture."
-heroTitle: "Interior Painting & Accent Walls"
+heroTitle: "Interior Painting & Accent Walls in Katy & Fulshear"
 summary: "Accent walls, touch-ups, and interior painting with careful prep, clean lines, and full floor protection."
 heroImage: "/images/services/painting.jpg"
 heroImageAlt: "Bedroom accent wall with painted picture-frame molding and clean trim finish"

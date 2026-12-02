@@ -4,7 +4,7 @@ slug: "furniture-assembly"
 published: true
 seoTitle: "Furniture Assembly in Katy & Fulshear | Elevate Your Space"
 metaDescription: "Professional furniture assembly in Katy and Fulshear. Beds, desks, patio sets, and IKEA-style furniture assembled correctly."
-heroTitle: "Professional Furniture Assembly"
+heroTitle: "Furniture Assembly in Katy & Fulshear"
 summary: "Expert assembly of bedroom sets, office furniture, patio sets, and flat-pack furniture — structurally sound and done right."
 heroImage: "/images/services/furniture-assembly.jpg"
 heroImageAlt: "A hammer, screwdrivers, wooden dowels and screws resting on a printed furniture assembly instruction sheet"

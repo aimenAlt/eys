@@ -4,7 +4,7 @@ slug: "closet-shelving-organization"
 published: true
 seoTitle: "Closet Shelving & Home Organization | Katy & Fulshear | EYS"
 metaDescription: "Wire and wood closet shelving, reach-in systems, and pantry or mudroom organization installed in Katy and Fulshear. Free estimate before we schedule."
-heroTitle: "Closet Shelving & Home Organization"
+heroTitle: "Closet Shelving & Home Organization in Katy & Fulshear"
 summary: "Wire and wood shelving systems, reach-in closet upgrades, and pantry or mudroom organization installed to fit your space — not a one-size-fits-all kit."
 heroImage: "/images/services/closet-shelving-organization.jpg"
 heroImageAlt: "Custom white built-in shelves following a curved under-stairs space."
