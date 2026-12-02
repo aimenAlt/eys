@@ -113,7 +113,7 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     ],
   },
   'flooring-and-decor': {
-    name: 'Flooring & Decor',
+    name: 'Flooring, Trim & Molding',
     basis:
       'Flooring is labor with planks you supply; trim and molding are installed with material.',
     faqSubject: 'flooring and trim work',

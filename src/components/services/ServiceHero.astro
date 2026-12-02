@@ -3,6 +3,7 @@ import {
   jobberBathroomRemodelFormUrl,
   jobberKitchenRemodelFormUrl,
   jobberOnlineBookingUrl,
+  localityShort,
   site,
 } from '../../data/business';
 import SiteImage from '../ui/SiteImage.astro';
@@ -30,7 +31,9 @@ interface Props {
 }
 
 const { service } = Astro.props;
-const heading = service.heroTitle ?? service.title;
+// "Katy & Fulshear" never breaks across lines (design system copy rule).
+const localityPair = localityShort('&');
+const heading = (service.heroTitle ?? service.title).replace(localityPair, localityPair.replace(/ /g, '\u00a0'));
 const bookingUrl = jobberOnlineBookingUrl();
 const imageSrc = resolveServiceHero(service.slug, service.heroImage);
 /**

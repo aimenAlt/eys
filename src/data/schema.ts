@@ -244,7 +244,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: 'What can a handyman take on, and when do I need a contractor or a licensed trade?',
     answer:
-      'A handyman covers the repairs and installs that keep a house working: mounting, assembly, doors, trim, drywall patches, painting, carpentry and small fixture swaps. Some work is beyond that: new circuits and panel work, gas lines, major plumbing, structural repairs, work that needs a permit, and extensive water damage. We say so at the estimate rather than on the day. Large renovations and multi-day projects go to a custom estimate instead of a short visit.',
+      'A handyman covers the repairs and installs that keep a house working: mounting, assembly, doors, trim, drywall patches, painting, carpentry and small fixture swaps. Some work is beyond a handyman visit: gas lines, major plumbing, structural repairs, work that needs a permit, and extensive water damage. New circuits and panel work are performed by licensed electricians, which we coordinate as part of the job. We say so at the estimate rather than on the day. Large renovations and multi-day projects go to a custom estimate instead of a short visit.',
   },
   {
     question: 'How does your pricing work?',
@@ -264,7 +264,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: 'Do you do electrical and plumbing work?',
     answer:
-      'For electrical work, yes, as the company you call: fixtures and fans, outlets and switches, new circuits and panel work. Licensed electricians perform the electrical work; we scope it, quote it, and manage the schedule, so it stays one job with one point of contact. On the plumbing side, faucet and fixture swaps are part of our upgrade work, and we bring in licensed trade partners where the job requires it. Gas lines and major plumbing are outside handyman scope.',
+      'For electrical work, yes, as the company you call: fixtures and fans, outlets and switches, new circuits and panel work. Licensed electricians perform the electrical work; we scope it, quote it, and manage the schedule, so it stays one job with one point of contact. We are not a plumbing company: a faucet or fixture swap can be part of a larger upgrade, with licensed trade partners brought in where the job requires it. Gas lines and major plumbing are outside our scope.',
   },
   {
     question: 'We just moved into a new build. Can you handle the move-in list?',

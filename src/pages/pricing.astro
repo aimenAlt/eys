@@ -6,10 +6,11 @@ import ServiceTrustStrip from '../components/seo/ServiceTrustStrip.astro';
 import BreadcrumbNav from '../components/seo/BreadcrumbNav.astro';
 import CTASection from '../components/home/CTASection.astro';
 import BalancedGrid from '../components/ui/BalancedGrid.astro';
-import { absoluteUrl, areaServedDisplay, site } from '../data/business';
+import { absoluteUrl, areaServedDisplay, localityShort, site } from '../data/business';
 import { breadcrumbList, faqPage, webPage } from '../data/schema';
 import { contentMaxClass, contentPaddingClass } from '../data/layout';
 import { additionalTimeLabel, formatUsd, smallRepairPricing } from '../data/pricing/todoList';
+import { formatTypicalItem, typicalPrices } from '../data/pricing/typicalPrices';
 import { exclusions, includes } from '../data/smallRepairVisitContent';
 
 const services = await getCollection('services', ({ data }) => data.published === true);
@@ -20,9 +21,12 @@ const serviceLinks = services.map((entry) => ({
   href: `/services/${entry.data.slug}/`,
 }));
 
-const title = 'Handyman Pricing and Estimate Options | EYS';
+const title = `Handyman Prices in ${localityShort('&')} (2026) | EYS`;
 const description =
-  'Compare the Free Photo Estimate, Handyman To-Do List Visit and Custom Project Estimate, including current published visit pricing.';
+  `2026 prices for TV mounting, drywall repair, ceiling fans, doors, painting and tile in ${localityShort('and')}, plus visit pricing and free estimates.`;
+
+// The To-Do List Visit blocks have their own section on this page.
+const priceList = Object.entries(typicalPrices).filter(([slug]) => slug !== 'general-handyman-services');
 const canonical = absoluteUrl('/pricing/');
 
 const pricingFaqs = [
@@ -76,7 +80,7 @@ const schemaGraph = [
 
     <PageHero
       eyebrow="Estimate Options"
-      title="Pricing and Estimate Options"
+      title={`Handyman Prices in ${localityShort('&').replace(/ /g, '\u00a0')}`}
       description="Compare the Free Photo Estimate, Handyman To-Do List Visit, and Custom Project Estimate — including current published visit pricing."
       ctas={{ formLocation: 'pricing_hero_form', callLocation: 'pricing_hero_call' }}
       layout="immersive"
@@ -127,6 +131,33 @@ const schemaGraph = [
                 Travel within our service area: {areaServedDisplay()}
               </li>
             </ul>
+          </div>
+        </div>
+
+        <div class="mb-16" data-analytics-section="typical_prices">
+          <h2 id="typical-prices" class="eys-h2-sm text-eys-ink mb-4">Typical prices by job (2026)</h2>
+          <p class="text-neutral-600 leading-relaxed mb-8 max-w-3xl">
+            These are our standard prices for a typical job. Height, wall type, access and repairs move them, and your estimate is confirmed from photos. Each service page explains what changes the price.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {
+              priceList.map(([slug, entry]) => (
+                <div class="bg-brand-lightbg p-6 rounded-xl border border-neutral-200">
+                  <h3 class="font-bold text-brand-black mb-1">
+                    <a href={`/services/${slug}/`} class="hover:underline">{entry.name}</a>
+                  </h3>
+                  <p class="text-sm text-neutral-700 mb-4">{entry.basis}</p>
+                  <dl class="space-y-2 text-sm text-neutral-700">
+                    {entry.items.map((item) => (
+                      <div class="flex items-baseline justify-between gap-4">
+                        <dt>{item.label}</dt>
+                        <dd class="font-bold text-brand-black whitespace-nowrap">{formatTypicalItem(item)}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              ))
+            }
           </div>
         </div>
 
