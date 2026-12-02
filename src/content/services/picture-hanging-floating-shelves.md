@@ -2,7 +2,7 @@
 title: "Picture Hanging & Floating Shelves"
 slug: "picture-hanging-floating-shelves"
 published: true
-seoTitle: "Picture Hanging & Floating Shelves | Katy & Fulshear | EYS"
+seoTitle: "Picture Hanging & Floating Shelves in Katy & Fulshear"
 metaDescription: "Picture, mirror, and floating shelf hanging in Katy and Fulshear — level placement, secure anchoring, and a free estimate before we schedule."
 heroTitle: "Picture Hanging & Floating Shelves in Katy & Fulshear"
 summary: "Level, securely anchored picture, mirror, and floating shelf installation — the small detail work that makes a room feel finished."

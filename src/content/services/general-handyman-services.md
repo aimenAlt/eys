@@ -2,7 +2,7 @@
 title: "General Handyman Services"
 slug: "general-handyman-services"
 published: true
-seoTitle: "General Handyman Services | Katy & Fulshear | EYS"
+seoTitle: "General Handyman Services in Katy & Fulshear | EYS"
 metaDescription: "Bundled punch-list handyman service in Katy and Fulshear. Multiple repairs handled in one efficient visit."
 heroTitle: "General Handyman & Punch-List Services"
 summary: "Multiple small repairs and upgrades handled in one coordinated visit — the efficient choice for busy homeowners."

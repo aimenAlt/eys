@@ -4,7 +4,7 @@ slug: "tile-installation"
 published: true
 seoTitle: "Tile Installation — Backsplash, Shower & Floor Tile | Katy | EYS"
 metaDescription: "Finish tile work in Katy and Fulshear — kitchen backsplashes, shower and tub surrounds, floor tile, accent tile, and grout and caulk renewal."
-heroTitle: "Tile Installation — Backsplash, Surround, and Floor Tile"
+heroTitle: "Tile Installation in Katy & Fulshear"
 summary: "Finish tile work done properly: kitchen backsplashes, shower and tub surrounds, floor tile, accent walls, and grout and caulk renewal."
 heroImage: "/images/services/tile-installation.jpg"
 heroImageAlt: "Sage green kitchen peninsula with subway tile backsplash and quartz countertop."
