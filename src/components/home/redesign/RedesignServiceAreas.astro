@@ -27,6 +27,11 @@ const communities = [...communityLinks].sort((a, b) => {
   return byCity !== 0 ? byCity : a.title.localeCompare(b.title);
 });
 const last = cities.length - 1;
+// City names for the paragraph come from areaServed (in its order), with
+// non-breaking spaces so "West Houston" never splits across lines.
+const [katy, fulshear, cypress, richmond, westHouston, brookshire] = business.areaServed.map((name) =>
+  name.replace(/ /g, ' '),
+);
 ---
 
 <section class="eys-section bg-eys-white text-eys-ink" data-analytics-section="service_areas">
@@ -47,6 +52,9 @@ const last = cities.length - 1;
               );
             })
           }
+        </p>
+        <p class="eys-body mt-5">
+          {katy} is where we are based, and the work there splits two ways. Established neighborhoods need upkeep: drywall patches, trim, sticking doors and pre-sale punch lists. Newer master-planned communities need move-in work: TV mounts, curtains, shelves, cabinet hardware and garage storage. {fulshear} is mostly new construction, so the list is usually additions once the builder hands over the keys. {cypress} and {richmond} mix older subdivisions with new communities, and the scope shifts to match. In {westHouston}, busy households often bundle several items into one visit. Around {brookshire}, it is both: move-in lists in new subdivisions and repairs on older streets.
         </p>
       </div>
       <ul class="mt-6 flex flex-wrap gap-2.5 lg:mt-2">
