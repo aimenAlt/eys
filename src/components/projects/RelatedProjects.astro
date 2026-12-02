@@ -1,0 +1,44 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import SectionHeading from '../ui/SectionHeading.astro';
+import ProjectCard from './ProjectCard.astro';
+import { contentMaxClass, contentPaddingClass } from '../../data/layout';
+
+interface Props {
+  projects: CollectionEntry<'projects'>[];
+  headingId: string;
+  title: string;
+  allHref?: string;
+  /** Set when the parent already supplies the page container and ground (city pages). */
+  inShell?: boolean;
+}
+
+const { projects, headingId, title, allHref = '/our-work/', inShell = false } = Astro.props;
+---
+
+{
+  projects.length > 0 && (
+    <section
+      class:list={[!inShell && 'py-12 md:py-16 bg-white']}
+      aria-labelledby={headingId}
+      data-analytics-section="related_projects"
+    >
+      <div class:list={[!inShell && 'mx-auto', !inShell && contentMaxClass, !inShell && contentPaddingClass]}>
+        <SectionHeading id={headingId} eyebrow="Our Work" title={title} />
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {projects.map((project) => (
+            <ProjectCard project={project} />
+          ))}
+        </div>
+        <p class="mt-8">
+          <a
+            href={allHref}
+            class="eys-text-link eys-arrow-link font-bold underline underline-offset-[3px]"
+          >
+            See all our work <span aria-hidden="true">→</span>
+          </a>
+        </p>
+      </div>
+    </section>
+  )
+}

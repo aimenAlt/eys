@@ -4,7 +4,7 @@ slug: "garage-storage-solutions"
 published: true
 seoTitle: "Garage Storage Solutions | Katy & Fulshear | EYS"
 metaDescription: "Overhead racks, wall-mounted shelving, and garage organization systems installed in Katy and Fulshear. Free estimate before we schedule."
-heroTitle: "Garage Storage Solutions"
+heroTitle: "Garage Storage Solutions in Katy & Fulshear"
 summary: "Overhead storage racks, wall-mounted shelving, and slat-wall organization systems that get bikes, seasonal decor, and gear off the garage floor."
 heroImage: "/images/services/garage-storage-solutions.jpg"
 heroImageAlt: "Overhead garage storage rack with wood framing and bike hoist installed above a garage wall"

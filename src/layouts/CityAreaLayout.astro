@@ -7,6 +7,8 @@ import LocalCommunitiesGrid from '../components/areas/local/LocalCommunitiesGrid
 import LocalServicesGrid from '../components/areas/local/LocalServicesGrid.astro';
 import LocalAreaFAQ from '../components/areas/local/LocalAreaFAQ.astro';
 import LocalAreaCTA from '../components/areas/local/LocalAreaCTA.astro';
+import RelatedProjects from '../components/projects/RelatedProjects.astro';
+import { getProjectsForArea } from '../data/projects';
 import InlineEstimateBand from '../components/common/InlineEstimateBand.astro';
 import ServiceTrustStrip from '../components/seo/ServiceTrustStrip.astro';
 import { absoluteUrl, resolveOgImage } from '../data/business';
@@ -26,6 +28,9 @@ const pageUrl = absoluteUrl(`/service-areas/${data.slug}/`);
 const title = data.seoTitle ?? `Handyman Services in ${data.title} | Elevate Your Space Handyman`;
 const description =
   data.metaDescription ?? data.summary ?? `Handyman services in ${data.title}.`;
+
+const cityName = data.title.replace(/,\s*TX$/, '');
+const relatedProjects = await getProjectsForArea(`/service-areas/${data.slug}/`, 3);
 
 const communityLinks = communities.map((c) => ({
   title: c.data.title,
@@ -102,6 +107,13 @@ const schemaGraph = [
       <section class="prose prose-gray md:prose-lg max-w-3xl">
         <slot />
       </section>
+
+      <RelatedProjects
+        projects={relatedProjects}
+        headingId="related-projects"
+        title={`Recent Projects in ${cityName}`}
+        inShell
+      />
 
       <LocalAreaFAQ faqs={data.faqs} />
     </LocalLandingShell>

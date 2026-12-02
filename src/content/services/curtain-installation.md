@@ -4,7 +4,7 @@ slug: "curtain-installation"
 published: true
 seoTitle: "Curtain & Drapery Rod Installation | Katy & Fulshear"
 metaDescription: "Professional curtain rod and drapery hardware installation for standard-height windows in Katy and Fulshear, with careful measurement, anchoring and alignment."
-heroTitle: "Curtain and Drapery Rod Installation"
+heroTitle: "Curtain and Drapery Rod Installation in Katy & Fulshear"
 summary: "Professional curtain rod, drapery hardware, and window treatment mounting for homeowners in Katy and Fulshear."
 heroImage: "/images/services/curtain-install.jpg"
 heroImageAlt: "Double-height sheer curtain panels hung on tall living-room windows"
