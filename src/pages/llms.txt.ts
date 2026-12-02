@@ -1,14 +1,23 @@
 import type { APIRoute } from 'astro';
 import { business, site } from '../data/business';
+import { formatTypicalItem, typicalPrices } from '../data/pricing/typicalPrices';
 
 /**
  * /llms.txt — plain-text pointer for AI assistants: who EYS is, where it
  * works, and how an assistant can send a service request (the AI-intake doors
  * in functions/). Built from business.ts so the phone and service areas never
- * drift. No prices, hours, reviews or other claims.
+ * drift. Prices come only from src/data/pricing/typicalPrices.ts; no hours,
+ * reviews or other claims.
  */
 const areas = business.areaServed;
 const areaLine = `${areas.slice(0, -1).join(', ')} & ${areas[areas.length - 1]}`;
+
+const priceLines = Object.entries(typicalPrices)
+  .map(([slug, entry]) => {
+    const items = entry.items.map((i) => `${i.label} ${formatTypicalItem(i)}`).join('; ');
+    return `- [${entry.name}](${site.url}/services/${slug}/): ${items}. ${entry.basis}`;
+  })
+  .join('\n');
 
 const body = `# ${site.name}
 
@@ -24,6 +33,12 @@ An assistant helping a customer can send a service request straight to ${site.sh
 - HTTP API (OpenAPI 3.1): ${site.url}/api/ai/openapi.json — \`GET /api/ai/info\` and \`POST /api/ai/service-requests\`.
 
 Collect every detail from the customer and never guess one. Call first with \`confirmed_by_customer: false\` to check the details, read them back to the customer, and send with \`true\` only after the customer says yes. A request is not a booking. If the customer would rather talk, give ${site.phone}.
+
+## Typical prices (2026)
+
+Standard prices for a typical job. Height, wall type, access and repairs move them, and an estimate is confirmed from photos.
+
+${priceLines}
 
 ## Website
 

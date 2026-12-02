@@ -1,0 +1,40 @@
+---
+import { contentMaxClass, contentPaddingClass } from '../../data/layout';
+import { formatTypicalItem, typicalPricesFor } from '../../data/pricing/typicalPrices';
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const prices = typicalPricesFor(slug);
+---
+
+{
+  prices && (
+    <section
+      class="eys-section bg-white border-t border-eys-rule"
+      aria-labelledby="typical-prices"
+      data-analytics-section="typical_prices"
+    >
+      <div class:list={['mx-auto', contentMaxClass, contentPaddingClass]}>
+        <h2 id="typical-prices" class="eys-h2 text-eys-ink mb-4">
+          Typical prices
+        </h2>
+        <p class="eys-body text-eys-ink-2 mb-8 max-w-3xl">{prices.basis}</p>
+        <dl class="grid gap-4 sm:grid-cols-2">
+          {prices.items.map((item) => (
+            <div class="eys-item justify-between">
+              <dt class="eys-item-text">{item.label}</dt>
+              <dd class="eys-item-text font-bold whitespace-nowrap">{formatTypicalItem(item)}</dd>
+            </div>
+          ))}
+        </dl>
+        <p class="mt-6 max-w-3xl text-sm leading-5 text-eys-ink-2">
+          Prices for a typical job in 2026. Height, wall type, access and repairs move them. Your
+          estimate is confirmed from photos.
+        </p>
+      </div>
+    </section>
+  )
+}

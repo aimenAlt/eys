@@ -6,9 +6,12 @@ import ServiceTrustStrip from '../components/seo/ServiceTrustStrip.astro';
 import BreadcrumbNav from '../components/seo/BreadcrumbNav.astro';
 import CTASection from '../components/home/CTASection.astro';
 import BalancedGrid from '../components/ui/BalancedGrid.astro';
-import { absoluteUrl, areaServedDisplay, site } from '../data/business';
+import { absoluteUrl, areaServedDisplay, localityShort, site } from '../data/business';
 import { breadcrumbList, faqPage, webPage } from '../data/schema';
 import { contentMaxClass, contentPaddingClass } from '../data/layout';
+import { additionalTimeLabel, formatUsd, smallRepairPricing } from '../data/pricing/todoList';
+import { formatTypicalItem, typicalPrices } from '../data/pricing/typicalPrices';
+import { exclusions, includes } from '../data/smallRepairVisitContent';
 
 const services = await getCollection('services', ({ data }) => data.published === true);
 services.sort((a, b) => a.data.title.localeCompare(b.data.title));
@@ -18,9 +21,12 @@ const serviceLinks = services.map((entry) => ({
   href: `/services/${entry.data.slug}/`,
 }));
 
-const title = 'Handyman Pricing and Estimate Options | EYS';
+const title = `Handyman Prices in ${localityShort('&')} (2026) | EYS`;
 const description =
-  'Compare the Free Photo Estimate, Handyman To-Do List Visit and Custom Project Estimate, including current published visit pricing.';
+  `2026 prices for TV mounting, drywall repair, ceiling fans, doors, painting and tile in ${localityShort('and')}, plus visit pricing and free estimates.`;
+
+// The To-Do List Visit blocks have their own section on this page.
+const priceList = Object.entries(typicalPrices).filter(([slug]) => slug !== 'general-handyman-services');
 const canonical = absoluteUrl('/pricing/');
 
 const pricingFaqs = [
@@ -39,6 +45,24 @@ const pricingFaqs = [
     answer:
       'Simple, well-defined jobs may get a rough range by phone. Most projects benefit from photos or an on-site look for an accurate quote.',
   },
+  {
+    question: 'How much does a Handyman To-Do List Visit cost?',
+    answer: `A one-hour visit is ${formatUsd(smallRepairPricing.oneHour)}, two hours ${formatUsd(smallRepairPricing.twoHours)}, and three hours ${formatUsd(smallRepairPricing.threeHours)}. Time beyond the length you booked is ${additionalTimeLabel}, and only with your approval. The price covers labor; materials and specialty equipment are additional unless we specifically include them.`,
+  },
+  {
+    question: 'Are materials included in the price?',
+    answer:
+      'On a To-Do List Visit, no: the price covers labor, and materials and specialty equipment are additional unless we include them. On a project estimate, each line says whether materials are included. You can also supply your own, as long as they are in the house and ready before the visit.',
+  },
+  {
+    question: 'What if my list takes longer than the time I booked?',
+    answer: `We work in your priority order, so the most important items come first. Extra time beyond what you booked happens only with your approval, at ${additionalTimeLabel}. Anything left can go on another visit or a revised estimate.`,
+  },
+  {
+    question: 'Can I book more than four hours?',
+    answer:
+      'For longer lists, ask for a custom project estimate rather than stacking visit blocks without review. Renovations and multi-day work go to a project estimate too, so the scope, materials and schedule are planned before the work starts.',
+  },
 ];
 
 const schemaGraph = [
@@ -56,7 +80,7 @@ const schemaGraph = [
 
     <PageHero
       eyebrow="Estimate Options"
-      title="Pricing and Estimate Options"
+      title={`Handyman Prices in ${localityShort('&').replace(/ /g, '\u00a0')}`}
       description="Compare the Free Photo Estimate, Handyman To-Do List Visit, and Custom Project Estimate — including current published visit pricing."
       ctas={{ formLocation: 'pricing_hero_form', callLocation: 'pricing_hero_call' }}
       layout="immersive"
@@ -108,6 +132,98 @@ const schemaGraph = [
               </li>
             </ul>
           </div>
+        </div>
+
+        <div class="mb-16" data-analytics-section="typical_prices">
+          <h2 id="typical-prices" class="eys-h2-sm text-eys-ink mb-4">Typical prices by job (2026)</h2>
+          <p class="text-neutral-600 leading-relaxed mb-8 max-w-3xl">
+            These are our standard prices for a typical job. Height, wall type, access and repairs move them, and your estimate is confirmed from photos. Each service page explains what changes the price.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {
+              priceList.map(([slug, entry]) => (
+                <div class="bg-brand-lightbg p-6 rounded-xl border border-neutral-200">
+                  <h3 class="font-bold text-brand-black mb-1">
+                    <a href={`/services/${slug}/`} class="hover:underline">{entry.name}</a>
+                  </h3>
+                  <p class="text-sm text-neutral-700 mb-4">{entry.basis}</p>
+                  <dl class="space-y-2 text-sm text-neutral-700">
+                    {entry.items.map((item) => (
+                      <div class="flex items-baseline justify-between gap-4">
+                        <dt>{item.label}</dt>
+                        <dd class="font-bold text-brand-black whitespace-nowrap">{formatTypicalItem(item)}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+
+        <div class="max-w-3xl mb-16">
+          <h2 class="eys-h2-sm text-eys-ink mb-6">Three ways to get started</h2>
+          <h3 class="eys-h3 text-eys-ink mb-2">Free Photo Estimate</h3>
+          <p class="text-neutral-600 leading-relaxed mb-8">
+            For work that can be judged from clear photos, measurements, product details and a written description. Send each item with a photo taken close enough to see the problem and far enough back to see where it is, plus the measurement the job depends on: the size of the TV, the width and height of a wall, the number of doors or shelves. We review it and confirm whether an on-site assessment is needed before a final scope can be prepared. There is no obligation to go ahead.
+          </p>
+          <h3 class="eys-h3 text-eys-ink mb-2">Handyman To-Do List Visit</h3>
+          <p class="text-neutral-600 leading-relaxed mb-8">
+            For several smaller repairs, installations and maintenance tasks worked through in priority order during one reserved visit. The price is for the time you book: one hour {formatUsd(smallRepairPricing.oneHour)}, two hours {formatUsd(smallRepairPricing.twoHours)}, three hours {formatUsd(smallRepairPricing.threeHours)}, and {additionalTimeLabel} beyond that. You choose the length when you book and send your list with photos; we review the request and confirm the visit length fits the scope before the appointment is finalized.
+          </p>
+          <h3 class="eys-h3 text-eys-ink mb-2">Custom Project Estimate</h3>
+          <p class="text-neutral-600 leading-relaxed">
+            For custom carpentry, feature walls, larger repairs, coordinated room upgrades, material planning, or work expected to need more than one visit. We review the scope, talk through constraints and materials, and prepare a written estimate with each item on its own line, so you can approve some items and leave others. Material planning and sourcing, and multi-day scheduling when required, are part of that estimate.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+          <div>
+            <h2 class="eys-h2-sm text-eys-ink mb-4">What a visit price includes</h2>
+            <p class="text-neutral-600 leading-relaxed mb-4">
+              A To-Do List Visit price covers labor for the time you book. It does not promise that every item on your list gets finished in that time, which is why the order of the list matters.
+            </p>
+            <ul class="space-y-3 text-sm text-neutral-700 mb-4">
+              {
+                includes.map((item) => (
+                  <li class="flex items-start">
+                    <span class="text-brand-red mr-2">•</span>
+                    {item}
+                  </li>
+                ))
+              }
+            </ul>
+            <p class="text-neutral-600 leading-relaxed">
+              Materials and specialty equipment are additional unless we specifically include them. Anything you are supplying should be in the house and ready before the visit, because time spent getting missing materials can reduce the labor time left for your list.
+            </p>
+          </div>
+          <div class="bg-brand-lightbg p-8 rounded-xl border border-neutral-200">
+            <h3 class="font-bold text-brand-black mb-4">Not part of a To-Do List Visit</h3>
+            <ul class="space-y-3 text-sm text-neutral-700 mb-4">
+              {
+                exclusions.map((item) => (
+                  <li class="flex items-start">
+                    <span class="text-brand-red mr-2">•</span>
+                    {item}
+                  </li>
+                ))
+              }
+            </ul>
+            <p class="text-sm text-neutral-700">Work like this goes to a Custom Project Estimate instead, or to a licensed trade where the work requires one.</p>
+          </div>
+        </div>
+
+        <div class="max-w-3xl mb-16">
+          <h2 class="eys-h2-sm text-eys-ink mb-4">What moves a project estimate up or down</h2>
+          <p class="text-neutral-600 leading-relaxed mb-4">
+            A project estimate is built from the measurement the job scales with: the square footage of a wall, a floor or a tiled area, the length of trim or fence, the width and height of an accent wall, or the count of fixtures, shelves or pictures. The more of it, the higher the total, and the more exact the number you send, the closer the estimate.
+          </p>
+          <p class="text-neutral-600 leading-relaxed mb-4">
+            Materials come next. Paint-grade wood costs less than stain-grade, and a product we supply is listed separately from its installation. Condition matters too: a wall that needs prep before paper or paint, a ceiling patch after a leak, or an old fixture that has to come out first all add time. So does access, such as high ceilings, hard-to-reach spots or heavy pieces that need two people. Finish level is the last big factor: a patch costs less than a full repaint, and basic trim less than detailed trim.
+          </p>
+          <p class="text-neutral-600 leading-relaxed">
+            What brings a total down is usually scope: grouping several items into one visit instead of separate trips, supplying materials you have already chosen, or choosing a lighter option when it does the job. When a lighter option would work, we say so in the estimate.
+          </p>
         </div>
 
         {

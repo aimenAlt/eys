@@ -5,12 +5,14 @@ import ServiceTrustStrip from '../components/seo/ServiceTrustStrip.astro';
 import ServiceHero from '../components/services/ServiceHero.astro';
 import ServiceIncluded from '../components/services/ServiceIncluded.astro';
 import ServicePriceFactors from '../components/services/ServicePriceFactors.astro';
+import ServiceTypicalPrices from '../components/services/ServiceTypicalPrices.astro';
 import ServiceProcess from '../components/services/ServiceProcess.astro';
 import ServiceFAQ from '../components/services/ServiceFAQ.astro';
 import ServiceAreaCrossLinks from '../components/services/ServiceAreaCrossLinks.astro';
 import LocalAreaCTA from '../components/areas/local/LocalAreaCTA.astro';
 import RelatedProjects from '../components/projects/RelatedProjects.astro';
 import { getProjectsForService } from '../data/projects';
+import { typicalPriceFaq } from '../data/pricing/typicalPrices';
 import InlineEstimateBand from '../components/common/InlineEstimateBand.astro';
 import { absoluteUrl, localityShort, resolveOgImage } from '../data/business';
 import { resolveServiceHero } from '../data/images';
@@ -40,6 +42,9 @@ const description =
 const heroSrc = resolveServiceHero(data.slug, data.heroImage);
 const ogImage = resolveOgImage(data.heroImage ?? heroSrc);
 const ogImageAlt = data.heroImageAlt;
+
+const priceFaq = typicalPriceFaq(data.slug);
+const faqs = [...(data.faqs ?? []), ...(priceFaq ? [priceFaq] : [])];
 
 const relatedProjects = await getProjectsForService(data.slug, 3);
 
@@ -73,7 +78,7 @@ const schemaGraph = [
   webPage(data.heroTitle ?? data.title, pageUrl, description, ogImage),
   breadcrumbList(breadcrumbItems),
   serviceSchema(data.title, description, pageUrl, ogImage),
-  data.faqs?.length ? faqPage(data.faqs) : null,
+  faqs.length ? faqPage(faqs) : null,
 ].filter(Boolean);
 ---
 
@@ -98,6 +103,7 @@ const schemaGraph = [
       note={data.includedNote}
     />
     <ServicePriceFactors items={data.priceFactors} />
+    <ServiceTypicalPrices slug={data.slug} />
     <ServiceProcess steps={data.process} />
     <InlineEstimateBand ctaLocation="service_midpage" />
     <section class="py-12 bg-white" data-analytics-section="body_content">
@@ -113,7 +119,7 @@ const schemaGraph = [
       title={`Recent Projects: ${data.title}`}
     />
     <ServiceAreaCrossLinks communities={communityLinks} />
-    <ServiceFAQ faqs={data.faqs} />
+    <ServiceFAQ faqs={faqs} />
     <LocalAreaCTA locationName={localityShort('&')} />
   </article>
   <BreadcrumbNav slot="breadcrumbs" items={navBreadcrumbItems} />

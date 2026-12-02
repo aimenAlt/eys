@@ -8,7 +8,8 @@ import ServiceTrustStrip from '../components/seo/ServiceTrustStrip.astro';
 import InlineEstimateBand from '../components/common/InlineEstimateBand.astro';
 import BalancedGrid from '../components/ui/BalancedGrid.astro';
 import { absoluteUrl, localityShort, resolveOgImage } from '../data/business';
-import { breadcrumbList, itemListSchema, webPage } from '../data/schema';
+import LocalAreaFAQ from '../components/areas/local/LocalAreaFAQ.astro';
+import { breadcrumbList, faqPage, itemListSchema, webPage } from '../data/schema';
 import { contentMaxClass, contentPaddingClass } from '../data/layout';
 import type { ServiceCategory } from '../data/serviceCategories';
 import { serviceCategories } from '../data/serviceCategories';
@@ -56,6 +57,7 @@ const schemaGraph = [
     { name: category.title, url: pageUrl },
   ]),
   listItems.length > 0 ? itemListSchema(category.title, listItems) : null,
+  category.faqs?.length ? faqPage(category.faqs) : null,
 ].filter(Boolean);
 ---
 
@@ -94,6 +96,10 @@ const schemaGraph = [
       </section>
 
       <InlineEstimateBand ctaLocation="service_category_midpage" embedded />
+
+      {category.body && <section class="prose prose-gray md:prose-lg max-w-3xl" set:html={category.body} />}
+
+      <LocalAreaFAQ faqs={category.faqs} />
 
       <section class="bg-white rounded-xl border border-neutral-200 p-6">
         <h2 class="text-lg font-bold text-brand-black mb-2">Explore other service categories</h2>

@@ -1,4 +1,5 @@
 import { absoluteUrl, areaServedDisplay, business, site } from './business';
+import { additionalTimeLabel, formatUsd, smallRepairPricing } from './pricing/todoList';
 
 export type BreadcrumbItem = {
   name: string;
@@ -239,6 +240,41 @@ export const homeFaqs: FaqItem[] = [
     question: 'Who founded Elevate Your Space Handyman?',
     answer:
       'EYS was founded by Eyad Essa (many neighbors know him as Essa), a veteran whose construction experience began during U.S. military service. The company is built on preparation, accountability, and finishing the job correctly.',
+  },
+  {
+    question: 'What can a handyman take on, and when do I need a contractor or a licensed trade?',
+    answer:
+      'A handyman covers the repairs and installs that keep a house working: mounting, assembly, doors, trim, drywall patches, painting, carpentry and small fixture swaps. Some work is beyond a handyman visit: gas lines, major plumbing, structural repairs, work that needs a permit, and extensive water damage. New circuits and panel work are performed by licensed electricians, which we coordinate as part of the job. We say so at the estimate rather than on the day. Large renovations and multi-day projects go to a custom estimate instead of a short visit.',
+  },
+  {
+    question: 'How does your pricing work?',
+    answer:
+      `Smaller jobs can be booked as a Handyman To-Do List Visit, which reserves a handyman for a block of time: one hour ${formatUsd(smallRepairPricing.oneHour)}, two hours ${formatUsd(smallRepairPricing.twoHours)}, three hours ${formatUsd(smallRepairPricing.threeHours)}. Extra time is billed at ${additionalTimeLabel}, and only with your approval. Materials are additional. Larger or mixed work gets a free, itemized estimate, with each item on its own line so you can say yes to some and leave others.`,
+  },
+  {
+    question: 'What should I send you to get an accurate estimate?',
+    answer:
+      'For each item, say what it is and where it is in the house, and send a clear photo taken close enough to see the problem and far enough back to see where it is. Add counts and sizes: how many pictures or doors, the size of the TV, the width and height of the wall. If you already bought the fixture, shelf or hardware, include the product link. Your address lets us confirm the home is in our service area.',
+  },
+  {
+    question: 'Can I book several small jobs in one visit?',
+    answer:
+      'Yes. That is what the Handyman To-Do List Visit is for. List the items in priority order with photos, choose the time block that fits, and we work through them in that order. The time reserves labor; it does not promise every item gets finished, so put what matters most at the top. Anything you are supplying should be in the house before the visit. A longer list, or one with a big item on it, is better sent for an itemized estimate.',
+  },
+  {
+    question: 'Do you do electrical and plumbing work?',
+    answer:
+      'For electrical work, yes, as the company you call: fixtures and fans, outlets and switches, new circuits and panel work. Licensed electricians perform the electrical work; we scope it, quote it, and manage the schedule, so it stays one job with one point of contact. We are not a plumbing company: a faucet or fixture swap can be part of a larger upgrade, with licensed trade partners brought in where the job requires it. Gas lines and major plumbing are outside our scope.',
+  },
+  {
+    question: 'We just moved into a new build. Can you handle the move-in list?',
+    answer:
+      'Yes. In new communities such as Sunterra, Elyson and Tamarron in Katy, Jordan Ranch and Cross Creek Ranch in Fulshear, and Bridgeland in Cypress, the list is mostly additions: TV mounts on fresh drywall, curtains, shelves, furniture assembly, cabinet hardware and garage storage. A Handyman To-Do List Visit can work through the whole list in one appointment. Defects the builder covers should go to the builder first, since they are responsible for fixing their own work.',
+  },
+  {
+    question: 'What happens if a job turns out bigger than it looked?',
+    answer:
+      'We stop and tell you before going further. Opening a wall or pulling a fixture sometimes shows a problem nobody could see in a photo. You then choose: approve the extra work, leave that item for a separate estimate, or skip it. On a To-Do List Visit, extra time beyond what you booked happens only with your approval, so the total does not grow without your say.',
   },
 ];
 

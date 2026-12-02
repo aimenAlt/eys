@@ -21,9 +21,9 @@ export const site = {
  * Paste your GBP URL into profileUrl (e.g. https://g.page/...) — sameAs syncs automatically.
  */
 export const googleReviews = {
-  // Count reported by Aimen 2026-10-26: 170+ reviews. Rating kept at 5.0 by standing owner decision.
-  count: 170,
-  rating: 5.0,
+  // Read from the live Google profile on 2026-12-02: 4.9 from 174 reviews. The site shows what Google shows; update both when the profile changes.
+  count: 174,
+  rating: 4.9,
   profileUrl: 'https://maps.app.goo.gl/GizAsdkXmcphcMAj6' as string,
 };
 

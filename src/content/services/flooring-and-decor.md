@@ -4,7 +4,7 @@ slug: "flooring-and-decor"
 published: true
 seoTitle: "Flooring, Décor & Interior Finish Work in Katy, TX | EYS"
 metaDescription: "Request trim, wall details, decorative installation and clearly scoped interior finish work for Katy and Fulshear homes."
-heroTitle: "Interior Finish Work and Décor Installation"
+heroTitle: "Flooring, Décor & Interior Finish Work in Katy & Fulshear"
 summary: "Trim, transitions, accent walls, décor mounting, and clearly scoped interior finish work — not full flooring replacement for every material and moisture scenario."
 heroImage: "/images/services/flooring.jpg"
 heroImageAlt: "Dining space with wood-look tile flooring, box-molding accent wall, and chandelier"

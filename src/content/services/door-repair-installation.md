@@ -2,7 +2,7 @@
 title: "Door Repair & Installation"
 slug: "door-repair-installation"
 published: true
-seoTitle: "Door Repair & Installation | Katy & Fulshear | EYS"
+seoTitle: "Door Repair & Installation in Katy & Fulshear | EYS"
 metaDescription: "Door repair and installation in Katy and Fulshear. Interior doors, hardware, alignment, and pre-hung door swaps."
 heroTitle: "Door Repair & Installation in Katy & Fulshear"
 summary: "Sticky doors, misaligned hardware, and new pre-hung door installation — adjusted and hung correctly."
