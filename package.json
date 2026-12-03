@@ -15,7 +15,7 @@
     "preview": "astro preview",
     "bp": "astro build && astro preview",
     "check": "astro check",
-    "test": "node --experimental-strip-types src/utils/balancedGrid.test.ts && node --experimental-strip-types src/utils/utm.test.ts && node --experimental-strip-types src/utils/projectMatch.test.ts && node --experimental-strip-types src/utils/typicalPrices.test.ts && npm run test:functions",
+    "test": "node --experimental-strip-types src/utils/balancedGrid.test.ts && node --experimental-strip-types src/utils/utm.test.ts && node --experimental-strip-types src/utils/projectMatch.test.ts && node --experimental-strip-types src/utils/typicalPrices.test.ts && node --experimental-strip-types src/utils/hours.test.ts && npm run test:functions",
     "astro": "astro",
     "screenshot": "node scripts/screenshot.mjs",
     "seo:crawl": "node scripts/seo-crawl.mjs",

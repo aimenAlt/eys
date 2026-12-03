@@ -7,6 +7,7 @@
  */
 import SiteImage from '../../ui/SiteImage.astro';
 import { areaServedDisplay, localityShort } from '../../../data/business';
+import { hoursSentence } from '../../../data/hours';
 import { popularServices } from '../../../data/homeRedesign';
 import { withBase } from '../../../utils/paths';
 
@@ -44,7 +45,7 @@ const p = 'eys-body mt-4 text-eys-ink-2';
           </p>
           <p class={p}>
             <strong class="text-eys-ink">And we answer the phone when you are actually home.</strong>{' '}
-            Reach us 5:00 AM to 11:30 PM, seven days a week — with same-night dispatch available for
+            Reach us {hoursSentence()} — with same-night dispatch available for
             urgent work at a late-hours rate. Most of the field closes at 5 PM.
           </p>
         </div>

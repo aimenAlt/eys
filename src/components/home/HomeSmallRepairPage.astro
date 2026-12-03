@@ -11,6 +11,7 @@ import InlineEstimateBand from '../common/InlineEstimateBand.astro';
 import HomeFAQ from './HomeFAQ.astro';
 import ServicePathwaysSection from './pathways/ServicePathwaysSection.astro';
 import SiteImage from '../ui/SiteImage.astro';
+import { hoursSentence } from '../../data/hours';
 import { homeFaqs } from '../../data/schema';
 import { areaServedDisplay } from '../../data/business';
 import { homeImageAlts, homeImages, imageOrPlaceholder, hasImage } from '../../data/images';
@@ -61,7 +62,7 @@ const { projectCount, publishedReviews, cityLinks, communityLinks } = Astro.prop
         </p>
         <p class="text-neutral-600 leading-relaxed">
           <strong class="text-brand-black">And we answer the phone when you are actually home.</strong>
-          Reach us 5:00 AM to 11:30 PM, seven days a week — with same-night dispatch available for
+          Reach us {hoursSentence()} — with same-night dispatch available for
           urgent work at a late-hours rate. Most of the field closes at 5 PM.
         </p>
       </div>
