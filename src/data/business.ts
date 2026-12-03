@@ -45,7 +45,9 @@ export const socialProfiles = {
   facebook: 'https://www.facebook.com/profile.php?id=61558074716141',
   instagram: 'https://www.instagram.com/eys_handyman/',
   yelp: 'https://www.yelp.com/biz/elevate-your-space-handyman-katy',
-  nextdoor: 'https://nextdoor.com/pages/eys-handyman-katy-tx/',
+  // The Nextdoor page the business login manages: right phone, address hidden.
+  // Two older duplicate pages exist (aimenAlt/eys#42); do not link to them.
+  nextdoor: 'https://nextdoor.com/pages/elevate-your-space-handyman/',
   tiktok: 'https://www.tiktok.com/@eys.handyman',
 } as const;
 
