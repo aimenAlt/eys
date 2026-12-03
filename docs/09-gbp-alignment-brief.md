@@ -188,7 +188,7 @@ Required:
 
 Update `sameAs` in `src/data/business.ts` to add:
 - TikTok (a Katy/Cypress handyman video there has 11.2K views — a real corroborating signal)
-- Nextdoor: `https://nextdoor.com/pages/eys-handyman-katy-tx/`
+- Nextdoor: `https://nextdoor.com/pages/elevate-your-space-handyman/` (the page the business login manages; two older duplicate pages are tracked in aimenAlt/eys#42)
 
 Independent sources corroborating the same real-world business matter more after a suspension than before one.
 
