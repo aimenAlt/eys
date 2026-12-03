@@ -13,6 +13,7 @@ import {
 } from '../data/business';
 import { breadcrumbList, localBusinessForArea, webPage } from '../data/schema';
 import { contentMaxClass, contentPaddingClass } from '../data/layout';
+import { hoursSentence } from '../data/hours';
 import { formatUsd, smallRepairPricing } from '../data/pricing/todoList';
 
 const title = 'Contact Elevate Your Space Handyman | Katy, TX';
@@ -139,7 +140,7 @@ const schemaGraph = [
                   {business.phone}
                 </a>
                 <p class="text-sm text-neutral-600 mt-1">
-                  Answered <strong class="text-brand-black">5:00 AM – 11:30 PM, seven days a week</strong>.
+                  Answered <strong class="text-brand-black">{hoursSentence()}</strong>.
                   Same-night dispatch is available for urgent work at a late-hours rate — see
                   <a href="/services/after-hours-repairs/" class="text-brand-red font-semibold hover:underline">after-hours &amp; urgent repairs</a>.
                 </p>

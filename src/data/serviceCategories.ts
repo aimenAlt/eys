@@ -1,4 +1,5 @@
 import { localityShort } from './business';
+import { hoursSentence } from './hours';
 import { categoryHeroImages } from './images';
 import type { FaqItem } from './schema';
 
@@ -72,7 +73,7 @@ export const serviceCategories: ServiceCategory[] = [
       {
         title: 'After-Hours & Urgent Repairs',
         description:
-          'Open 5:00 AM to 11:30 PM, seven days, with same-night dispatch for urgent repairs at a late-hours rate.',
+          `Open ${hoursSentence()}, with same-night dispatch for urgent repairs at a late-hours rate.`,
         serviceSlug: 'after-hours-repairs',
       },
     ],

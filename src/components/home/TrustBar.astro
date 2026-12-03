@@ -1,5 +1,6 @@
 ---
 import { googleReviewCountDisplay, googleReviewProfileUrl, googleReviews } from '../../data/business';
+import { DAYS, clockParts, dayExceptionNote, hoursFor } from '../../data/hours';
 
 interface Props {
   projectCount: number;
@@ -7,6 +8,9 @@ interface Props {
 
 const { projectCount } = Astro.props;
 const gbpUrl = googleReviewProfileUrl();
+const opens = clockParts(hoursFor(DAYS[0]).opens);
+const closes = clockParts(hoursFor(DAYS[0]).closes);
+const hoursNote = dayExceptionNote();
 const ratingLabel = googleReviews.rating.toFixed(1);
 const reviewLabel = `${googleReviewCountDisplay()}`;
 ---
@@ -23,8 +27,8 @@ const reviewLabel = `${googleReviewCountDisplay()}`;
         <div class="text-sm text-white/90 font-medium uppercase tracking-wide">Based & Local</div>
       </div>
       <div class="p-4">
-        <div class="text-3xl md:text-4xl font-extrabold text-white mb-1">5<span class="text-xl md:text-2xl">AM</span>–11:30<span class="text-xl md:text-2xl">PM</span></div>
-        <div class="text-sm text-white/90 font-medium uppercase tracking-wide">Open 7 Days</div>
+        <div class="text-3xl md:text-4xl font-extrabold text-white mb-1">{opens.time}<span class="text-xl md:text-2xl">{opens.period}</span>–{closes.time}<span class="text-xl md:text-2xl">{closes.period}</span></div>
+        <div class="text-sm text-white/90 font-medium uppercase tracking-wide">Open 7 Days{hoursNote ? ` · ${hoursNote}` : ''}</div>
       </div>
       <div class="p-4">
         <div class="text-3xl md:text-4xl font-extrabold text-white mb-1">Start to Finish</div>

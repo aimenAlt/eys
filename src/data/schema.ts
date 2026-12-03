@@ -1,5 +1,6 @@
 import { absoluteUrl, areaServedDisplay, business, site } from './business';
 import { additionalTimeLabel, formatUsd, smallRepairPricing } from './pricing/todoList';
+import { openingHoursSpecification } from './hours';
 
 export type BreadcrumbItem = {
   name: string;
@@ -23,23 +24,8 @@ export function canonicalBusinessNode() {
     telephone: site.phone,
     email: site.email,
     priceRange: '$$',
-    // Must match the Google Business Profile hours exactly.
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: [
-          'Monday',
-          'Tuesday',
-          'Wednesday',
-          'Thursday',
-          'Friday',
-          'Saturday',
-          'Sunday',
-        ],
-        opens: '05:00',
-        closes: '23:30',
-      },
-    ],
+    // Must match the Google Business Profile hours exactly: one source, `./hours`.
+    openingHoursSpecification: openingHoursSpecification(),
     areaServed: business.areaServed.map((city) => ({
       '@type': 'City',
       name: city,
