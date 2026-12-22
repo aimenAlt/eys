@@ -58,7 +58,7 @@ EYS adjusts scope to your home’s age and finish level, whether the project is 
 
 ### Services for West Houston homes
 
-These projects can be bundled into a single visit:
+Several of these can be bundled into a single visit:
 
 - **[TV mounting](/services/tv-mounting/)** with clean wire management in living rooms, bedrooms, and home offices
 - **[Drywall repair](/services/drywall-repair/)** and touch-up painting for walls, ceilings, and high-traffic areas

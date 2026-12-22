@@ -36,7 +36,7 @@ commonProjects:
     description: "systematic completion of lingering home updates"
   - name: "Outdoor/Patio Improvements"
     description: "patio fan mounts and outdoor furniture assembly"
-whyChoose: "Your estimate is itemized before work begins, so you can see what each part costs. We put down drop cloths, control dust and leave the work area clean."
+whyChoose: "You get a written estimate before work begins. We put down drop cloths, control dust and leave the work area clean."
 goodFit: "For a busy Elyson household, we can build a drop-zone for backpacks, put up garage racks for bikes, and mount the family-room TV, together or one at a time."
 localLifestyle: "Elyson is built for active living — Adventure Point, Elyson House, and community events on the great lawn. You should not spend your Saturday frustrated with a tape measure and drywall anchors. EYS gives you your weekend back."
 process: "Send pictures and project details through our online form. EYS scopes the work with a transparent project outline, schedules a visit with you, does the work, and cleans up before leaving."
