@@ -102,7 +102,7 @@ Hiring makes sense when the piece is big enough to need two people, when it has 
 
 ## Local lifestyle angle
 
-Weekends around Katy and Fulshear are for trails, lagoon amenities, Boardwalk dinners, and kids' activities — not fighting hex keys on the garage floor. Bundling furniture assembly with [TV mounting](/services/tv-mounting/), [curtain installation](/services/curtain-installation/), or [ceiling fan installation](/services/ceiling-fan-installation/) is a popular move-in package. Many homeowners also combine assembly with a [Handyman To-Do List Visit](/services/handyman-to-do-list/) when several small tasks share the same day.
+Weekends around Katy and Fulshear are for trails, lagoon amenities, Boardwalk dinners, and kids' activities — not fighting hex keys on the garage floor. Bundling furniture assembly with [TV mounting](/services/tv-mounting/), [curtain installation](/services/curtain-installation/), or [ceiling fan installation](/services/ceiling-fan-installation/) makes a good move-in list. Many homeowners also combine assembly with a [Handyman To-Do List Visit](/services/handyman-to-do-list/) when several small tasks share the same day.
 
 ## How booking works
 

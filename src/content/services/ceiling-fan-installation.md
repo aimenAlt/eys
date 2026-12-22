@@ -118,7 +118,7 @@ the cheaper fan reliably costs more.
 Katy, Fulshear, Cinco Ranch, Cypress, Richmond and the surrounding West Houston
 communities. New-build pre-wires are constant in [Sunterra](/service-areas/katy/sunterra-handyman/),
 [Tamarron](/service-areas/katy/tamarron-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/). Higher
-ceilings and heavier fixtures come up most in [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and
+ceilings and heavier fixtures are more typical of [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and
 [Cane Island](/service-areas/katy/cane-island-handyman/). In established
 [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes it is usually a dated fan coming down and a
 wall control going in at the same time.
