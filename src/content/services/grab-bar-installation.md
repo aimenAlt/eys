@@ -61,7 +61,7 @@ Suction-cup and towel-bar hardware are not a substitute for a real grab bar. Eve
 
 ## Grab bar installs around Katy and Fulshear
 
-In established Cinco Ranch and early Katy neighborhoods, we often add grab bars to bathrooms that haven't been touched since the home was built — usually alongside a vanity or fixture refresh. In [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Towne Lake, requests frequently come from adult children coordinating an upgrade for a parent's home remotely. In newer Fulshear and Richmond communities like [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/) and [Harvest Green](/service-areas/richmond/harvest-green-handyman/), we more often see proactive installs — homeowners adding bars before a scheduled surgery or before a parent moves in.
+In established Cinco Ranch and early Katy neighborhoods, many bathrooms have not been touched since the home was built, so grab bars go in well alongside a vanity or fixture refresh. In [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Towne Lake, we can work with adult children who are arranging an upgrade for a parent's home from a distance. In newer Fulshear and Richmond communities like [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/) and [Harvest Green](/service-areas/richmond/harvest-green-handyman/), bars can go in ahead of time, before a scheduled surgery or before a parent moves in.
 
 ## Related services and next steps
 

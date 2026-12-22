@@ -48,7 +48,7 @@ publishable: true
 privacyReviewed: true
 published: true
 seoTitle: "Vaulted Ceiling Crystal Chandelier | EYS Handyman"
-metaDescription: "Statement crystal chandelier installed and leveled on a vaulted living-room ceiling in Katy and West Houston by Elevate Your Space Handyman."
+metaDescription: "Statement crystal chandelier installed and leveled on a vaulted living-room ceiling in a Katy home by Elevate Your Space Handyman."
 ---
 
 This living-room project installed a statement crystal chandelier on a high vaulted ceiling—assembly, secure mounting, leveling, and canopy work so the fixture hangs centered and steady in a tall open space. The goal was a polished finish look: crystal and gold details lit evenly, with no tilt visible from the floor.

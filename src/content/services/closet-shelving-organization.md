@@ -35,7 +35,7 @@ faqs:
   - question: "Will the shelving hold real weight?"
     answer: "We anchor into studs wherever possible and use rated hardware sized to the shelving material and expected load. We don't rely on drywall alone for weight-bearing brackets."
   - question: "Do you organize pantries and mudrooms too, not just bedroom closets?"
-    answer: "Yes. Pantry shelving, linen closets, and mudroom systems are common requests alongside bedroom closets."
+    answer: "Yes. Pantry shelving, linen closets and mudroom systems can go on the same estimate as bedroom closets."
   - question: "Is this the same as your custom carpentry service?"
     answer: "Not quite. This service covers wire and modular shelving systems built for organization. If you want fully custom, built-in cabinetry with a finished woodwork look, see custom carpentry — we'll point you to whichever fits your goal."
   - question: "Do new-build homes in Sunterra and Tamarron need different closet work than older Katy homes?"

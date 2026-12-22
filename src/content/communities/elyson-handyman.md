@@ -36,10 +36,10 @@ commonProjects:
     description: "systematic completion of lingering home updates"
   - name: "Outdoor/Patio Improvements"
     description: "patio fan mounts and outdoor furniture assembly"
-whyChoose: "We deeply respect the investment you have made in your Elyson home. EYS stands out by providing highly accurate estimates, arriving strictly on schedule, and maintaining an exceptionally clean workspace with drop cloths and dust-extraction equipment."
-goodFit: "A highly requested project is the \"Family Organization Package\": a custom drop-zone for Katy ISD or Cy-Fair ISD backpacks, heavy-duty garage racks for bikes used at Speedway Park, and a securely mounted TV in the family room."
+whyChoose: "Your estimate is itemized before work begins, so you can see what each part costs. We put down drop cloths, control dust and leave the work area clean."
+goodFit: "For a busy Elyson household, we can build a drop-zone for backpacks, put up garage racks for bikes, and mount the family-room TV, together or one at a time."
 localLifestyle: "Elyson is built for active living — Adventure Point, Elyson House, and community events on the great lawn. You should not spend your Saturday frustrated with a tape measure and drywall anchors. EYS gives you your weekend back."
-process: "Send pictures and project details through our online form. EYS scopes the work with a transparent project outline, schedules a punctual visit, executes the job, and cleans up completely before departure."
+process: "Send pictures and project details through our online form. EYS scopes the work with a transparent project outline, schedules a visit with you, does the work, and cleans up before leaving."
 faqs:
   - question: "Can you build custom mudroom benches to match my existing Elyson home trim?"
     answer: "Yes, EYS can seamlessly match modern prairie or traditional trim styles so built-ins look original to the home."
@@ -50,5 +50,5 @@ faqs:
   - question: "Do you offer services in the newer Cy-Fair ISD sections of Elyson?"
     answer: "Yes, our service area encompasses all of Elyson, regardless of Katy ISD or CFISD zoning boundaries."
   - question: "How do you protect my floors during carpentry work?"
-    answer: "We use heavy-duty drop cloths, mandatory shoe covers, and specialized dust-extraction tools to keep your pristine floors protected."
+    answer: "We put down drop cloths, wear shoe covers, and control dust while we cut and sand."
 ---

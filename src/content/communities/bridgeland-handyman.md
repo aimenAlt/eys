@@ -6,7 +6,7 @@ published: true
 seoTitle: "Handyman & Carpentry in Bridgeland | Elevate Your Space"
 metaDescription: "Elevate Your Space offers handyman services, custom carpentry, and home upgrades for Bridgeland residents in Cypress, TX. Request an estimate!"
 heroTitle: "Handyman & Home Upgrades for Bridgeland"
-summary: "Elevate Your Space delivers home improvements that meet the exacting standards of Bridgeland's beautiful homes and strict architectural guidelines."
+summary: "Elevate Your Space handles repairs, installations and finish carpentry for Bridgeland homes, from media walls and trim to TV mounting and shelving."
 promoCode: "BRIDGELAND25"
 promoOffer: "$25 off projects over $250"
 localIntro: "Bridgeland is a visionary Howard Hughes community where stunning architecture and preserved nature intertwine across 11,500 acres. From Prairie School-inspired designs in Parkland Village to the scenic waterfronts of Josey Lake, homes here are constructed with exceptional quality. The community continues to grow with Bridgeland Central, a 925-acre urban district under development with an H-E B, One Bridgeland Green, and a new Houston Texans headquarters and training facility — a sign of how much long-term investment is going into this neighborhood. When homeowners require upgrades, they cannot settle for a standard repairman. EYS provides the detail-focused service required to enhance your luxury property safely."
@@ -36,8 +36,8 @@ commonProjects:
     description: "finishing touches for new builds in Prairieland or Creekland Villages"
   - name: "Outdoor/Patio Improvements"
     description: "covered spaces for lakeside entertaining"
-whyChoose: "Our commitment to excellence aligns with the Bridgeland ethos. We utilize rigorous project scoping, careful on-site habits, protective gear for expensive floors, and HEPA vacuums for cleanup."
-goodFit: "Common requests here are high-impact visual upgrades: a custom media wall, heavy-duty TV mounting, and precise installation of a heavy statement chandelier in a two-story dining room."
+whyChoose: "We agree on the scope in writing, cover floors before the tools come in, and clean up at the end of the visit."
+goodFit: "Bridgeland's two-story rooms suit bigger projects: a custom media wall, a large TV mounted at the right height, or a statement chandelier over the dining table."
 localLifestyle: "Bridgeland offers 250 miles of trails, kayaking on Josey Lake, and recreation at Dragonfly Park. Let EYS handle the heavy lifting so you can grab your bike or kayak and enjoy the true Bridgeland experience."
 process: "Send photos of your vision through our online portal. EYS scopes the work with a detailed estimate, arrives at the agreed time, and cleans up before leaving."
 faqs:
@@ -48,5 +48,5 @@ faqs:
   - question: "Do you service all the villages in Bridgeland?"
     answer: "Yes, we serve Lakeland, Parkland, Prairieland, and the rapidly growing Creekland Village."
   - question: "How do you handle TV mounting on custom stone fireplaces?"
-    answer: "We utilize specialized masonry bits and heavy-duty anchors to ensure a completely secure and damage-free mount on custom stone or tile."
+    answer: "We use masonry bits and anchors made for stone, and we check the wall and the weight of the TV before drilling. Mounting on stone always leaves holes, so we agree on the exact spot with you first."
 ---

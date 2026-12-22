@@ -1,4 +1,6 @@
 ---
+# UNPUBLISHED 2026-12-22: this is the same kitchen, with the same four photos, as sage-kitchen-remodel, so one job was shown as two.
+# The file is kept for history only; /our-work/sage-green-kitchen-gold-fixtures/ now 301s to /our-work/sage-kitchen-remodel/.
 title: "Sage Green Kitchen with Gold Pendant Lighting"
 slug: "sage-green-kitchen-gold-fixtures"
 category: "kitchens-cabinetry"
@@ -32,7 +34,7 @@ images:
     stage: "after"
 publishable: true
 privacyReviewed: true
-published: true
+published: false
 seoTitle: "Sage Green Kitchen Remodel with Gold Fixtures | EYS Handyman"
 metaDescription: "A sage green and warm white kitchen remodel with quartz counters and gold pendant lighting, by Elevate Your Space Handyman."
 ---

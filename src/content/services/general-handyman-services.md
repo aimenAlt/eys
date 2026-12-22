@@ -21,7 +21,6 @@ priceFactors:
   - "Number of items on the list"
   - "Materials needed"
   - "Complexity of individual tasks"
-  - "Same-day vs scheduled visit"
 process:
   - "Send your full punch list with photos"
   - "Receive an itemized estimate"
@@ -29,7 +28,7 @@ process:
   - "Complete the list and clean up"
 faqs:
   - question: "How many items can you handle in one visit?"
-    answer: "Most punch lists of 5–15 items can be handled in a single visit, depending on scope. Send your list and we will confirm."
+    answer: "It depends on the items. Ten quick items can take less time than three that each need a diagnosis and a part. Send your list and we will tell you what fits."
   - question: "Do you do electrical or plumbing work?"
     answer: "We handle light fixture swaps and minor tasks. Licensed trade support is coordinated when required."
   - question: "Is there a minimum charge?"

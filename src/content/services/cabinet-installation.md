@@ -31,14 +31,14 @@ faqs:
   - question: "Do you install IKEA and store-bought cabinets?"
     answer: "Yes. We install RTA and pre-built cabinetry with careful leveling and secure wall fastening."
   - question: "Can you install bathroom vanities?"
-    answer: "Absolutely. Vanity installation including leveling and securing to studs is a common request."
+    answer: "Yes. We install vanities, including leveling them and securing them to the studs."
   - question: "Do you build custom cabinets from scratch?"
     answer: "We install and finish cabinetry and built-ins. Full custom fabrication is scoped on request."
   - question: "Do you offer free estimates for cabinet installation?"
     answer: "Yes. Send cabinet photos, model numbers if purchased, and room details for a free estimate before we schedule."
 ---
 
-Cabinet installation and hardware work change how a kitchen or bath feels every single day. Elevate Your Space installs cabinets and premium hardware in Katy, Fulshear and the surrounding cities with level runs, solid anchoring, and protection for surrounding finishes. If you need a handyman who treats veneers, floors, and adjacent trim with care — not a rushed “close enough” hang — this is the work we do constantly for local homeowners.
+Cabinet installation and hardware work change how a kitchen or bath feels every single day. Elevate Your Space installs cabinets and premium hardware in Katy, Fulshear and the surrounding cities with level runs, solid anchoring, and protection for surrounding finishes. If you need a handyman who treats veneers, floors, and adjacent trim with care — not a rushed “close enough” hang — this is work we do for local homeowners.
 
 ## Who this is for
 
@@ -57,7 +57,7 @@ A typical visit includes confirming wall conditions and stud locations, protecti
 
 ## Local examples
 
-[Tamarron](/service-areas/katy/tamarron-handyman/) and other production communities frequently request hardware upgrades that instantly elevate builder cabinets. [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and older Katy homes more often need replacements or repairs that respect existing layouts and trim profiles. Luxury [Cane Island](/service-areas/katy/cane-island-handyman/) projects demand extra floor and finish protection during install. In [Sunterra](/service-areas/katy/sunterra-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/), vanity and laundry cabinet installs are popular move-in upgrades. [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Towne Lake kitchens often pair new hardware with lighting or paint refreshes for a cohesive update that still feels like the same home — just better finished.
+[Tamarron](/service-areas/katy/tamarron-handyman/) and other production communities are good places for a hardware upgrade, because new pulls and hinges change the look of builder cabinets quickly. [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and older Katy homes more often need replacements or repairs that respect existing layouts and trim profiles. Luxury [Cane Island](/service-areas/katy/cane-island-handyman/) projects demand extra floor and finish protection during install. In [Sunterra](/service-areas/katy/sunterra-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/), vanity and laundry cabinet installs are popular move-in upgrades. [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Towne Lake kitchens often pair new hardware with lighting or paint refreshes for a cohesive update that still feels like the same home — just better finished.
 
 ## See our work and related services
 

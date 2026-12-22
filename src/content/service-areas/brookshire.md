@@ -59,7 +59,7 @@ The 77423 ZIP code also reaches Fulshear-side neighborhoods such as Jordan Ranch
 
 Brookshire's older streets and homes need a different kind of help: [drywall repair](/services/drywall-repair/), [door repair and installation](/services/door-repair-installation/), [painting](/services/painting/) and trim touch-ups, fixture replacements and the small repairs that pile up over the years. EYS scopes each job from your photos and list, protects floors and furniture, and cleans up before leaving.
 
-When a project needs electrical work beyond a straightforward fixture swap, EYS coordinates qualified electricians alongside the installation so you still deal with one point of contact.
+When a project includes electrical work, EYS coordinates it alongside the installation, so you still deal with one point of contact.
 
 ### Bigger projects
 

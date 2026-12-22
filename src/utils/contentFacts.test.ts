@@ -52,4 +52,29 @@ for (const { name, text } of files.filter((f) => f.name.startsWith('reviews/')))
   }
 }
 
+// Nothing we cannot back up. In July and December 2026 AI-written copy put "one
+// of our most requested services", named packages that did not exist, HEPA
+// equipment and "damage-free" promises on live pages. The business's own records
+// supported none of them. Say what we do, not how popular it is.
+const unprovable: [string, RegExp][] = [
+  ['a demand claim', /most[- ](?:requested|popular)|highly (?:requested|sought)|incredibly popular|one of our most|common requests?\b|frequent(?:ly)? (?:request|book)|often request|we (?:frequently|routinely|regularly) (?:work|install|mount)\b/i],
+  ['a promise we cannot keep', /\bHEPA\b|damage-free|zero (?:splinter|debris|damage)|complete satisfaction|(?:strictly|exactly) on (?:time|schedule)/i],
+  ['a package that does not exist', /\\"[^"\\]*(?:Package|Upgrade)\.?\\"/],
+];
+const live = files.filter((f) => /^(communities|service-areas|services|blog)\//.test(f.name) && /^published: true$/m.test(f.text));
+const claims = live.flatMap(({ name, text }) =>
+  unprovable.flatMap(([kind, pattern]) => {
+    const hit = text.match(pattern);
+    return hit ? [`${name}: ${kind}, "${hit[0]}"`] : [];
+  }),
+);
+assert.ok(live.length > 40, 'live content pages found');
+assert.deepEqual(claims, [], `Claims nothing in our records supports:\n${claims.join('\n')}`);
+
+// One job, one project page. Two kitchens and two chandeliers were the same photos twice.
+const leads = files
+  .filter((f) => f.name.startsWith('projects/') && /^published: true$/m.test(f.text))
+  .map((f) => ({ name: f.name, id: f.text.match(/^leadImage: ".*?-(p\d+)-\d+\./m)?.[1] ?? f.name }));
+assert.equal(new Set(leads.map((l) => l.id)).size, leads.length, 'two project pages lead with photos of the same job');
+
 console.log('contentFacts.test.ts: ok');

@@ -116,10 +116,10 @@ export const vanImages = {
      */
     bath: {
       src: '/images/projects/modern-bath-remodel/eys-bathroom-remodeling-walk-in-shower-floating-vanity-after-01.jpg',
-      alt: 'Finished bathroom remodel with a glass walk-in shower, large-format stone-look tile, floating double vanity, backlit mirrors, and matte black fixtures',
+      alt: 'Design example of a bathroom with a glass walk-in shower, large-format stone-look tile, floating double vanity, backlit mirrors, and matte black fixtures',
       width: 1800,
       height: 1200,
-      label: 'Bathroom Remodel · The Look We Build To',
+      label: 'Design example, not an EYS project',
     },
   },
   /** Backs the closing CTA. Deliberately a frame shown nowhere else on the page. */

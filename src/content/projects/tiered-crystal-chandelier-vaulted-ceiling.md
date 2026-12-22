@@ -1,4 +1,6 @@
 ---
+# UNPUBLISHED 2026-12-22: this is the same photo of the same chandelier as vaulted-crystal-chandelier, so one job was shown as two.
+# The file is kept for history only; /our-work/tiered-crystal-chandelier-vaulted-ceiling/ now 301s to /our-work/vaulted-crystal-chandelier/.
 title: "Tiered Crystal Chandelier in a Vaulted Living Room"
 slug: "tiered-crystal-chandelier-vaulted-ceiling"
 category: "fixtures-installations"
@@ -20,7 +22,7 @@ images:
     stage: "after"
 publishable: true
 privacyReviewed: true
-published: true
+published: false
 seoTitle: "Tiered Crystal Chandelier Installation | EYS Handyman"
 metaDescription: "Large tiered crystal chandelier installed in a vaulted living room ceiling, by Elevate Your Space Handyman."
 ---

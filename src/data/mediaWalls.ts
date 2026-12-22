@@ -99,7 +99,7 @@ export const mediaWallsLanding = {
     'Real custom media-wall builds — not just a TV bracket on drywall',
     'Carpentry, drywall, and electrical coordinated under one estimate — licensed electricians brought in when the scope needs them',
     'Clean TV integration, cable paths, and finish details planned together',
-    'Fireplace, niche, and slat-wall experience in Bridgeland, Towne Lake, Cross Creek Ranch, and Cane Island homes',
+    'Fireplace, niche, and slat-wall builds shown in our own project photos',
     'Veteran-owned, owner-led craftsmanship based in Katy',
     'Respect for your home — careful protection and clean completion',
     'Clear project estimates before work begins',

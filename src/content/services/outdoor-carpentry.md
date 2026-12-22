@@ -118,7 +118,7 @@ Send photos of what came down. We will tell you whether it is a section repair, 
 
 Outdoor pricing is mostly geometry and access. Linear feet of fence or square feet of deck sets the floor. Then: how much is genuinely repair versus rebuild; whether you are in pressure-treated pine or cedar; whether posts get reset in concrete or converted to steel; how hard the work area is to reach with materials through a side gate; how deep the footings need to go; and whether lighting or fans are going into the structure.
 
-We price outdoor work three ways depending on what it is — booked hourly time for small defined repairs, a fixed price for a scoped repair, and a project quote for structures. Send photos and we will tell you which one you are looking at before you commit to anything.
+We price outdoor work three ways depending on what it is — a booked To-Do List Visit for small defined repairs, a fixed price for a scoped repair, and a project quote for structures. Send photos and we will tell you which one you are looking at before you commit to anything.
 
 ## Power in the structure
 

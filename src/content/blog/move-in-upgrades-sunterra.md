@@ -2,7 +2,7 @@
 title: "Move-In Upgrades for New Sunterra Homes"
 slug: "move-in-upgrades-sunterra"
 seoTitle: "Move-In Upgrades for New Sunterra Homes | EYS Handyman"
-metaDescription: "Planning a move to Sunterra in Katy? Here are the most-requested post-closing handyman upgrades for new construction homes."
+metaDescription: "Planning a move to Sunterra in Katy? Here are the post-closing handyman upgrades worth planning for a new construction home."
 summary: "The essential move-in punch list for Sunterra buyers — from ceiling fans to garage storage."
 publishedAt: 2025-12-01
 tags: ["Sunterra", "Katy", "Move-In"]

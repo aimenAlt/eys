@@ -3,7 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import SiteImage from '../ui/SiteImage.astro';
 import { imageOrPlaceholder } from '../../data/images';
 import { projectCategoryLabel } from '../../data/projectCategories';
-import { projectHref, projectLocationLabel } from '../../data/projects';
+import { beforeLabelFor, projectCompletedLabel, projectHref, projectLocationLabel } from '../../data/projects';
 
 interface Props {
   project: CollectionEntry<'projects'>;
@@ -26,6 +26,7 @@ const href = projectHref(data.slug);
 const location = projectLocationLabel(data);
 const photoCount = data.images.length;
 const hasBeforeAfter = Boolean(data.beforeAfter);
+const completed = projectCompletedLabel(data);
 const categoryLabel = projectCategoryLabel(data.category);
 ---
 
@@ -69,11 +70,11 @@ const categoryLabel = projectCategoryLabel(data.category);
       </h3>
       {
         location && (
-          <p class="text-sm text-brand-muted mb-2">{location}</p>
+          <p class="text-sm text-brand-muted mb-2">{location}{completed && ` · ${completed}`}</p>
         )
       }
       <p class="text-sm text-neutral-600 m-0">
-        {hasBeforeAfter && <span>Before &amp; After · </span>}
+        {hasBeforeAfter && <span>{beforeLabelFor(data)} &amp; After · </span>}
         <span>
           {photoCount} Photo{photoCount === 1 ? '' : 's'}
         </span>

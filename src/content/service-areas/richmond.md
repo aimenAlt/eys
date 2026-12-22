@@ -25,22 +25,22 @@ servicesAvailable:
   - "custom-carpentry"
 faqs:
   - question: "Which Richmond master-planned communities do you serve?"
-    answer: "We regularly work in Aliana (77407), Harvest Green, Veranda (77469), and established Fort Bend neighborhoods including Pecan Grove. Share your address when requesting an estimate so we can confirm scheduling."
+    answer: "We serve Aliana (77407), Harvest Green, Veranda (77469), and established Fort Bend neighborhoods including Pecan Grove. Share your address when requesting an estimate so we can confirm scheduling."
   - question: "Do you serve The Lagos at Aliana or other 55+ sections?"
     answer: "Yes. We provide quiet, detail-oriented service in The Lagos and similar active-adult neighborhoods — fixture updates, shelving, garage organization, and scoped punch-list work with floor protection throughout."
   - question: "Can you build modern farmhouse features like shiplap or mudroom benches?"
-    answer: "Absolutely. Harvest Green and other Richmond communities with farmhouse-influenced architecture frequently request shiplap accent walls, board-and-batten, and custom mudroom drop-zones for gardening gear and outdoor shoes."
+    answer: "Yes. Shiplap accent walls, board-and-batten and custom mudroom drop-zones suit Harvest Green and other Richmond communities with farmhouse-influenced architecture."
   - question: "Do you install outdoor ceiling fans on front porches?"
-    answer: "Yes. Veranda’s front-porch lifestyle makes outdoor-rated porch fans one of our most requested Richmond services — essential for comfortable evenings during Fort Bend summers."
+    answer: "Outdoor-rated fans can go on a covered porch or patio where there is a fan-rated box and wiring. Send a photo of the porch ceiling and we will tell you what the job needs."
   - question: "Can you help with garage storage for outdoor and farm gear?"
-    answer: "Yes. Overhead racks anchored into ceiling joists are popular in Aliana and Harvest Green for bikes, seasonal decor, and gardening equipment from the Village Farm — freeing floor space for vehicles."
+    answer: "Yes. We install overhead racks anchored into the ceiling joists for bikes, seasonal decor, and gardening equipment from the Village Farm, which frees floor space for vehicles."
   - question: "How do I get an estimate for a Richmond project?"
     answer: "Use our contact form or book page with photos and a project list. Elevate Your Space returns a clear, itemized estimate before work begins."
 ---
 
 ## Handyman and home upgrades across Richmond, Fort Bend County
 
-Richmond is not one housing market — it is several living side by side. Historic downtown properties, established estates in **Pecan Grove**, and a wave of master-planned communities each demand a different approach to home improvement. Fort Bend County as a whole has grown from roughly 354,000 residents in 2000 to nearly 954,000 in 2025, and county projections point toward 1 million residents by 2030 — growth that keeps new-construction move-in work steady across Richmond's communities. Elevate Your Space Handyman (EYS) serves Fort Bend homeowners across that spectrum, with concentrated work in three distinctive communities: **Aliana**, **Harvest Green**, and **Veranda**.
+Richmond is not one housing market — it is several living side by side. Historic downtown properties, established estates in **Pecan Grove**, and a wave of master-planned communities each demand a different approach to home improvement. Fort Bend County as a whole has grown from roughly 354,000 residents in 2000 to more than 950,000 today, and county projections point toward 1 million residents by 2030 — growth that keeps new-construction move-in work steady across Richmond's communities. Elevate Your Space Handyman (EYS) serves Fort Bend homeowners across that spectrum, with concentrated work in three distinctive communities: **Aliana**, **Harvest Green**, and **Veranda**.
 
 Each neighborhood has its own identity, architectural character, and typical project list. EYS adjusts scope and materials accordingly — whether you need [drywall repair](/services/drywall-repair/) in a 1990s subdivision or a custom shiplap wall in a modern farmhouse build.
 
@@ -82,7 +82,7 @@ Life in Harvest Green means getting hands dirty at the farm, picking up produce 
 
 Projects in Veranda reflect porch-centric living and community pride:
 
-- **Outdoor-rated ceiling fans on front porches** — among the most requested services for comfortable Fort Bend evenings
+- **Outdoor-rated ceiling fans on front porches** — for comfortable Fort Bend evenings
 - **Patio furniture assembly** — rocking chairs, sectionals, and dining sets for porch and backyard spaces
 - **Patio TV mounting** for outdoor movie nights with neighbors
 - **Trim work and wainscoting** that matches Veranda’s traditional architectural details

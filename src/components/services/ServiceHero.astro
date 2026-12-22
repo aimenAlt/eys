@@ -10,7 +10,7 @@ import SiteImage from '../ui/SiteImage.astro';
 import { imagePlaceholder, resolveServiceHero } from '../../data/images';
 import { contentMaxClass, contentPaddingClass } from '../../data/layout';
 import { projectEstimateRequestUrl, requestFirstServiceHero } from '../../data/requestFirstCtas';
-import { highCeilingJobberUrl } from '../../data/curtainLanding';
+import { regularCeilingJobberUrl } from '../../data/curtainLanding';
 
 interface ServiceData {
   heroTitle?: string;
@@ -119,7 +119,7 @@ const primary = primaryCta();
  */
 const requestFirst = requestFirstServiceHero[service.slug];
 const requestFirstUrl = requestFirst ? projectEstimateRequestUrl(requestFirst.eysForm) ?? '/contact/' : undefined;
-const bookingSecondaryUrl = requestFirst ? highCeilingJobberUrl() : undefined;
+const bookingSecondaryUrl = requestFirst ? regularCeilingJobberUrl() : undefined;
 ---
 
 <section class="eys-page-hero eys-on-dark" aria-labelledby="service-hero" data-analytics-section="hero">
@@ -172,7 +172,7 @@ const bookingSecondaryUrl = requestFirst ? highCeilingJobberUrl() : undefined;
                 href={bookingSecondaryUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                data-booking-type="high_ceiling_curtain"
+                data-booking-type="regular_ceiling_curtain"
                 data-service-type="high_ceiling_curtain"
                 data-curtain-cta="high_ceiling"
                 data-cta-location="service_hero_booking"

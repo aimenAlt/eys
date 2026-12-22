@@ -279,7 +279,7 @@ export function startFaqs() {
     {
       question: 'What if my project does not fit one of these?',
       answer:
-        'Use General Quote. We take on all types of jobs, big or small. Send photos and a short description, and we will confirm the right next step.',
+        'Use General Quote. We take on most home repair, installation and upgrade jobs. Send photos and a short description, and we will confirm the right next step.',
     },
     {
       question: 'Can I just call instead of booking online?',

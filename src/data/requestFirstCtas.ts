@@ -25,6 +25,8 @@ export const requestFirstServiceHero: Partial<
     label: 'Send photos of your windows',
     eysForm: 'curtains-request',
     ctaLocation: 'curtain_hero_request',
-    secondaryLabel: 'Prefer to pick a time? See high-ceiling installation times & book',
+    // This page is about standard-height windows, so it opens the standard form.
+    // It opened the high-ceiling form, at about twice the price, until 2026-12-22.
+    secondaryLabel: 'Prefer to pick a time? Book standard-height windows (11 ft or lower)',
   },
 };
