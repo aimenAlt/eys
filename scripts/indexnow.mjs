@@ -6,11 +6,13 @@
  *   node scripts/indexnow.mjs submit    (after deploy)
  *
  * prepare
- *   - Hashes every sitemap URL: title + meta description + canonical + the
- *     <main id="main-content"> region (header, footer, nav and JSON-LD stay out,
- *     so template-wide edits never move a page).
+ *   - Hashes every sitemap URL: title + meta description + canonical + the words,
+ *     links and pictures of <main id="main-content">. Header, footer, nav,
+ *     JSON-LD, script and style file names, and blocks marked data-shared stay
+ *     out, so template-wide edits never move a page.
  *   - Diffs against the live manifest (https://www.eyshandyman.com/indexnow-manifest.json).
- *     No live manifest (first run) = every URL counts as added.
+ *     No live manifest (first run) = every URL counts as added. A live manifest
+ *     hashed by older rules (hashVersion) = each page is compared with its live copy.
  *   - Writes dist/indexnow-manifest.json: { url: { hash, lastmod } }. Unchanged
  *     hash keeps its previous lastmod; added or changed gets the deploy time.
  *   - Rewrites each <lastmod> in dist/sitemap-0.xml from the manifest and sets
@@ -27,7 +29,7 @@
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { extractMain, shortHash } from './lib/page-content.mjs';
+import { HASH_VERSION, contentKey, shortHash } from './lib/page-content.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
 const DIST = join(ROOT, 'dist');
@@ -58,10 +60,28 @@ function metaContent(html, name) {
   return tag?.match(/\scontent\s*=\s*"([^"]*)"/i)?.[1] ?? '';
 }
 
-function pageHash(html) {
+function pageHash(html, options) {
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? '';
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]*)"/i)?.[1] ?? '';
-  return shortHash([title, metaContent(html, 'description'), canonical, extractMain(html) ?? ''].join('\n'));
+  return shortHash([title, metaContent(html, 'description'), canonical, contentKey(html, options) ?? ''].join('\n'));
+}
+
+/**
+ * Same page as the one live now? Used once, when the live manifest was hashed by
+ * older rules: prepare runs before the deploy, so the live site is the previous
+ * build. A page that cannot be read counts as changed.
+ */
+async function sameAsLive(url, html) {
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const res = await fetch(`${url}?cb=${Date.now()}`, { headers: { 'cache-control': 'no-cache' } });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return pageHash(await res.text(), { keepShared: true }) === pageHash(html, { keepShared: true });
+    } catch {
+      await new Promise((r) => setTimeout(r, 1000 * attempt));
+    }
+  }
+  return false;
 }
 
 function distFile(url) {
@@ -99,17 +119,25 @@ async function prepare() {
 
   const previous = await fetchLiveManifest();
   const prevUrls = previous?.urls ?? {};
-  const manifest = { generatedAt: deployTime, urls: {} };
+  const manifest = { generatedAt: deployTime, hashVersion: HASH_VERSION, urls: {} };
   const added = [];
   const changed = [];
 
-  for (const url of urls) {
-    const hash = pageHash(await readFile(distFile(url), 'utf8'));
+  const olderRules = previous !== null && previous.hashVersion !== HASH_VERSION;
+  const compare = async (url) => {
+    const html = await readFile(distFile(url), 'utf8');
+    const hash = pageHash(html);
     const prev = prevUrls[url];
-    if (!prev) added.push(url);
-    else if (prev.hash !== hash) changed.push(url);
-    const keep = prev && prev.hash === hash && prev.lastmod;
-    manifest.urls[url] = { hash, lastmod: keep ? prev.lastmod : deployTime };
+    const same = Boolean(prev) && (olderRules ? await sameAsLive(url, html) : prev.hash === hash);
+    return { url, hash, prev, same };
+  };
+  // Eight at a time: the comparison with the live pages is 88 requests.
+  for (let i = 0; i < urls.length; i += 8) {
+    for (const { url, hash, prev, same } of await Promise.all(urls.slice(i, i + 8).map(compare))) {
+      if (!prev) added.push(url);
+      else if (!same) changed.push(url);
+      manifest.urls[url] = { hash, lastmod: same && prev.lastmod ? prev.lastmod : deployTime };
+    }
   }
   const removed = Object.keys(prevUrls).filter((url) => !(url in manifest.urls));
 
@@ -130,7 +158,7 @@ async function prepare() {
 
   await summary([
     '### IndexNow prepare',
-    previous ? '- Compared against the live manifest.' : '- No live manifest yet (first run): every sitemap URL is submitted once.',
+    previous ? `- Compared against the live ${olderRules ? 'pages (the live manifest used older hash rules)' : 'manifest'}.` : '- No live manifest yet (first run): every sitemap URL is submitted once.',
     `- ${urls.length} sitemap URLs: ${added.length} added, ${changed.length} changed, ${removed.length} removed, ${urls.length - added.length - changed.length} unchanged.`,
     `- Newest sitemap lastmod: ${newest}`,
     ...[...added.map((u) => `  - added ${u}`), ...changed.map((u) => `  - changed ${u}`), ...removed.map((u) => `  - removed ${u}`)].slice(0, 120),

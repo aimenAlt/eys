@@ -49,9 +49,9 @@ Furniture assembly sounds simple until you are staring at fifty identical fasten
 
 ## Who this is for
 
-- New-home buyers in [Sunterra](/service-areas/katy/), [Jordan Ranch](/service-areas/fulshear/), and [Tamarron](/service-areas/katy/) knocking out move-in lists
-- New-build families in Elyson, [Bridgeland](/service-areas/cypress/), and Aliana furnishing bedrooms and home offices right after closing
-- Families assembling patio sets before a gathering in Towne Lake or [Cross Creek Ranch](/service-areas/fulshear/)
+- New-home buyers in [Sunterra](/service-areas/katy/sunterra-handyman/), [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/), and [Tamarron](/service-areas/katy/tamarron-handyman/) knocking out move-in lists
+- New-build families in Elyson, [Bridgeland](/service-areas/cypress/bridgeland-handyman/), and Aliana furnishing bedrooms and home offices right after closing
+- Families assembling patio sets before a gathering in Towne Lake or [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/)
 - Home offices that need desks and shelving built correctly and anchored when tall
 - Anyone who bought quality furniture and wants it built correctly the first time
 

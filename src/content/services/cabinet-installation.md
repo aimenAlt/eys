@@ -57,7 +57,7 @@ A typical visit includes confirming wall conditions and stud locations, protecti
 
 ## Local examples
 
-[Tamarron](/service-areas/katy/) and other production communities frequently request hardware upgrades that instantly elevate builder cabinets. [Cinco Ranch](/service-areas/katy/) and older Katy homes more often need replacements or repairs that respect existing layouts and trim profiles. Luxury [Cane Island](/service-areas/katy/) projects demand extra floor and finish protection during install. In [Sunterra](/service-areas/katy/) and [Jordan Ranch](/service-areas/fulshear/), vanity and laundry cabinet installs are popular move-in upgrades. [Bridgeland](/service-areas/cypress/) and Towne Lake kitchens often pair new hardware with lighting or paint refreshes for a cohesive update that still feels like the same home — just better finished.
+[Tamarron](/service-areas/katy/tamarron-handyman/) and other production communities frequently request hardware upgrades that instantly elevate builder cabinets. [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and older Katy homes more often need replacements or repairs that respect existing layouts and trim profiles. Luxury [Cane Island](/service-areas/katy/cane-island-handyman/) projects demand extra floor and finish protection during install. In [Sunterra](/service-areas/katy/sunterra-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/), vanity and laundry cabinet installs are popular move-in upgrades. [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Towne Lake kitchens often pair new hardware with lighting or paint refreshes for a cohesive update that still feels like the same home — just better finished.
 
 ## See our work and related services
 

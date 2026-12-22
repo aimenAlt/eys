@@ -16,8 +16,9 @@
  * is lost) — it just marks them pending like everything else; `next` won't
  * surface them ahead of older pending pages unless the backlog is clear.
  *
- * Content-change re-requeue: `sync` also hashes the <main id="main-content">
- * region of each already-requested page's built HTML (dist/<path>index.html)
+ * Content-change re-requeue: `sync` also hashes the words, links and pictures
+ * in <main id="main-content"> of each already-requested page's built HTML
+ * (dist/<path>index.html; script names and shared blocks do not count)
  * and compares it to the hash captured when that page was last marked
  * requested. If the content has genuinely changed AND it's been at least
  * COOLDOWN_DAYS since the last request, the page is requeued to 'pending'
@@ -39,7 +40,7 @@
  */
 import { readFile, writeFile, access } from 'node:fs/promises';
 import { join } from 'node:path';
-import { extractMain, shortHash } from './lib/page-content.mjs';
+import { HASH_VERSION, contentKey, extractMain, shortHash } from './lib/page-content.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
 const LOG_PATH = join(ROOT, 'docs/gsc-indexing-log.json');
@@ -91,8 +92,9 @@ async function saveLog(log) {
   await writeFile(LOG_PATH, JSON.stringify(log, null, 2) + '\n');
 }
 
-/** Hash of the <main id="main-content"> region of a built page's HTML, so shared
- * header/footer/nav edits don't count as a content change for every page. Returns
+/** Hash of a built page's own content (contentKey), so shared header, footer and
+ * nav edits, script names and shared blocks don't count as a content change for
+ * every page. `legacy` is the raw <main> hash used before HASH_VERSION 2. Returns
  * null if the file doesn't exist (page removed) or has no <main> tag. */
 async function hashPageContent(pathname) {
   const filePath = join(ROOT, 'dist', pathname, 'index.html');
@@ -103,7 +105,7 @@ async function hashPageContent(pathname) {
     return null;
   }
   const main = extractMain(html);
-  return main === null ? null : shortHash(main);
+  return main === null ? null : { hash: shortHash(contentKey(html)), legacy: shortHash(main) };
 }
 
 function daysSince(dateStr) {
@@ -170,15 +172,17 @@ async function cmdSync() {
   const baselined = [];
   for (const entry of log.pages) {
     if (entry.status !== 'requested') continue;
-    const currentHash = await hashPageContent(entry.path);
-    if (currentHash === null) continue; // page missing from this build; leave as-is
-    if (entry.content_hash == null) {
-      // No prior baseline (first run after this feature was added, or never hashed). Capture one now.
-      entry.content_hash = currentHash;
+    const current = await hashPageContent(entry.path);
+    if (current === null) continue; // page missing from this build; leave as-is
+    const olderBaseline = entry.content_hash != null && entry.content_hash_version !== HASH_VERSION;
+    if (entry.content_hash == null || (olderBaseline && entry.content_hash === current.legacy)) {
+      // No prior baseline, or one taken by the older rule for this same page. Capture it by the current rule.
+      entry.content_hash = current.hash;
+      entry.content_hash_version = HASH_VERSION;
       baselined.push(entry.path);
       continue;
     }
-    if (currentHash !== entry.content_hash) {
+    if (olderBaseline || current.hash !== entry.content_hash) {
       if (cooldownOk(entry)) {
         entry.status = 'pending';
         entry.last_content_change_detected_at = new Date().toISOString().slice(0, 10);
@@ -229,7 +233,8 @@ async function cmdMark(url) {
   entry.first_requested_at ??= today;
   entry.last_requested_at = today;
   entry.times_requested = (entry.times_requested ?? 0) + 1;
-  entry.content_hash = await hashPageContent(path); // baseline as of this request
+  entry.content_hash = (await hashPageContent(path))?.hash ?? null; // baseline as of this request
+  entry.content_hash_version = HASH_VERSION;
   delete entry.last_content_change_detected_at;
   await saveLog(log);
   console.log(`Marked requested: ${path} (${entry.times_requested}x)`);

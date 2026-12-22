@@ -15,7 +15,8 @@ const proofLine = locationName
   : `${ratingLabel} ★ · ${reviewLabel} Google reviews`;
 ---
 
-<div class="bg-brand-lightbg border-y border-neutral-200 py-3">
+{/* data-shared: a new rating must not re-date every page in the sitemap (scripts/lib/page-content.mjs). */}
+<div data-shared class="bg-brand-lightbg border-y border-neutral-200 py-3">
   <div class:list={['mx-auto flex flex-wrap items-center justify-center gap-2 text-sm text-neutral-700', contentMaxClass, contentPaddingClass]}>
     <svg class="w-5 h-5 flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">
       <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/>

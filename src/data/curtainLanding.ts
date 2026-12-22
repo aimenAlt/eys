@@ -185,8 +185,8 @@ export type CurtainOfferPrice = {
  * through, while that offer is active; the plain list price once it isn't.
  *
  * Every caller (hero, sticky bar, final CTA) goes through this one function,
- * so ending the offer is still just flipping `active` to false in offers.ts
- * (done once the endDate passes) — nothing here needs editing to match.
+ * so when the offer's `endDate` in offers.ts passes, every one of them goes
+ * back to the list price — nothing here needs editing to match.
  */
 export function curtainOfferPrice(product: 'rod' | 'track'): CurtainOfferPrice {
   const item = curtainPricing.highCeiling[product];

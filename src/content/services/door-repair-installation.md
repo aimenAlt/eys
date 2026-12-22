@@ -51,7 +51,7 @@ Doors take daily abuse — humidity, settling slabs, kids, pets, and years of op
 ## Who calls us for doors
 
 - Homeowners with sticky or out-of-square interior doors in 1990s–2000s Katy homes
-- New-build buyers adding or upgrading doors after closing in Fulshear and [Tamarron](/service-areas/katy/)
+- New-build buyers adding or upgrading doors after closing in Fulshear and [Tamarron](/service-areas/katy/tamarron-handyman/)
 - Sellers who need doors and hardware looking sharp before showings
 - Richmond porch-focused homes where exterior-facing doors are part of the curb appeal
 
@@ -96,7 +96,7 @@ In a master-planned community, a new front door style or color may need HOA appr
 
 ## Local examples
 
-Gulf Coast humidity is tough on wood doors in [Cinco Ranch](/service-areas/katy/) and older Cypress neighborhoods — swings in moisture make wood doors expand and contract, while the expansive clay soils common across West Houston shift with rainfall and shrink in dry spells, gradually moving door frames just enough to throw off a latch or reveal. New production homes around Tamarron and [Jordan Ranch](/service-areas/fulshear/) more often need hardware and alignment tweaks after settling into daily use. [Veranda](/service-areas/richmond/) and similar Richmond communities often pair door work with outdoor living upgrades — fans, patio furniture assembly, and porch-facing finishes. In [Bridgeland](/service-areas/cypress/) and Towne Lake, French doors and interior upgrades show up frequently when families refresh a main living space.
+Gulf Coast humidity is tough on wood doors in [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and older Cypress neighborhoods — swings in moisture make wood doors expand and contract, while the expansive clay soils common across West Houston shift with rainfall and shrink in dry spells, gradually moving door frames just enough to throw off a latch or reveal. New production homes around Tamarron and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/) more often need hardware and alignment tweaks after settling into daily use. [Veranda](/service-areas/richmond/veranda-handyman/) and similar Richmond communities often pair door work with outdoor living upgrades — fans, patio furniture assembly, and porch-facing finishes. In [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Towne Lake, French doors and interior upgrades show up frequently when families refresh a main living space.
 
 ## Repair or replace?
 

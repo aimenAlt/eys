@@ -108,10 +108,13 @@ export function faqPage(faqs: FaqItem[]) {
   };
 }
 
-export function localBusinessForArea(cityName: string, pageUrl: string) {
+/**
+ * The business on a city or community page. Same `@id`, so the same `url`: this
+ * is one business that serves an area, not a branch with its own address.
+ */
+export function localBusinessForArea(cityName: string) {
   return {
     ...canonicalBusinessNode(),
-    url: pageUrl,
     areaServed: {
       '@type': 'City',
       name: cityName,
@@ -255,7 +258,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: 'We just moved into a new build. Can you handle the move-in list?',
     answer:
-      'Yes. In new communities such as Sunterra, Elyson and Tamarron in Katy, Jordan Ranch and Cross Creek Ranch in Fulshear, and Bridgeland in Cypress, the list is mostly additions: TV mounts on fresh drywall, curtains, shelves, furniture assembly, cabinet hardware and garage storage. A Handyman To-Do List Visit can work through the whole list in one appointment. Defects the builder covers should go to the builder first, since they are responsible for fixing their own work.',
+      'Yes. In new communities such as Sunterra, Elyson and Tamarron in Katy, Jordan Ranch and Cross Creek Ranch in Fulshear, and Bridgeland in Cypress, the list is mostly additions: TV mounts on fresh drywall, curtains, shelves, furniture assembly, cabinet hardware and garage storage. A Handyman To-Do List Visit reserves a block of time and works through that list in your priority order; if the list is longer than the block, we tell you before going over. Defects the builder covers should go to the builder first, since they are responsible for fixing their own work.',
   },
   {
     question: 'What happens if a job turns out bigger than it looked?',

@@ -57,7 +57,7 @@ Furniture and TV anchoring go into wood studs whenever possible; where a stud is
 
 ## Where babyproofing requests come from
 
-Young-family new-build communities like Elyson, [Sunterra](/service-areas/katy/), and [Cross Creek Ranch](/service-areas/fulshear/) see the most babyproofing requests, often timed around a new baby or a toddler's first steps. It's also common to pair babyproofing with a [furniture assembly](/services/furniture-assembly/) visit when a nursery is being set up from scratch — anchoring the new dresser or bookcase as it's assembled rather than as a separate trip.
+Young-family new-build communities like Elyson, [Sunterra](/service-areas/katy/sunterra-handyman/), and [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/) see the most babyproofing requests, often timed around a new baby or a toddler's first steps. It's also common to pair babyproofing with a [furniture assembly](/services/furniture-assembly/) visit when a nursery is being set up from scratch — anchoring the new dresser or bookcase as it's assembled rather than as a separate trip.
 
 ## Related services and next steps
 

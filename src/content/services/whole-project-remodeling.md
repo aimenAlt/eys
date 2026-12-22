@@ -73,7 +73,7 @@ Run as three separate hires, that is three schedules, three estimates, and two h
 
 ## Local context
 
-New builds across Sunterra, [Cane Island](/service-areas/katy/), and [Bridgeland](/service-areas/cypress/) frequently want a feature wall or built-in finished properly rather than assembled piecemeal. Established [Cinco Ranch](/service-areas/katy/) homes more often need a dated room brought forward, which usually means carpentry and drywall together, and sometimes electrical.
+New builds across Sunterra, [Cane Island](/service-areas/katy/cane-island-handyman/), and [Bridgeland](/service-areas/cypress/bridgeland-handyman/) frequently want a feature wall or built-in finished properly rather than assembled piecemeal. Established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes more often need a dated room brought forward, which usually means carpentry and drywall together, and sometimes electrical.
 
 ## Related services and next steps
 

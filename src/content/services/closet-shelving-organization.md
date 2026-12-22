@@ -99,7 +99,7 @@ A closet project is also the natural time to replace a hinged closet door that b
 
 ## Closet work around Katy and Fulshear
 
-In new-build communities like Elyson and [Sunterra](/service-areas/katy/) or [Tamarron](/service-areas/katy/), most requests are straightforward reach-in upgrades right after closing — swapping the single builder wire shelf for a real system before the first round of moving boxes gets unpacked. Walk-in pantries in newer Fulshear floor plans tend to get the same treatment in that first month, sized around what the family actually stocks. Cane Island homeowners more often pair closet systems with custom millwork elsewhere in the house, wanting the closet finish to match the rest of the room. Across established Katy neighborhoods, primary-closet refreshes are a common part of preparing a home for resale.
+In new-build communities like Elyson and [Sunterra](/service-areas/katy/sunterra-handyman/) or [Tamarron](/service-areas/katy/tamarron-handyman/), most requests are straightforward reach-in upgrades right after closing — swapping the single builder wire shelf for a real system before the first round of moving boxes gets unpacked. Walk-in pantries in newer Fulshear floor plans tend to get the same treatment in that first month, sized around what the family actually stocks. Cane Island homeowners more often pair closet systems with custom millwork elsewhere in the house, wanting the closet finish to match the rest of the room. Across established Katy neighborhoods, primary-closet refreshes are a common part of preparing a home for resale.
 
 ## Related services and next steps
 

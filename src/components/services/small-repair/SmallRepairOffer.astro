@@ -3,8 +3,8 @@
  * Handyman To-Do List Visit offer band.
  *
  * Anchored at #offer so a Google Business Profile "Link to redeem offer" can
- * point straight at it. Renders nothing when the offer is switched off in
- * src/data/offers.ts — no dead promo band left behind when it expires.
+ * point straight at it. Renders nothing once the offer's end date in
+ * src/data/offers.ts has passed (checked at build) — no dead promo band left behind.
  *
  * Every figure is derived in offers.ts from smallRepairPricing. Do not type a
  * discounted price into this file.

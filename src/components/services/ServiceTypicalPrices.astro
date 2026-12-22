@@ -1,6 +1,11 @@
 ---
 import { contentMaxClass, contentPaddingClass } from '../../data/layout';
-import { formatTypicalItem, typicalPricesFor } from '../../data/pricing/typicalPrices';
+import {
+  formatTypicalItem,
+  priceNoteFor,
+  pricesAsOf,
+  typicalPricesFor,
+} from '../../data/pricing/typicalPrices';
 
 interface Props {
   slug: string;
@@ -31,8 +36,7 @@ const prices = typicalPricesFor(slug);
           ))}
         </dl>
         <p class="mt-6 max-w-3xl text-sm leading-5 text-eys-ink-2">
-          Prices for a typical job in 2026. Height, wall type, access and repairs move them. Your
-          estimate is confirmed from photos.
+          Our standard prices as of {pricesAsOf}. {priceNoteFor(prices)}
         </p>
       </div>
     </section>

@@ -5,7 +5,7 @@ published: true
 seoTitle: "Flooring, Décor & Interior Finish Work in Katy, TX | EYS"
 metaDescription: "Request trim, wall details, decorative installation and clearly scoped interior finish work for Katy and Fulshear homes."
 heroTitle: "Flooring, Décor & Interior Finish Work in Katy & Fulshear"
-summary: "Trim, transitions, accent walls, décor mounting, and clearly scoped interior finish work — not full flooring replacement for every material and moisture scenario."
+summary: "Vinyl plank and laminate floors, room by room, plus the trim, transitions, accent walls and décor mounting that finish a room."
 heroImage: "/images/services/flooring.jpg"
 heroImageAlt: "Dining space with wood-look tile flooring, box-molding accent wall, and chandelier"
 bookingType: "quote-request"
@@ -29,7 +29,7 @@ process:
   - "Install finishes with full area protection"
 faqs:
   - question: "What flooring types do you install?"
-    answer: "EYS focuses on interior finish work — transitions, trim, and flooring-adjacent carpentry — rather than full flooring replacement for every material and moisture scenario. When a specialty flooring contractor should lead the project, we say so upfront."
+    answer: "Floating vinyl plank and click-lock laminate, room by room, including taking up the old floor. Floor tile is on our tile installation page. A floor with an active moisture problem under it needs the source fixed by a specialty contractor first. For any other material, send photos and we will tell you whether it is work we do."
   - question: "Do you handle baseboards and trim with flooring?"
     answer: "Yes. Trim removal, reinstall, and new baseboards are commonly bundled with flooring-adjacent finish projects."
   - question: "Can you add accent walls and décor details?"
@@ -56,7 +56,7 @@ Interior finish work only looks complete when the edges, transitions, and mounti
 
 ## What we handle
 
-Flooring-adjacent finish work, décor mounting, accent walls, board-and-batten details, shelving, and the carpentry that frames a room. We are not a full flooring replacement company for every material and moisture scenario — we will tell you when a specialty flooring contractor is the right lead and where our finishing work adds the most value. When we own the finish scope, we protect adjacent rooms, cut clean transitions, and leave trim painted or ready for paint as agreed.
+Vinyl plank and laminate floors, trim and transitions, accent walls, board-and-batten details, shelving, décor mounting, and the carpentry that frames a room. We protect adjacent rooms, cut clean transitions, and leave trim painted or ready for paint as agreed.
 
 ## Flooring: what we take on and what we hand off
 
@@ -92,7 +92,7 @@ After a leak, it is tempting to swap only the swollen boards. With click-lock fl
 
 ## Local context
 
-Established Katy homes often need careful trim work around older casings when floors change. New [Fulshear](/service-areas/fulshear/) and [Sunterra](/service-areas/katy/) homes need décor and privacy installs quickly after furniture arrives. Richmond communities mix farmhouse décor ([Harvest Green](/service-areas/richmond/)) with resort-style [Aliana](/service-areas/richmond/) living — mounting and finish details should match that character. [Cinco Ranch](/service-areas/katy/) dining and living spaces frequently pair new floors with molding and chandelier updates.
+Established Katy homes often need careful trim work around older casings when floors change. New [Fulshear](/service-areas/fulshear/) and [Sunterra](/service-areas/katy/sunterra-handyman/) homes need décor and privacy installs quickly after furniture arrives. Richmond communities mix farmhouse décor ([Harvest Green](/service-areas/richmond/harvest-green-handyman/)) with resort-style [Aliana](/service-areas/richmond/aliana-handyman/) living — mounting and finish details should match that character. [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) dining and living spaces frequently pair new floors with molding and chandelier updates.
 
 ## Trim, molding and accent walls
 

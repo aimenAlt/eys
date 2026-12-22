@@ -55,7 +55,7 @@ Overhead ceiling racks anchored into joists or trusses — not drywall or drop-c
 
 ## Garage projects around Katy and Fulshear
 
-Cinco Ranch garages commonly need overhead racks for bikes, golf clubs, and seasonal decor in homes that have accumulated gear over years of ownership. In new-build communities like [Sunterra](/service-areas/katy/) and [Tamarron](/service-areas/katy/), garage organization is often one of the first move-in projects once the moving truck is empty and the boxes need somewhere to go. The same timing holds for new construction in Jordan Ranch and the other Fulshear communities, where an empty garage is the easiest room in the house to get right before it fills up.
+Cinco Ranch garages commonly need overhead racks for bikes, golf clubs, and seasonal decor in homes that have accumulated gear over years of ownership. In new-build communities like [Sunterra](/service-areas/katy/sunterra-handyman/) and [Tamarron](/service-areas/katy/tamarron-handyman/), garage organization is often one of the first move-in projects once the moving truck is empty and the boxes need somewhere to go. The same timing holds for new construction in Jordan Ranch and the other Fulshear communities, where an empty garage is the easiest room in the house to get right before it fills up.
 
 ## Related services and next steps
 

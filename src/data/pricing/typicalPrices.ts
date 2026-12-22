@@ -27,14 +27,29 @@ export type TypicalPrices = {
   basis: string;
   /** Subject of the FAQ question: "How much does <faqSubject> cost in Katy and Fulshear?" */
   faqSubject: string;
+  /** The subject is plural: "How much do picture hanging and floating shelves cost". */
+  faqPlural?: true;
+  /** One sentence on what moves this service's price. Its own, never a shared stock line. */
+  priceNote: string;
+  /** Booked by the hour, so there is no estimate to confirm from photos. */
+  bookedVisit?: true;
   items: TypicalPriceItem[];
 };
+
+/**
+ * When these prices were last confirmed. Shown with them, so it is a date and
+ * not a claim about "this year". Change it only when the prices are confirmed
+ * again, never because the calendar moved.
+ */
+export const pricesAsOf = 'December 2026';
 
 export const typicalPrices: Record<string, TypicalPrices> = {
   'tv-mounting': {
     name: 'TV Mounting',
     basis: 'Labor to mount a TV you supply the mount for.',
     faqSubject: 'TV mounting',
+    priceNote:
+      'TV size, the wall, the height and where the cables go move the price.',
     items: [
       { label: 'TV 55 to 65 inches on drywall', amount: 150 },
       { label: 'TV 75 to 85 inches on drywall', amount: 195 },
@@ -46,6 +61,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Ceiling Fan Installation',
     basis: 'Labor to replace a fan on existing wiring; you supply the fan.',
     faqSubject: 'a ceiling fan installation',
+    priceNote:
+      'The number of fans, the ceiling height and the condition of the existing box and wiring move the price.',
     items: [
       { label: 'Ceiling fan swap, standard ceiling', amount: 185 },
       { label: 'Ceiling fan on a high ceiling', amount: 300 },
@@ -55,6 +72,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Electrical Services',
     basis: 'Labor to replace a fixture on existing wiring; you supply the fixture.',
     faqSubject: 'a light fixture installation',
+    priceNote:
+      'The number of fixtures, the ceiling height and the condition of the existing wiring move the price.',
     items: [
       { label: 'Light fixture swap', amount: 150 },
       { label: 'Pendant light', amount: 175 },
@@ -66,6 +85,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Furniture Assembly',
     basis: 'Labor to assemble furniture you have on site.',
     faqSubject: 'furniture assembly',
+    priceNote:
+      'The number of pieces, how complex each build is and any wall anchoring move the price.',
     items: [
       { label: 'Small item, such as a nightstand or chair', amount: 85 },
       { label: 'Large item, such as a bed, dresser or desk', amount: 175 },
@@ -77,6 +98,9 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Picture Hanging & Floating Shelves',
     basis: 'Labor to hang pieces you supply.',
     faqSubject: 'picture hanging and floating shelves',
+    faqPlural: true,
+    priceNote:
+      'The number of pieces, their weight, the wall and the height move the price.',
     items: [
       { label: 'Picture or framed art', amount: 55, unit: 'each' },
       { label: 'Heavy mirror', amount: 160 },
@@ -87,6 +111,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Door Repair & Installation',
     basis: 'Labor; you supply the door or hardware.',
     faqSubject: 'door repair and installation',
+    priceNote:
+      'The type of door, the condition of the frame and whether the casing is reused move the price.',
     items: [
       { label: 'Interior pre-hung door installed', amount: 325 },
       { label: 'Door knob or lock swap', amount: 75 },
@@ -96,6 +122,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Drywall Repair',
     basis: 'Patched, textured and painted to blend.',
     faqSubject: 'drywall repair',
+    priceNote:
+      'The number of patches, the texture, wall or ceiling, and matching the old paint move the price.',
     items: [
       { label: 'Small patch', amount: 200 },
       { label: 'Medium patch', amount: 325 },
@@ -106,6 +134,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Painting',
     basis: 'Interior painting with paint supplied; you choose the color.',
     faqSubject: 'interior painting',
+    priceNote:
+      'Wall area, ceiling height, the number of coats and the prep move the price.',
     items: [
       { label: 'Room about 12 by 12 feet, walls only', amount: 600, unit: 'per room' },
       { label: 'Same room with ceiling and trim', amount: 1200, unit: 'per room' },
@@ -117,6 +147,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     basis:
       'Flooring is labor with planks you supply; trim and molding are installed with material.',
     faqSubject: 'flooring and trim work',
+    priceNote:
+      'The size of the area, what has to come up first and the prep underneath move the price.',
     items: [
       { label: 'Vinyl plank floor replaced, old floor removed', amount: 6, unit: 'per sq ft' },
       { label: 'Baseboard installed', amount: 7.5, unit: 'per linear ft' },
@@ -129,6 +161,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Tile Installation',
     basis: 'Tile labor; tile is yours or covered by an allowance in the estimate.',
     faqSubject: 'tile installation',
+    priceNote:
+      'The area, the tile size, the pattern and removing old tile move the price.',
     items: [
       { label: 'Floor tile', amount: 8, unit: 'per sq ft' },
       { label: 'Wall or shower tile', amount: 13.5, unit: 'per sq ft' },
@@ -140,12 +174,16 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'Closet Shelving & Organization',
     basis: 'Built in place and painted.',
     faqSubject: 'custom closet shelving',
+    priceNote:
+      'The length of the wall, the ceiling height and any drawers or doors move the price.',
     items: [{ label: 'Custom painted closet system', amount: 225, unit: 'per linear ft' }],
   },
   'custom-carpentry': {
     name: 'Custom Carpentry',
     basis: 'Built in place and painted; the length of the wall sets the price.',
     faqSubject: 'custom carpentry',
+    priceNote:
+      'The length of the wall, doors and drawers, and paint-grade or stain-grade wood move the price.',
     items: [{ label: 'Built-ins', amount: 600, unit: 'per linear ft' }],
   },
   // No fixed list: the To-Do List Visit blocks, read from the pricing source.
@@ -153,6 +191,9 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     name: 'General Handyman Services',
     basis: 'A booked block of time for a list of small jobs; materials are extra.',
     faqSubject: 'a handyman visit',
+    bookedVisit: true,
+    priceNote:
+      'The time you reserve sets the price, so put the most important items at the top of your list.',
     items: [
       { label: 'To-Do List Visit, 1 hour', amount: smallRepairPricing.oneHour },
       { label: 'To-Do List Visit, 2 hours', amount: smallRepairPricing.twoHours },
@@ -170,13 +211,18 @@ export function formatTypicalItem(item: TypicalPriceItem): string {
   return `${item.from ? 'from ' : ''}${formatUsd(item.amount)}${item.unit ? ` ${item.unit}` : ''}`;
 }
 
+/** What moves the price, and how the estimate is settled. Shared by the price block and the FAQ. */
+export function priceNoteFor(entry: TypicalPrices): string {
+  return entry.bookedVisit ? entry.priceNote : `${entry.priceNote} Your estimate is confirmed from photos.`;
+}
+
 /** The "how much does it cost" FAQ, built only from the data above. */
 export function typicalPriceFaq(slug: string): { question: string; answer: string } | null {
   const entry = typicalPricesFor(slug);
   if (!entry) return null;
   const list = entry.items.map((i) => `${i.label}: ${formatTypicalItem(i)}`).join('; ');
   return {
-    question: `How much does ${entry.faqSubject} cost in Katy and Fulshear?`,
-    answer: `Typical 2026 prices: ${list}. ${entry.basis} Height, wall type, access and repairs move the price, and your estimate is confirmed from photos.`,
+    question: `How much ${entry.faqPlural ? 'do' : 'does'} ${entry.faqSubject} cost in Katy and Fulshear?`,
+    answer: `Our standard prices as of ${pricesAsOf}: ${list}. ${entry.basis} ${priceNoteFor(entry)}`,
   };
 }

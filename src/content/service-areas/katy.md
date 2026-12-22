@@ -32,7 +32,7 @@ faqs:
     answer: "Absolutely. New-build homeowners frequently book TV mounting, ceiling fan installation on builder pre-wires, curtain installation, garage overhead storage, cabinet hardware on builder-grade cabinets, and furniture assembly — often bundled into a single visit around closing."
   - question: "Do you work in the Heritage Grand or Wellspring 55+ sections?"
     answer: "Yes. We serve active-adult neighborhoods within Katy-area master-planned communities, including Heritage Grand at Cinco Ranch and Wellspring at Tamarron. We plan for quiet, detail-oriented work and protect finished surfaces throughout the visit."
-  - question: "How should I prepare for exterior patio or trim work?"
+  - question: "Do you do exterior trim and patio work in Katy?"
     answer: "Yes. Exterior trim, patio woodwork, outdoor-rated fans, and security-camera and video-doorbell mounting are all regular Katy work. Send photos of the area and we will scope it."
   - question: "How do I request an estimate in Katy?"
     answer: "Use our contact form or book page with photos and a short project list. Eyad and Elevate Your Space return a clear, itemized estimate before any work begins."

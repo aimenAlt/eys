@@ -419,6 +419,10 @@ content:
       - name: location
         label: Location
         type: string
+      - name: serviceSlugs
+        label: Show on Service Pages (slugs)
+        type: string
+        list: true
       - name: featured
         label: Featured
         type: boolean

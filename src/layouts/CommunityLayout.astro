@@ -38,7 +38,7 @@ const schemaGraph = [
     { name: cityTitle, url: absoluteUrl(`/service-areas/${data.citySlug}/`) },
     { name: data.title, url: pageUrl },
   ]),
-  localBusinessForArea(data.title, pageUrl),
+  localBusinessForArea(data.title),
   data.faqs?.length ? faqPage(data.faqs) : null,
 ].filter(Boolean);
 ---

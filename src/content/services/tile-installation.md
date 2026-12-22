@@ -95,7 +95,7 @@ A hairline crack in a slab is common and does not rule out new tile. A crack tha
 
 ## Local context
 
-Established [Cinco Ranch](/service-areas/katy/) and older Katy kitchens are the most common backsplash requests — it is one of the highest-impact changes available in a dated kitchen. Newer builds across [Fulshear](/service-areas/fulshear/) and [Cypress](/service-areas/cypress/) more often want an accent or feature wall the builder did not offer. Bathroom surrounds come up across every area we serve, usually alongside other [bathroom upgrades](/services/bathroom-remodeling/).
+Established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and older Katy kitchens are the most common backsplash requests — it is one of the highest-impact changes available in a dated kitchen. Newer builds across [Fulshear](/service-areas/fulshear/) and [Cypress](/service-areas/cypress/) more often want an accent or feature wall the builder did not offer. Bathroom surrounds come up across every area we serve, usually alongside other [bathroom upgrades](/services/bathroom-remodeling/).
 
 ## What changes the price
 

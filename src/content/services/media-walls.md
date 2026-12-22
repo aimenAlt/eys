@@ -55,7 +55,7 @@ Related work often pairs with [TV mounting](/services/tv-mounting/), [custom car
 
 ## Local examples
 
-Tall great rooms in [Bridgeland](/service-areas/cypress/), [Cane Island](/service-areas/katy/), and similar communities often call for floor-to-ceiling compositions. Open-concept plans in [Cinco Ranch](/service-areas/katy/) and Towne Lake benefit from a media wall that anchors the living space without a full remodel. See a finished mixed-material example in our [marble & wood-slat feature wall](/our-work/marble-wood-slat-feature-wall/) project, or browse [TV & media walls](/our-work/?category=tv-media-walls) in the gallery.
+Tall great rooms in [Bridgeland](/service-areas/cypress/bridgeland-handyman/), [Cane Island](/service-areas/katy/cane-island-handyman/), and similar communities often call for floor-to-ceiling compositions. Open-concept plans in [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and Towne Lake benefit from a media wall that anchors the living space without a full remodel. See a finished mixed-material example in our [marble & wood-slat feature wall](/our-work/marble-wood-slat-feature-wall/) project, or browse [TV & media walls](/our-work/?category=tv-media-walls) in the gallery.
 
 ## Ready for a project estimate?
 
