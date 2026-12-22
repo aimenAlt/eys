@@ -33,7 +33,7 @@ faqs:
   - question: "Do you do electrical or plumbing work?"
     answer: "We handle light fixture swaps and minor tasks. Licensed trade support is coordinated when required."
   - question: "Is there a minimum charge?"
-    answer: "The smallest booking is a one-hour Handyman To-Do List Visit at $175, labor only. If one item is all you need, send a photo: many single jobs have their own price, listed on that service's page."
+    answer: "The smallest booking is a one-hour Handyman To-Do List Visit at $175, labor only. If you have a single job, send a photo and we will give you its price before you book anything."
   - question: "Should I book a To-Do List Visit or ask for a quote?"
     answer: "Book a To-Do List Visit when the list is all small, defined items, such as hanging things, assembling furniture, adjusting doors and patching a few holes, and you are happy for us to work through it in your priority order for the time you reserve. Ask for a quote when one item is large, when you want a fixed price per item, or when you are not sure what an item involves."
   - question: "We are getting a Katy house ready to list. Can you work through the agent's punch list?"

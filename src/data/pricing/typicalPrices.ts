@@ -37,9 +37,10 @@ export type TypicalPrices = {
 };
 
 /**
- * When these prices were last confirmed. Shown with them, so it is a date and
- * not a claim about "this year". Change it only when the prices are confirmed
- * again, never because the calendar moved.
+ * The month this list was published (December 2, 2026). Shown with the prices,
+ * so readers see a date and not a claim about "this year". The owner has not
+ * confirmed the list line by line yet. Move the date when he confirms or
+ * changes prices, never because the calendar moved.
  */
 export const pricesAsOf = 'December 2026';
 

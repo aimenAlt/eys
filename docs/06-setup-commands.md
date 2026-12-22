@@ -102,8 +102,9 @@ Deploys are driven by [`.github/workflows/deploy-cloudflare.yml`](../.github/wor
 
 | Trigger | Result |
 |---------|--------|
-| Push to `main` | Preview at `https://dev.<project>.pages.dev` (`noindex`) |
-| Actions → **Deploy Cloudflare** → **Run workflow** (type `deploy`) | Production (`www` when domain attached) |
+| Push to `main` | Production (`www`) |
+| Every night, about 3 a.m. in Houston | Production again from the same `main`, so ended offers leave and expired tests show up |
+| Actions → **Deploy Cloudflare** → **Run workflow** → `preview` | Preview at `https://dev.<project>.pages.dev` (`noindex`) |
 
 ### One-time Cloudflare + GitHub setup
 

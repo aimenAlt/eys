@@ -46,7 +46,7 @@ for (const slug of Object.keys(typicalPrices)) {
     assert.ok(faq.answer.includes(formatTypicalItem(item)), `${slug}: FAQ misses ${item.label}`);
   }
   assert.ok(!/undefined|NaN/.test(faq.question + faq.answer), `${slug}: broken FAQ text`);
-  assert.ok(faq.answer.includes(pricesAsOf), `${slug}: FAQ says when the prices were confirmed`);
+  assert.ok(faq.answer.includes(pricesAsOf), `${slug}: FAQ says which month's prices these are`);
 }
 
 // Every service explains its own price. All 13 pages once shared one stock

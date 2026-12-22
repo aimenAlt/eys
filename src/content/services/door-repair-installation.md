@@ -42,8 +42,6 @@ faqs:
     answer: "Yes to both, along with Richmond. We repair and install doors throughout Katy, Fulshear communities like Tamarron and Jordan Ranch, Cypress neighborhoods including Bridgeland, and Richmond communities such as Veranda."
   - question: "My front door sits in a brick opening. Can a new pre-hung door go in without touching the brick?"
     answer: "Usually, yes, as long as the new unit is the same size as the old one. The old frame comes out, the new pre-hung door is set and shimmed in the existing opening, and it is sealed and trimmed to the brick. A door of a different size means changing the masonry opening, which is a different and larger job. Send photos from inside and outside, and the old door's width, before you order."
-  - question: "Do I need HOA approval to replace my front door?"
-    answer: "It depends on your community, and many master-planned neighborhoods around Katy and Fulshear do review exterior changes such as front doors and door colors. Check your HOA's guidelines or ask for approval before you buy the door. Interior doors and repairs that leave the outside looking the same are not usually part of that review."
 ---
 
 Doors take daily abuse — humidity, settling slabs, kids, pets, and years of open-and-close cycles. Elevate Your Space repairs, aligns, and installs doors across Katy, Fulshear and nearby cities so they close cleanly, latch securely, and look finished against your trim. If you need a handyman for sticky interior doors, misaligned hardware, or a new pre-hung swap, this is practical repair work that immediately improves how the house feels.
@@ -91,8 +89,6 @@ Before you buy a pre-hung exterior door, check four things against the old one:
 - The jamb depth, so the new frame sits flush with the inside wall
 
 If you plan to reuse your handleset, check that the new door's bore holes and spacing match it. Send photos of the door from inside and outside before you order, and we will tell you what to look for on the label.
-
-In a master-planned community, a new front door style or color may need HOA approval. Check that before ordering, not after the door arrives.
 
 ## Local examples
 

@@ -1,4 +1,5 @@
 # Push to main → Cloudflare Pages PRODUCTION (automatic, no manual step)
+# Every night → the same main again, so dated content stays true
 # Actions → "Run workflow" → preview ("dev") for testing a build without shipping it
 #
 # One-time setup:
@@ -20,6 +21,15 @@ name: Deploy Cloudflare
 on:
   push:
     branches: [main]
+  # Every night (3:10 a.m. in Houston, 4:10 in summer), so the live site never
+  # waits for someone's next push: an offer leaves the day after it ends, and a
+  # test that expires with the calendar shows up the next morning. Added
+  # 2026-12-22 after two ended offers stayed up 52 days. A page's sitemap date
+  # moves only when its own content changed, so a night with no edits tells
+  # Google nothing. GitHub switches schedules off after 60 days without a commit
+  # in a public repository; the next push still deploys as usual.
+  schedule:
+    - cron: '10 9 * * *'
   workflow_dispatch:
     inputs:
       target:
@@ -31,8 +41,9 @@ on:
           - production
         default: preview
 
+# The nightly run shares the push group, so an older build can never land on top of a newer one.
 concurrency:
-  group: cloudflare-${{ github.event_name }}-${{ github.ref }}
+  group: cloudflare-${{ github.event_name == 'schedule' && 'push' || github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -106,7 +117,7 @@ jobs:
   deploy-production:
     name: Deploy production
     needs: build
-    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.event.inputs.target == 'production')
+    if: github.event_name == 'push' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.target == 'production')
     runs-on: ubuntu-latest
     environment:
       name: production

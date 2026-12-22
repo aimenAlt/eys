@@ -73,7 +73,7 @@ Most TV mounts are one of a handful of jobs. Knowing which one you have tells yo
 
 ## Above a fireplace
 
-Mounting above a mantel is one of our most frequent requests, and the one most worth thinking through before the hardware goes in.
+Mounting above a mantel is the TV job most worth thinking through before the hardware goes in.
 
 The mantel sets the lowest point the TV can sit. On a tall stone fireplace that can put the center of the screen well above eye level from the couch. A fixed mount looks cleanest, a tilting mount angles the screen down toward the seating, and a pull-down mount lets you bring the screen lower when you watch. Which one is right depends on the mantel height and how far back the couch sits, so send both.
 

@@ -22,8 +22,8 @@
  *
  * To end an offer early or extend it: change `endDate`. An offer switches on
  * and off by its own dates (`offerWindow.ts`); never type `active` by hand.
- * The dates are read when the site is built, so an ended offer leaves the live
- * site with the first deploy after its last day.
+ * The dates are read when the site is built, and the site is rebuilt every
+ * night, so an ended offer leaves the live site the morning after its last day.
  * Nothing else in the codebase needs editing.
  */
 import {

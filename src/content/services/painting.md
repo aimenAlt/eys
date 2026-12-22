@@ -62,7 +62,7 @@ Good painting is mostly preparation: masking, protecting floors, cutting clean e
 
 Cabinet painting is quoted separately when scope warrants it; send photos so we can recommend the right approach rather than forcing a wall-paint process onto cabinet work.
 
-## The painting jobs we see most
+## Kinds of painting jobs
 
 **One accent wall.** The smallest full painting job. Most of the time goes into cutting a clean line where the new color meets the ceiling and the side walls, and into a second coat so a strong color reads evenly.
 

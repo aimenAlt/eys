@@ -71,7 +71,7 @@ If you already have a layout from a closet design company, send it. We can quote
 
 ## Closet jobs, smallest to largest
 
-- **A reach-in upgrade.** The builder shelf and rod come out, and a system with double hanging, shelves and sometimes a drawer stack goes in. The most common request in new homes.
+- **A reach-in upgrade.** The builder shelf and rod come out, and a system with double hanging, shelves and sometimes a drawer stack goes in.
 - **Installing a kit you bought.** The kit is planned around your measurements, assembled, leveled and fastened to the studs.
 - **Pantry and linen closets.** Shelves at heights that suit what you store, with deeper shelves low and shallower shelves at eye level.
 - **Mudroom and entry storage.** Hooks, cubbies and a bench where bags and shoes land. When it becomes a built-in bench and lockers, it moves into [custom carpentry](/services/custom-carpentry/).

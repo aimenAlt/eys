@@ -84,6 +84,14 @@ export function expiredOffers(html, today) {
   return [...found];
 }
 
+/** Owner's standing rule since September 13, 2026 (docs/claude-code-backlog/README.md, rule 6): never mention HOAs. */
+export function mentionsHoa(html) {
+  const words = html
+    .replace(/<script\b(?![^>]*ld\+json)[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<\/?[a-z][^>]*>/gi, ' ');
+  return /\bHOAs?\b|\bhomeowners?\W{0,8} association/i.test(words);
+}
+
 async function htmlFiles(dir) {
   const out = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -102,6 +110,7 @@ for (const file of await htmlFiles(DIST)) {
   const html = await readFile(file, 'utf8');
   const page = '/' + relative(DIST, file).replace(/index\.html$/, '');
   for (const problem of expiredOffers(html, today)) problems.push(`${page}: expired offer, ${problem}`);
+  if (mentionsHoa(html)) problems.push(`${page}: mentions an HOA (the owner's rule is never to)`);
 
   const robots = (metaContent(html, 'robots') ?? '').toLowerCase();
   if (robots.includes('noindex')) continue;
