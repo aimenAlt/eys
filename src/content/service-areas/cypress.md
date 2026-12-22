@@ -63,7 +63,7 @@ Bridgeland’s lifestyle centers on 250 miles of trails, kayaking on Josey Lake,
 
 **Towne Lake**, developed by Caldwell Communities, is built around a 300-acre private recreational lake — the largest in the Houston area — and **The Boardwalk**, where residents boat to dinner, listen to live music, and gather along the waterfront. The community’s identity is inseparable from water-centric living.
 
-That lifestyle shapes the projects EYS sees in Towne Lake:
+Projects that suit Towne Lake homes:
 
 - **Outdoor-rated ceiling fans** on covered patios and waterfront entertaining spaces
 - **Patio TV mounting** for indoor-outdoor viewing areas facing the lake

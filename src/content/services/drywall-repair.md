@@ -59,7 +59,7 @@ If a ceiling has come down, a room is being re-hung, or you have water damage ac
 several sheets, call a drywall specialist. That is what they are set up for and they are
 good at it.
 
-Most calls are not that. Most calls are six nail pops, a doorknob hole, two anchor holes
+Most of our drywall work is smaller: a doorknob hole, two anchor holes
 where a shelf used to be, and a crack over the pantry door. A drywall company can do
 that work, but a half-day of patching is an awkward booking for a crew that prices by
 the room — so it sits, and you wait. That list is a normal day for us, and it usually

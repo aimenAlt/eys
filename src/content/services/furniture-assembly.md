@@ -40,7 +40,7 @@ faqs:
   - question: "Can you mount a floating TV console or wall shelf after assembling it?"
     answer: "Yes. Floating consoles and wall-hung units are assembled first and then mounted to studs, which makes them part assembly and part mounting. Send the product link and a photo of the wall with its outlets and cable plates, because the TV height and any plates on the wall decide where the console can go."
   - question: "We just closed on a new build in Jordan Ranch. Can you do assembly along with TV mounting and curtains?"
-    answer: "Yes, and it is one of the most common ways people book us after closing. Send the full list in one request: the furniture with product links, the TV size and wall, and the windows. Doing it as one visit lets us plan the order, so the bed is built before the curtains go up in the same room."
+    answer: "Yes. Send the full list in one request: the furniture with product links, the TV size and wall, and the windows. Doing it as one visit lets us plan the order, so the bed is built before the curtains go up in the same room."
   - question: "Do you assemble pergola or gazebo kits?"
     answer: "Yes, kits are assembly work too, just bigger. They need a level spot, often two people, and a plan for anchoring to the patio or ground. Send the product link and a photo of where it will stand. A pergola designed and built from lumber to fit your patio is a different job; see our outdoor carpentry page."
 ---

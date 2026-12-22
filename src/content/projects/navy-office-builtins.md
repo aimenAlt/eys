@@ -62,4 +62,4 @@ On the entry side, French doors with sidelights and a transom were assembled and
 
 The result is a finished office that feels intentional: storage where it is needed, open shelves for books and décor, and a bright white doorway that balances the navy millwork. Browse more examples in our [carpentry and built-ins](/our-work/?category=carpentry-built-ins) gallery, including stair and shelving projects with a similar craft focus.
 
-Homeowners across [West Houston](/service-areas/west-houston/) often request this mix of built-ins and door trim when converting a flex room into a permanent office. Photos of the wall and doorway help us estimate layout and trim scope before materials are ordered.
+Homeowners across [West Houston](/service-areas/west-houston/) can use this mix of built-ins and door trim when converting a flex room into a permanent office. Photos of the wall and doorway help us estimate layout and trim scope before materials are ordered.

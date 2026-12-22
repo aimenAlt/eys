@@ -48,7 +48,7 @@ Two communities define much of our Fulshear work: **Cross Creek Ranch**, celebra
 
 **Cross Creek Ranch** integrates homes with restored **Flewellen Creek**, native landscaping, and more than 60 miles of winding trails. The community draws active families, nature lovers, and a significant 55+ population in the gated **Bonterra** neighborhood — each with different home improvement priorities united by a respect for quality construction.
 
-Typical EYS projects in Cross Creek Ranch include:
+In Cross Creek Ranch, EYS handles:
 
 - **Garage overhead storage** — heavy-duty racks for bikes, kayaks, and hiking gear used on community trails and lakes, reclaiming floor space for vehicles
 - **[Custom carpentry](/services/custom-carpentry/)** — mudroom benches, crown molding, wainscoting, and drop-zones for gear coming off the trail

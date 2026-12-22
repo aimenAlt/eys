@@ -55,7 +55,7 @@ New parents preparing a nursery, grandparents childproofing before a visit, a ne
 
 Furniture and TV anchoring go into wood studs whenever possible; where a stud isn't in the right spot, we use heavy-duty anchors rated for tip-over resistance — not an adhesive strap alone. Cabinet and drawer locks go on kitchen and bath cabinets and any appliance that needs one. Stair and doorway gates are hardware-mounted where security matters most, or pressure-mounted where that fits the location better — we'll explain the tradeoff before installing either. No part of this is presented as a guarantee against every accident; it's a real, securely mounted layer of protection, not a substitute for supervision.
 
-## Where babyproofing requests come from
+## Babyproofing around Katy and Fulshear
 
 Young-family new-build communities like Elyson, [Sunterra](/service-areas/katy/sunterra-handyman/), and [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/) are a natural fit for babyproofing, often timed around a new baby or a toddler's first steps. It's also common to pair babyproofing with a [furniture assembly](/services/furniture-assembly/) visit when a nursery is being set up from scratch — anchoring the new dresser or bookcase as it's assembled rather than as a separate trip.
 

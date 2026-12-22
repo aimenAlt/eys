@@ -92,6 +92,19 @@ export function mentionsHoa(html) {
   return /\bHOAs?\b|\bhomeowners?\W{0,8} association|\bassociation (?:approval|rules|guidelines)|\barchitectural (?:guidelines|review|committee)/i.test(words);
 }
 
+/**
+ * Words that run together around a link ("Or emailcontact@..."): a line break
+ * before an inline tag is dropped at build time, so it needs an explicit space.
+ * Four pages had one on December 22, 2026.
+ */
+export function gluedWords(html) {
+  const body = html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, '');
+  const found = [];
+  for (const [, before, after] of body.matchAll(/([A-Za-z]{2,}[:,]?)<(?:a|strong|em)\b[^>]*>([A-Za-z]{2,})/g)) found.push(`${before}${after}`);
+  for (const [, before, after] of body.matchAll(/([A-Za-z]{2,})<\/(?:a|strong|em)>([A-Za-z]{2,})/g)) found.push(`${before}${after}`);
+  return found;
+}
+
 async function htmlFiles(dir) {
   const out = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -115,6 +128,7 @@ for (const file of await htmlFiles(DIST)) {
   const robots = (metaContent(html, 'robots') ?? '').toLowerCase();
   if (robots.includes('noindex')) continue;
   checked += 1;
+  for (const words of gluedWords(html)) problems.push(`${page}: words run together, "${words}"`);
 
   const raw = metaContent(html, 'description');
   if (raw === undefined || raw.trim() === '') {

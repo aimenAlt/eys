@@ -55,6 +55,6 @@ Feature walls like this succeed when center and side elements share one vertical
 
 Materials combined marble-look tile for the bright center with stained vertical slats for contrast. [Custom carpentry](/services/custom-carpentry/) handled the slat assemblies and edge details; tile was sequenced so the center panel stayed square and plumb against the wood. The finished surface is ready for furniture and, when desired, a centered TV—common next steps for homeowners browsing our [TV and media walls](/our-work/?category=tv-media-walls) gallery.
 
-The outcome is a strong focal wall that anchors the living room without a full remodel. Light hits the tile and slats differently through the day, so the wall has depth even when the room is quiet. Mixed-material accents are a frequent request for open-concept great rooms across Katy and West Houston.
+The outcome is a strong focal wall that anchors the living room without a full remodel. Light hits the tile and slats differently through the day, so the wall has depth even when the room is quiet. Mixed-material accents suit open-concept great rooms across Katy and West Houston.
 
 Planning a media or accent wall? See related [TV mounting](/services/tv-mounting/) if a display is part of the plan, or start from our [Katy service area](/service-areas/katy/) page with wall photos and rough dimensions.
