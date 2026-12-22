@@ -1,5 +1,5 @@
 ---
-import { render } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import ContentLayout from '../../layouts/ContentLayout.astro';
 import BreadcrumbNav from '../../components/seo/BreadcrumbNav.astro';
 import ServiceTrustStrip from '../../components/seo/ServiceTrustStrip.astro';
@@ -50,6 +50,12 @@ const crumbs = [
 ];
 
 const schemaGraph = [webPage(title, canonical, description), breadcrumbList(crumbs)];
+
+// The link says what it leads to: "Curtain Installation", not "Related service".
+const services = await getCollection('services', ({ data: service }) => service.published === true);
+const serviceName =
+  services.find((service) => data.serviceUrl === `/services/${service.data.slug}/`)?.data.title ?? 'Related service';
+const areaName = data.city || location;
 
 const supporting = data.images.filter((img) => img.src !== data.leadImage);
 const hasWorksheet =
@@ -287,7 +293,7 @@ const hasWorksheet =
                 href={data.serviceUrl}
                 class="inline-flex items-center justify-center border-2 border-brand-black px-6 py-3 rounded-md font-bold min-h-11 hover:bg-brand-black hover:text-white transition-colors"
               >
-                Related service
+                {serviceName}
               </a>
             )
           }
@@ -297,7 +303,7 @@ const hasWorksheet =
                 href={data.locationUrl}
                 class="inline-flex items-center justify-center border-2 border-brand-black px-6 py-3 rounded-md font-bold min-h-11 hover:bg-brand-black hover:text-white transition-colors"
               >
-                Service area
+                {areaName ? `Handyman services in ${areaName}` : 'Service area'}
               </a>
             )
           }

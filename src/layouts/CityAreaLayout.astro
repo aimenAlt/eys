@@ -45,7 +45,7 @@ const schemaGraph = [
     { name: 'Service Areas', url: absoluteUrl('/service-areas/') },
     { name: data.title, url: pageUrl },
   ]),
-  localBusinessForArea(data.title, pageUrl),
+  localBusinessForArea(data.title),
   data.faqs?.length ? faqPage(data.faqs) : null,
 ].filter(Boolean);
 ---
@@ -111,7 +111,7 @@ const schemaGraph = [
       <RelatedProjects
         projects={relatedProjects}
         headingId="related-projects"
-        title={`Recent Projects in ${cityName}`}
+        title={`Completed Projects in ${cityName}`}
         inShell
       />
 

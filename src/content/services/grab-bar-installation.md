@@ -48,7 +48,7 @@ Elevate Your Space installs grab bars for showers, tubs, and toilets throughout 
 
 Grab bar installation isn't only for one type of homeowner:
 
-- Adult children coordinating a safety upgrade for a parent's home in [Cinco Ranch](/service-areas/katy/) or [Fulshear](/service-areas/fulshear/)
+- Adult children coordinating a safety upgrade for a parent's home in [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) or [Fulshear](/service-areas/fulshear/)
 - Homeowners returning from surgery or a hospital stay who want a bathroom ready before they get home
 - Pregnant homeowners or new parents who want a steadier shower or tub during and after pregnancy
 - Anyone who'd rather add support proactively than wait for a fall to make the case
@@ -61,7 +61,7 @@ Suction-cup and towel-bar hardware are not a substitute for a real grab bar. Eve
 
 ## Grab bar installs around Katy and Fulshear
 
-In established Cinco Ranch and early Katy neighborhoods, we often add grab bars to bathrooms that haven't been touched since the home was built — usually alongside a vanity or fixture refresh. In [Bridgeland](/service-areas/cypress/) and Towne Lake, requests frequently come from adult children coordinating an upgrade for a parent's home remotely. In newer Fulshear and Richmond communities like [Jordan Ranch](/service-areas/fulshear/) and [Harvest Green](/service-areas/richmond/), we more often see proactive installs — homeowners adding bars before a scheduled surgery or before a parent moves in.
+In established Cinco Ranch and early Katy neighborhoods, we often add grab bars to bathrooms that haven't been touched since the home was built — usually alongside a vanity or fixture refresh. In [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Towne Lake, requests frequently come from adult children coordinating an upgrade for a parent's home remotely. In newer Fulshear and Richmond communities like [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/) and [Harvest Green](/service-areas/richmond/harvest-green-handyman/), we more often see proactive installs — homeowners adding bars before a scheduled surgery or before a parent moves in.
 
 ## Related services and next steps
 

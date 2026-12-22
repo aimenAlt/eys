@@ -1,0 +1,79 @@
+---
+/**
+ * Google reviews about this kind of work, on the page that sells it. A review
+ * shows here when its file lists the service in `serviceSlugs`; a service with
+ * no matching review shows nothing. No review schema: Google does not show
+ * stars for a business's reviews of itself.
+ */
+import { getCollection } from 'astro:content';
+import { googleReviewCountDisplay, googleReviewProfileUrl, googleReviews } from '../../data/business';
+import { contentMaxClass, contentPaddingClass } from '../../data/layout';
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const reviews = (
+  await getCollection(
+    'reviews',
+    ({ data }) => data.published === true && (data.serviceSlugs ?? []).includes(slug),
+  )
+)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, 2);
+const profileUrl = googleReviewProfileUrl();
+---
+
+{
+  reviews.length > 0 && (
+    <section
+      class="py-12 md:py-16 bg-brand-lightbg"
+      aria-labelledby="service-reviews"
+      data-analytics-section="service_reviews"
+    >
+      <div class:list={['mx-auto', contentMaxClass, contentPaddingClass]}>
+        <div class="lg:flex lg:items-end lg:justify-between lg:gap-6">
+          <h2 id="service-reviews" class="eys-h2 text-eys-ink">
+            {reviews.length === 1 ? 'What a customer said' : 'What customers said'}
+          </h2>
+          {profileUrl && (
+            <a
+              href={profileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-shared
+              data-track-review
+              data-cta-location="service_reviews"
+              class="eys-text-link mt-2 inline-flex min-h-11 items-center gap-2 whitespace-nowrap text-sm leading-5 lg:mt-0 lg:text-[15px]"
+            >
+              <span aria-hidden="true" class="eys-stars--ink text-base leading-5 lg:text-lg">★</span>
+              <span>
+                <strong>{googleReviews.rating.toFixed(1)}</strong> · {googleReviewCountDisplay()} Google reviews
+              </span>
+            </a>
+          )}
+        </div>
+        <div class:list={['mt-6 grid gap-5 lg:mt-8 lg:gap-8', reviews.length > 1 && 'lg:grid-cols-2']}>
+          {reviews.map(({ data }) => (
+            <figure class="eys-card eys-quote flex flex-col p-6 lg:p-9">
+              <div
+                role="img"
+                aria-label={`Rated ${data.rating} out of 5`}
+                class="eys-stars eys-stars--ink text-base leading-5"
+              >
+                {'★'.repeat(Math.round(data.rating))}
+              </div>
+              <blockquote class="relative mt-4 max-w-3xl text-base leading-[25px] text-eys-ink [text-wrap:pretty] lg:text-[17px] lg:leading-[27px]">
+                “{data.text}”
+              </blockquote>
+              <figcaption class="mt-5 border-t border-eys-rule pt-4 text-[13px] leading-[18px] text-eys-ink-2 lg:text-sm lg:leading-5">
+                <strong class="text-eys-ink">{data.author}</strong> · {data.source} review
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

@@ -6,4 +6,6 @@ source: "Google"
 date: 2026-06-20
 featured: true
 published: true
+serviceSlugs:
+  - "general-handyman-services"
 ---

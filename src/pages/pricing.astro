@@ -10,7 +10,7 @@ import { absoluteUrl, areaServedDisplay, localityShort, site } from '../data/bus
 import { breadcrumbList, faqPage, webPage } from '../data/schema';
 import { contentMaxClass, contentPaddingClass } from '../data/layout';
 import { additionalTimeLabel, formatUsd, smallRepairPricing } from '../data/pricing/todoList';
-import { formatTypicalItem, typicalPrices } from '../data/pricing/typicalPrices';
+import { formatTypicalItem, pricesAsOf, typicalPrices } from '../data/pricing/typicalPrices';
 import { exclusions, includes } from '../data/smallRepairVisitContent';
 
 const services = await getCollection('services', ({ data }) => data.published === true);
@@ -137,7 +137,7 @@ const schemaGraph = [
         <div class="mb-16" data-analytics-section="typical_prices">
           <h2 id="typical-prices" class="eys-h2-sm text-eys-ink mb-4">Typical prices by job (2026)</h2>
           <p class="text-neutral-600 leading-relaxed mb-8 max-w-3xl">
-            These are our standard prices for a typical job. Height, wall type, access and repairs move them, and your estimate is confirmed from photos. Each service page explains what changes the price.
+            These are our standard prices for a typical job, as of {pricesAsOf}. Height, wall type, access and repairs move them, and your estimate is confirmed from photos. Each service page explains what changes the price.
           </p>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             {

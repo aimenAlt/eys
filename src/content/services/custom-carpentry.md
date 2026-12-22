@@ -124,12 +124,12 @@ drywall and electrical get sequenced under a single estimate.
 ## Where we work
 
 Katy, Fulshear, Cinco Ranch, Cypress, Richmond and the West Houston communities
-around them. Newer floor plans in [Sunterra](/service-areas/katy/),
-[Tamarron](/service-areas/katy/) and [Jordan Ranch](/service-areas/fulshear/) usually
+around them. Newer floor plans in [Sunterra](/service-areas/katy/sunterra-handyman/),
+[Tamarron](/service-areas/katy/tamarron-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/) usually
 need storage the builder never included. Established
-[Cinco Ranch](/service-areas/katy/) homes more often need carpentry that respects the
+[Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes more often need carpentry that respects the
 architecture already there rather than fighting it. In
-[Bridgeland](/service-areas/cypress/) and [Cane Island](/service-areas/katy/), office
+[Bridgeland](/service-areas/cypress/bridgeland-handyman/) and [Cane Island](/service-areas/katy/cane-island-handyman/), office
 built-ins and entertainment walls are the two requests that come up most.
 
 ## See our work

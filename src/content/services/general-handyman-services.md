@@ -33,11 +33,11 @@ faqs:
   - question: "Do you do electrical or plumbing work?"
     answer: "We handle light fixture swaps and minor tasks. Licensed trade support is coordinated when required."
   - question: "Is there a minimum charge?"
-    answer: "Contact us with your list for a clear estimate based on your specific projects."
+    answer: "The smallest booking is a one-hour Handyman To-Do List Visit at $175, labor only. If you have a single job, send a photo and we will give you its price before you book anything."
   - question: "Should I book a To-Do List Visit or ask for a quote?"
     answer: "Book a To-Do List Visit when the list is all small, defined items, such as hanging things, assembling furniture, adjusting doors and patching a few holes, and you are happy for us to work through it in your priority order for the time you reserve. Ask for a quote when one item is large, when you want a fixed price per item, or when you are not sure what an item involves."
   - question: "We are getting a Katy house ready to list. Can you work through the agent's punch list?"
-    answer: "Yes. Pre-sale lists are a regular request in established Katy neighborhoods such as Cinco Ranch: touch-up patches, sticking doors, loose hardware, caulk, a fixture that does not match. Send the list your agent or inspector gave you, with photos, and the date the photos or showings start, so we can tell you what fits one visit and what to do first."
+    answer: "Yes. Send the list your agent or inspector gave you, with a photo of each item and the date the listing photos or showings start, so we can tell you what fits one visit and what to do first. Touch-up patches, sticking doors, loose hardware, caulk and a fixture that does not match can all go on one list."
   - question: "Our new build is still covered by the builder. Should we send you those items?"
     answer: "Send the builder anything their coverage includes first, since they are responsible for fixing their own defects. What we do for new-build owners is everything the builder does not: TV mounts, curtains, shelves, furniture, extra hardware and the changes that make the house yours. If you are unsure which side an item falls on, check the builder's closing paperwork before booking."
   - question: "What if an item turns out bigger than it looked?"
@@ -105,7 +105,7 @@ Send photos with your list. We confirm materials, access, and sequence, then sho
 
 ## Local context
 
-Mature [Cinco Ranch](/service-areas/katy/) homes often need maintenance and modernization. Fulshear and [Sunterra](/service-areas/katy/) skew toward customization of new builds. Richmond’s diverse housing stock needs a partner who can switch between new-MPC finishes and older subdivision realities. Across [Cypress](/service-areas/cypress/), [Katy](/service-areas/katy/), and [Richmond](/service-areas/richmond/), reputation is local — we live and work here.
+Mature [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes often need maintenance and modernization. Fulshear and [Sunterra](/service-areas/katy/sunterra-handyman/) skew toward customization of new builds. Richmond’s diverse housing stock needs a partner who can switch between new-MPC finishes and older subdivision realities. Across [Cypress](/service-areas/cypress/), [Katy](/service-areas/katy/), and [Richmond](/service-areas/richmond/), reputation is local — we live and work here.
 
 ## Ready for a free estimate?
 

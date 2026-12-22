@@ -6,4 +6,6 @@ source: "Google"
 date: 2026-06-06
 featured: false
 published: true
+serviceSlugs:
+  - "cabinet-installation"
 ---

@@ -71,7 +71,7 @@ If you already have a layout from a closet design company, send it. We can quote
 
 ## Closet jobs, smallest to largest
 
-- **A reach-in upgrade.** The builder shelf and rod come out, and a system with double hanging, shelves and sometimes a drawer stack goes in. The most common request in new homes.
+- **A reach-in upgrade.** The builder shelf and rod come out, and a system with double hanging, shelves and sometimes a drawer stack goes in.
 - **Installing a kit you bought.** The kit is planned around your measurements, assembled, leveled and fastened to the studs.
 - **Pantry and linen closets.** Shelves at heights that suit what you store, with deeper shelves low and shallower shelves at eye level.
 - **Mudroom and entry storage.** Hooks, cubbies and a bench where bags and shoes land. When it becomes a built-in bench and lockers, it moves into [custom carpentry](/services/custom-carpentry/).
@@ -99,7 +99,7 @@ A closet project is also the natural time to replace a hinged closet door that b
 
 ## Closet work around Katy and Fulshear
 
-In new-build communities like Elyson and [Sunterra](/service-areas/katy/) or [Tamarron](/service-areas/katy/), most requests are straightforward reach-in upgrades right after closing — swapping the single builder wire shelf for a real system before the first round of moving boxes gets unpacked. Walk-in pantries in newer Fulshear floor plans tend to get the same treatment in that first month, sized around what the family actually stocks. Cane Island homeowners more often pair closet systems with custom millwork elsewhere in the house, wanting the closet finish to match the rest of the room. Across established Katy neighborhoods, primary-closet refreshes are a common part of preparing a home for resale.
+In new-build communities like Elyson and [Sunterra](/service-areas/katy/sunterra-handyman/) or [Tamarron](/service-areas/katy/tamarron-handyman/), most requests are straightforward reach-in upgrades right after closing — swapping the single builder wire shelf for a real system before the first round of moving boxes gets unpacked. Walk-in pantries in newer Fulshear floor plans tend to get the same treatment in that first month, sized around what the family actually stocks. Cane Island homeowners more often pair closet systems with custom millwork elsewhere in the house, wanting the closet finish to match the rest of the room. Across established Katy neighborhoods, primary-closet refreshes are a common part of preparing a home for resale.
 
 ## Related services and next steps
 

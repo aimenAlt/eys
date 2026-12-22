@@ -20,7 +20,10 @@
  *  - Curtain figures are INSTALLATION LABOR ONLY. Never word an offer so it
  *    implies EYS supplies rods, tracks or curtains.
  *
- * To end an offer: set `active: false`. To extend it: change `endDate`.
+ * To end an offer early or extend it: change `endDate`. An offer switches on
+ * and off by its own dates (`offerWindow.ts`); never type `active` by hand.
+ * The dates are read when the site is built, and the site is rebuilt every
+ * night, so an ended offer leaves the live site the morning after its last day.
  * Nothing else in the codebase needs editing.
  */
 import {
@@ -30,6 +33,7 @@ import {
   formatUsd,
 } from './pricing/todoList';
 import { curtainPricing } from './pricing/curtains';
+import { isOfferLive } from './offerWindow';
 import { withUtm } from '../utils/utm';
 import { absoluteUrl } from './business';
 
@@ -126,7 +130,7 @@ function priceRow(label: string, was: number, now: number): OfferPriceRow {
 const todoListOffer = {
   id: 'todo-list-10-off',
   code: TODO_CODE,
-  active: true,
+  active: isOfferLive(OFFER_WINDOW),
   ...OFFER_WINDOW,
   /** Anchor on the page that already sells this service. */
   path: '/services/handyman-to-do-list/',
@@ -182,7 +186,7 @@ const todoListOffer = {
 const highCeilingCurtainOffer = {
   id: 'high-ceiling-curtains-200-off',
   code: CURTAIN_CODE,
-  active: true,
+  active: isOfferLive(OFFER_WINDOW),
   ...OFFER_WINDOW,
   path: '/curtain-installation/',
   anchor: 'offer',

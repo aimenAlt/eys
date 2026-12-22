@@ -29,7 +29,7 @@ process:
   - "Prep, paint, and clean up"
 faqs:
   - question: "Do you supply paint?"
-    answer: "We can work with your paint or recommend products. Material costs are itemized separately."
+    answer: "Yes. By default we supply the paint, and you choose the color and sheen. If you already have paint, tell us the product and how much you have, and the estimate will use it."
   - question: "Do you paint cabinets?"
     answer: "Cabinet painting is quoted separately. Contact us with photos for scope review."
   - question: "How do you protect floors?"
@@ -51,9 +51,9 @@ Interior painting is one of the fastest ways to make a West Houston home feel ca
 
 We paint rooms, accent walls, and repair areas for homeowners who want crisp results without managing a large painting company. Typical projects include:
 
-- Accent walls and color updates in [Elyson](/service-areas/katy/) and [Aliana](/service-areas/richmond/)
+- Accent walls and color updates in [Elyson](/service-areas/katy/elyson-handyman/) and [Aliana](/service-areas/richmond/aliana-handyman/)
 - Touch-ups after [drywall repair](/services/drywall-repair/)
-- Pre-sale refreshes in established [Cinco Ranch](/service-areas/katy/) homes
+- Pre-sale refreshes in established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes
 - Trim and door painting that finishes a remodel or décor project
 
 ## What careful interior painting includes
@@ -62,7 +62,7 @@ Good painting is mostly preparation: masking, protecting floors, cutting clean e
 
 Cabinet painting is quoted separately when scope warrants it; send photos so we can recommend the right approach rather than forcing a wall-paint process onto cabinet work.
 
-## The painting jobs we see most
+## Kinds of painting jobs
 
 **One accent wall.** The smallest full painting job. Most of the time goes into cutting a clean line where the new color meets the ceiling and the side walls, and into a second coat so a strong color reads evenly.
 
@@ -92,7 +92,7 @@ Tell us what each room is used for, and we will suggest a sheen that fits it rat
 
 ## Local context
 
-New-construction communities in [Fulshear](/service-areas/fulshear/) and [Sunterra](/service-areas/katy/) often need personality on top of builder white. Maturing Katy homes more often need color modernization and repair blending after years of family life. Richmond's mix — agri-hood farmhouse aesthetics in [Harvest Green](/service-areas/richmond/), porch living in [Veranda](/service-areas/richmond/) — benefits from intentional accent choices that match how the home is used. Painting also pairs well with [custom carpentry](/services/custom-carpentry/) accent walls and molding projects.
+New-construction communities in [Fulshear](/service-areas/fulshear/) and [Sunterra](/service-areas/katy/sunterra-handyman/) often need personality on top of builder white. Maturing Katy homes more often need color modernization and repair blending after years of family life. Richmond's mix — agri-hood farmhouse aesthetics in [Harvest Green](/service-areas/richmond/harvest-green-handyman/), porch living in [Veranda](/service-areas/richmond/veranda-handyman/) — benefits from intentional accent choices that match how the home is used. Painting also pairs well with [custom carpentry](/services/custom-carpentry/) accent walls and molding projects.
 
 ## What changes the price
 

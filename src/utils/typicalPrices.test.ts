@@ -3,6 +3,7 @@ import { readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   formatTypicalItem,
+  pricesAsOf,
   typicalPriceFaq,
   typicalPrices,
   typicalPricesFor,
@@ -45,7 +46,23 @@ for (const slug of Object.keys(typicalPrices)) {
     assert.ok(faq.answer.includes(formatTypicalItem(item)), `${slug}: FAQ misses ${item.label}`);
   }
   assert.ok(!/undefined|NaN/.test(faq.question + faq.answer), `${slug}: broken FAQ text`);
+  assert.ok(faq.answer.includes(pricesAsOf), `${slug}: FAQ says which month's prices these are`);
 }
+
+// Every service explains its own price. All 13 pages once shared one stock
+// sentence ("Height, wall type, access and repairs move them"), furniture
+// assembly included.
+{
+  const notes = Object.values(typicalPrices).map((entry) => entry.priceNote);
+  assert.equal(new Set(notes).size, notes.length, 'two services share a price note');
+}
+
+// Grammar: a plural subject takes "do".
+assert.equal(
+  typicalPriceFaq('picture-hanging-floating-shelves')?.question,
+  'How much do picture hanging and floating shelves cost in Katy and Fulshear?',
+);
+assert.equal(typicalPriceFaq('tv-mounting')?.question, 'How much does TV mounting cost in Katy and Fulshear?');
 
 // General handyman reads the To-Do List Visit blocks, not a typed list.
 {

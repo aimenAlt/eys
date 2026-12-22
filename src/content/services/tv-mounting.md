@@ -50,7 +50,7 @@ Elevate Your Space provides clean, secure TV mounting throughout Katy, Fulshear,
 ## Who this is for
 
 - Living rooms, bedrooms, game rooms, and fireplace walls in new and established homes
-- Move-in packages in [Sunterra](/service-areas/katy/), [Jordan Ranch](/service-areas/fulshear/), and [Tamarron](/service-areas/katy/)
+- Move-in packages in [Sunterra](/service-areas/katy/sunterra-handyman/), [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/), and [Tamarron](/service-areas/katy/tamarron-handyman/)
 - Stone and tile fireplace mounts that need masonry bits and heavy-duty anchors
 - Outdoor-covered patio mounts for lake and porch living in Towne Lake and Veranda
 - Families who want wires managed cleanly so the finished wall looks intentional
@@ -73,7 +73,7 @@ Most TV mounts are one of a handful of jobs. Knowing which one you have tells yo
 
 ## Above a fireplace
 
-Mounting above a mantel is one of our most frequent requests, and the one most worth thinking through before the hardware goes in.
+Mounting above a mantel is the TV job most worth thinking through before the hardware goes in.
 
 The mantel sets the lowest point the TV can sit. On a tall stone fireplace that can put the center of the screen well above eye level from the couch. A fixed mount looks cleanest, a tilting mount angles the screen down toward the seating, and a pull-down mount lets you bring the screen lower when you watch. Which one is right depends on the mantel height and how far back the couch sits, so send both.
 
@@ -89,7 +89,7 @@ On stone, brick or tile, cables usually cannot go inside the wall after the fact
 
 ## Local examples from Katy to Fulshear
 
-[Cinco Ranch](/service-areas/katy/) fireplace mounts above custom stone are a frequent request. [Bridgeland](/service-areas/cypress/) and Cane Island homes often need mounts that respect premium finishes and taller ceilings. Towne Lake and [Cross Creek Ranch](/service-areas/fulshear/) great rooms frequently pair a floor-to-ceiling stone fireplace with a two-story ceiling, which means masonry bits, heavy-duty anchors, and a plan for running cable cleanly to a mount that high. New builds need careful work on fresh drywall so the living room looks finished on day one. Richmond porch and patio living in [Veranda](/service-areas/richmond/) drives covered outdoor mounts when the structure and rating allow.
+[Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) fireplace mounts above custom stone are a frequent request. [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Cane Island homes often need mounts that respect premium finishes and taller ceilings. Towne Lake and [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/) great rooms frequently pair a floor-to-ceiling stone fireplace with a two-story ceiling, which means masonry bits, heavy-duty anchors, and a plan for running cable cleanly to a mount that high. New builds need careful work on fresh drywall so the living room looks finished on day one. Richmond porch and patio living in [Veranda](/service-areas/richmond/veranda-handyman/) drives covered outdoor mounts when the structure and rating allow.
 
 ## What changes the price
 
@@ -102,7 +102,7 @@ Two TVs that look the same on the box can be very different jobs on the wall. Th
 - **Cables.** Leaving them visible, running signal cables inside drywall, or adding an outlet behind the TV are three different scopes, and only the last one involves a licensed electrician.
 - **What else is on the wall.** A soundbar, shelves or a floating console add time but are cheaper done in the same visit than on a second trip.
 
-A single TV on drywall with a mount you already own often fits a booked [Handyman To-Do List Visit](/services/handyman-to-do-list/) alongside other small jobs; current visit pricing is on the [pricing page](/pricing/). Fireplace mounts, large screens and anything with in-wall power are better quoted from photos.
+One TV on its own is priced as listed above. If you also have other small jobs, a [Handyman To-Do List Visit](/services/handyman-to-do-list/) can cover the TV and the rest in one booked block of time. Fireplace mounts, large screens and anything with in-wall power are quoted from photos.
 
 ## What to send for an accurate estimate
 

@@ -6,4 +6,6 @@ source: "Google"
 date: 2025-10-15
 featured: true
 published: true
+serviceSlugs:
+  - "curtain-installation"
 ---

@@ -108,7 +108,7 @@ export const serviceCategories: ServiceCategory[] = [
       {
         question: 'Can you work through repairs before a home goes on the market?',
         answer:
-          'Yes. Pre-sale lists are a regular request in established neighborhoods: touch-up patches, sticking doors, loose hardware, caulk and a fixture that does not match. Send the list your agent or inspector gave you, with photos and the date showings start, so we can tell you what fits one visit and what to do first.',
+          'Yes. Send the list your agent or inspector gave you, with a photo of each item and the date showings start, so we can tell you what fits one visit and what to do first. Touch-up patches, sticking doors, loose hardware and caulk can all go on one list.',
       },
     ],
   },

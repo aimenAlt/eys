@@ -40,7 +40,7 @@ faqs:
     answer: "No. Elevate Your Space Handyman is not advertising as a licensed electrician or electrical contractor. We are a veteran-owned, insured handyman business. Licensed electricians perform the electrical work, and we manage their scheduling as part of the job — so you get one estimate and one point of contact, not a separate contractor to find and manage yourself."
   - question: "Do you handle outlets and switches?"
     answer: "Yes — outlet and switch replacement, dimmers, smart switches, and troubleshooting are all part of the job. That work is performed by the licensed electrician brought onto the job, and we scope, quote, and schedule it as part of the same estimate."
-  - question: "What about new circuits or panel upgrades?"
+  - question: "Can you handle new circuits or panel upgrades?"
     answer: "Yes, we coordinate new circuits and panel work too. That work is performed by licensed electricians, as part of the same job and the same estimate."
   - question: "Can you install ceiling fans and light fixtures?"
     answer: "Yes, where an appropriate existing box and wiring are confirmed. That installation is performed by the licensed electrician brought onto the job. If conditions aren't suitable, we'll say so before anything is scheduled."
@@ -75,7 +75,7 @@ Electrical work is also a natural pairing with [painting](/services/painting/), 
 
 ## Where we work
 
-Katy, Fulshear, Cypress, Richmond and the surrounding West Houston communities. New-construction electrical work is the norm in [Sunterra](/service-areas/katy/), [Elyson](/service-areas/katy/) and [Jordan Ranch](/service-areas/fulshear/) — fixture and fan installs on builder pre-wires, plus new circuits for a garage or media wall the builder never ran. In established [Cinco Ranch](/service-areas/katy/) and Pecan Grove homes, calls run more toward panel age, dated wiring and code corrections than new installs. [Bridgeland](/service-areas/cypress/) media walls and built-ins usually bring an outlet or circuit change along with the carpentry. Start from [Katy](/service-areas/katy/), [Fulshear](/service-areas/fulshear/), [Cypress](/service-areas/cypress/) or [Richmond](/service-areas/richmond/).
+Katy, Fulshear, Cypress, Richmond and the surrounding West Houston communities. New-construction electrical work is the norm in [Sunterra](/service-areas/katy/sunterra-handyman/), [Elyson](/service-areas/katy/elyson-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/) — fixture and fan installs on builder pre-wires, plus new circuits for a garage or media wall the builder never ran. In established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and Pecan Grove homes, calls run more toward panel age, dated wiring and code corrections than new installs. [Bridgeland](/service-areas/cypress/bridgeland-handyman/) media walls and built-ins usually bring an outlet or circuit change along with the carpentry. Start from [Katy](/service-areas/katy/), [Fulshear](/service-areas/fulshear/), [Cypress](/service-areas/cypress/) or [Richmond](/service-areas/richmond/).
 
 ## Ready for a free estimate?
 

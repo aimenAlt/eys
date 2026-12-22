@@ -5,9 +5,13 @@
  *
  * - meta description missing, or shorter than 50 / longer than 160 characters
  *   (measured after decoding HTML entities, the way search engines count it);
- * - any <img> with a missing or empty alt (Bing counts alt="" as missing).
+ * - any <img> with a missing or empty alt (Bing counts alt="" as missing);
+ * - an offer whose last day has passed: a `validThrough` in the structured data
+ *   or a "through <date>" in the page text (two offers that ended October 31,
+ *   2026 stayed on three pages until December 22).
  *
- * Pages whose meta robots contains "noindex" are skipped. Node built-ins only.
+ * Pages whose meta robots contains "noindex" are skipped, except by the offer
+ * check: customers read those pages too. Node built-ins only.
  *
  * Usage: node scripts/check-seo.mjs [distDir]   (default: dist)
  */
@@ -46,6 +50,48 @@ function metaContent(html, name) {
   return undefined;
 }
 
+/** Calendar date in Houston, as YYYY-MM-DD. */
+function houstonToday() {
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Chicago',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(new Date());
+  const get = (type) => parts.find((p) => p.type === type).value;
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
+
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+
+/** Every offer end date on the page that is before `today` (YYYY-MM-DD). */
+export function expiredOffers(html, today) {
+  const found = new Set();
+  for (const [, date] of html.matchAll(/"(?:validThrough|priceValidUntil)"\s*:\s*"(\d{4}-\d{2}-\d{2})/g)) {
+    if (date < today) found.add(`structured data says it is valid through ${date}`);
+  }
+  const text = decodeEntities(
+    html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' '),
+  ).replace(/\s+/g, ' ');
+  for (const [phrase, month, day, year] of text.matchAll(
+    /\b(?:through|booked by) ([A-Z][a-z]{2})[a-z]* (\d{1,2}), (\d{4})/g,
+  )) {
+    const m = MONTHS.indexOf(month.toLowerCase()) + 1;
+    if (m === 0) continue;
+    const date = `${year}-${String(m).padStart(2, '0')}-${day.padStart(2, '0')}`;
+    if (date < today) found.add(`the page says "${phrase}"`);
+  }
+  return [...found];
+}
+
+/** Owner's standing rule since September 13, 2026 (docs/claude-code-backlog/README.md, rule 6): never mention HOAs. */
+export function mentionsHoa(html) {
+  const words = html
+    .replace(/<script\b(?![^>]*ld\+json)[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<\/?[a-z][^>]*>/gi, ' ');
+  return /\bHOAs?\b|\bhomeowners?\W{0,8} association/i.test(words);
+}
+
 async function htmlFiles(dir) {
   const out = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -58,13 +104,17 @@ async function htmlFiles(dir) {
 
 const problems = [];
 let checked = 0;
+const today = houstonToday();
 
 for (const file of await htmlFiles(DIST)) {
   const html = await readFile(file, 'utf8');
+  const page = '/' + relative(DIST, file).replace(/index\.html$/, '');
+  for (const problem of expiredOffers(html, today)) problems.push(`${page}: expired offer, ${problem}`);
+  if (mentionsHoa(html)) problems.push(`${page}: mentions an HOA (the owner's rule is never to)`);
+
   const robots = (metaContent(html, 'robots') ?? '').toLowerCase();
   if (robots.includes('noindex')) continue;
   checked += 1;
-  const page = '/' + relative(DIST, file).replace(/index\.html$/, '');
 
   const raw = metaContent(html, 'description');
   if (raw === undefined || raw.trim() === '') {

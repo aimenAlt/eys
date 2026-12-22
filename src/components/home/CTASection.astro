@@ -12,7 +12,7 @@ const { ctaLocation = 'home_final_cta' } = Astro.props;
 
 const estimateUrl = jobberProjectEstimateFormUrl() ?? '/contact/';
 ---
-    <section class="relative py-20 bg-brand-black text-center">
+    <section data-shared class="relative py-20 bg-brand-black text-center">
         {hasImage(homeImages.ctaBg) && (
         <div class="absolute inset-0 overflow-hidden">
             <SiteImage src={homeImages.ctaBg} sizes="100vw" class="w-full h-full object-cover opacity-10" alt="Two-story living room with floor-to-ceiling gray curtains and a crystal chandelier" width={1920} height={1080} />

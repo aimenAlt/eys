@@ -113,11 +113,11 @@ sealed, the ceiling is repaired and finished like any other.
 
 ## Where we work
 
-Older sections of [Cinco Ranch](/service-areas/katy/) throw nail pops and settling
+Older sections of [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) throw nail pops and settling
 cracks along exterior walls after years of humidity and temperature swings.
-[Bridgeland](/service-areas/cypress/) and [Towne Lake](/service-areas/cypress/) are more
+[Bridgeland](/service-areas/cypress/bridgeland-handyman/) and [Towne Lake](/service-areas/cypress/towne-lake-handyman/) are more
 often installer dings and TV-mount scars before a paint refresh.
-[Tamarron](/service-areas/katy/) and [Fulshear](/service-areas/fulshear/) new builds need small punch-list patches
+[Tamarron](/service-areas/katy/tamarron-handyman/) and [Fulshear](/service-areas/fulshear/) new builds need small punch-list patches
 after furniture delivery and hanging day. Start from
 [Katy](/service-areas/katy/) or [Richmond](/service-areas/richmond/).
 

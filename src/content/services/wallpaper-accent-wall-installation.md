@@ -55,7 +55,7 @@ Traditional pasted wallpaper, peel-and-stick, and grasscloth or other textured w
 
 ## Wallpaper projects around Katy and Fulshear
 
-Design-forward new builds in Cane Island and [Bridgeland](/service-areas/cypress/) are where we see the most feature-wallpaper requests, often alongside other finish work like [custom carpentry](/services/custom-carpentry/) or a [media wall](/services/media-walls/) in the same room. In [Fulshear](/service-areas/fulshear/) and [Richmond](/service-areas/richmond/), nursery and powder-room wallpaper are common as new-build families settle in and want one standout room without redoing the whole house.
+Design-forward new builds in Cane Island and [Bridgeland](/service-areas/cypress/bridgeland-handyman/) are where we see the most feature-wallpaper requests, often alongside other finish work like [custom carpentry](/services/custom-carpentry/) or a [media wall](/services/media-walls/) in the same room. In [Fulshear](/service-areas/fulshear/) and [Richmond](/service-areas/richmond/), nursery and powder-room wallpaper are common as new-build families settle in and want one standout room without redoing the whole house.
 
 ## Related services and next steps
 

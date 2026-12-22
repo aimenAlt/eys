@@ -31,7 +31,7 @@ const requestUrl = projectEstimateRequestUrl('todo-list-request') ?? '/contact/'
           submissions), so the primary action is the simple request form + Call;
           booking a slot stays as the secondary link below. Prices from todoList.ts only.
         -->
-        <div class="mb-3 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+        <div class="mb-3 grid grid-cols-1 gap-3 min-[360px]:grid-cols-[minmax(0,1fr)_auto] sm:flex sm:flex-wrap">
           <a
             href={requestUrl}
             data-booking-type="project_estimate"
@@ -43,7 +43,7 @@ const requestUrl = projectEstimateRequestUrl('todo-list-request') ?? '/contact/'
           <a
             href={`tel:${site.phoneTel}`}
             data-cta-location="handyman_to_do_list_hero_call"
-            class="eys-hero-btn eys-hero-btn--outline !px-3 text-sm sm:!px-6 sm:text-base"
+            class="eys-hero-btn eys-hero-btn--outline whitespace-nowrap !px-3 text-sm sm:!px-6 sm:text-base"
             aria-label={`Call Elevate Your Space Handyman at ${site.phone}`}
           >
             Call {site.phone}
@@ -137,7 +137,7 @@ const requestUrl = projectEstimateRequestUrl('todo-list-request') ?? '/contact/'
         <div class="eys-page-hero-media"><div class="eys-page-hero-frame">
         <SiteImage
           src={heroImage}
-          alt="Handyman completing home to-do list tasks during a reserved visit in Katy, TX"
+          alt="Finished living room with custom drapes and chandelier after installation work"
           class="w-full h-72 sm:h-96 object-cover"
           sizes="(max-width: 1024px) 100vw, 500px"
           width={800}

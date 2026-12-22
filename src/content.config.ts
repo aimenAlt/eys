@@ -164,6 +164,8 @@ const reviews = defineCollection({
     date: z.coerce.date(),
     location: z.string().optional(),
     featured: z.boolean().optional(),
+    /** Service pages that show this review, by slug. Only the work the review is about. */
+    serviceSlugs: z.array(z.string()).optional(),
     published: publishedSchema,
   }),
 });

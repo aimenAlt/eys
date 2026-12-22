@@ -7,6 +7,7 @@ import ServiceIncluded from '../components/services/ServiceIncluded.astro';
 import ServicePriceFactors from '../components/services/ServicePriceFactors.astro';
 import ServiceTypicalPrices from '../components/services/ServiceTypicalPrices.astro';
 import ServiceProcess from '../components/services/ServiceProcess.astro';
+import ServiceReviews from '../components/services/ServiceReviews.astro';
 import ServiceFAQ from '../components/services/ServiceFAQ.astro';
 import ServiceAreaCrossLinks from '../components/services/ServiceAreaCrossLinks.astro';
 import LocalAreaCTA from '../components/areas/local/LocalAreaCTA.astro';
@@ -105,7 +106,14 @@ const schemaGraph = [
     <ServicePriceFactors items={data.priceFactors} />
     <ServiceTypicalPrices slug={data.slug} />
     <ServiceProcess steps={data.process} />
+    {/* Proof before prose: finished jobs and the matching review sit above the guide text. */}
+    <RelatedProjects
+      projects={relatedProjects}
+      headingId="related-projects"
+      title={`Completed Projects: ${data.title}`}
+    />
     <InlineEstimateBand ctaLocation="service_midpage" />
+    <ServiceReviews slug={data.slug} />
     <section class="py-12 bg-white" data-analytics-section="body_content">
       <div class:list={['mx-auto', contentMaxClass, contentPaddingClass]}>
         <div class="prose prose-gray md:prose-lg max-w-3xl">
@@ -113,11 +121,6 @@ const schemaGraph = [
         </div>
       </div>
     </section>
-    <RelatedProjects
-      projects={relatedProjects}
-      headingId="related-projects"
-      title={`Recent Projects: ${data.title}`}
-    />
     <ServiceAreaCrossLinks communities={communityLinks} />
     <ServiceFAQ faqs={faqs} />
     <LocalAreaCTA locationName={localityShort('&')} />

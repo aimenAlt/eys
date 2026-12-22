@@ -27,7 +27,7 @@ const canonical = absoluteUrl('/contact/');
 
 const schemaGraph = [
   webPage('Contact Elevate Your Space Handyman', canonical, description),
-  localBusinessForArea(business.address.city, canonical),
+  localBusinessForArea(business.address.city),
   breadcrumbList([
     { name: 'Home', url: absoluteUrl('/') },
     { name: 'Contact', url: canonical },

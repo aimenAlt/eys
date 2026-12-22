@@ -10,7 +10,7 @@ const { locationName } = Astro.props;
 const estimateUrl = jobberProjectEstimateFormUrl() ?? '/contact/';
 ---
 
-<section class="eys-closing eys-on-dark text-white" aria-labelledby="local-cta">
+<section data-shared class="eys-closing eys-on-dark text-white" aria-labelledby="local-cta">
   <div class="eys-stripe !mt-0" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <div class="eys-closing-bg" aria-hidden="true">
     <SiteImage src="/images/home/cta-bg.jpg" alt="Two-story living room with floor-to-ceiling gray curtains and a crystal chandelier" width={1440} height={1920} sizes="100vw" />
