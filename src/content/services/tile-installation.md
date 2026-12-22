@@ -67,7 +67,7 @@ Substrate is where tile jobs are won or lost. We prep the surface before anythin
 
 **Replacing a backsplash.** The old tile comes off, the wall behind it is patched flat, and the new tile is set, grouted and caulked where it meets the countertop. Every outlet in the backsplash is a set of cuts, and the open ends of the run need a finished edge: a metal edge trim, a bullnose piece, or a return into a wall.
 
-**Finishing a backsplash someone else started.** A common call. The tile is up but the cut ends are raw, the top line under the cabinets is ragged, the joint at the counter was never caulked, and haze is still on the face. Edge trim, caulk, grout filled where it is low, and a proper clean usually bring it together. One thing finishing cannot fix: trowel ridges showing through glass tile were set in when the tile went on.
+**Finishing a backsplash someone else started.** The tile is up but the cut ends are raw, the top line under the cabinets is ragged, the joint at the counter was never caulked, and haze is still on the face. Edge trim, caulk, grout filled where it is low, and a proper clean usually bring it together. One thing finishing cannot fix: trowel ridges showing through glass tile were set in when the tile went on.
 
 **Shower and tub surrounds.** The old tile and whatever is behind it come out, the wall is checked, and new tile goes up on a sound, prepared surface. What is behind old shower tile is not known until it comes off, which is why the estimate flags it.
 
@@ -95,7 +95,7 @@ A hairline crack in a slab is common and does not rule out new tile. A crack tha
 
 ## Local context
 
-Established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and older Katy kitchens are the most common backsplash requests — it is one of the highest-impact changes available in a dated kitchen. Newer builds across [Fulshear](/service-areas/fulshear/) and [Cypress](/service-areas/cypress/) more often want an accent or feature wall the builder did not offer. Bathroom surrounds come up across every area we serve, usually alongside other [bathroom upgrades](/services/bathroom-remodeling/).
+Established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) and older Katy kitchens are good candidates for a new backsplash — it is one of the highest-impact changes available in a dated kitchen. Newer builds across [Fulshear](/service-areas/fulshear/) and [Cypress](/service-areas/cypress/) more often want an accent or feature wall the builder did not offer. Bathroom surrounds come up across every area we serve, usually alongside other [bathroom upgrades](/services/bathroom-remodeling/).
 
 ## What changes the price
 

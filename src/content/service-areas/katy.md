@@ -27,20 +27,20 @@ faqs:
   - question: "Do you serve both older Katy homes and new construction?"
     answer: "Yes. Much of our Katy work falls into two categories: maintenance and modernization in established neighborhoods like Cinco Ranch (77450 sections built from the early 1990s onward), and move-in finishing in newer communities such as Sunterra, Elyson, Cane Island, and Tamarron. Send your address and project list so we can confirm scheduling."
   - question: "What projects are common in established Katy neighborhoods?"
-    answer: "In mature communities, homeowners often request trim replacement, cabinet hardware updates, patio trim repair worn by Gulf Coast humidity, light fixture swaps, drywall touch-ups, and bundled punch-list work before a sale or after purchasing a resale home. We scope each project from your photos and list."
+    answer: "Homes from the 1990s and 2000s tend to need trim replacement, cabinet hardware updates, repairs to patio trim worn by Gulf Coast humidity, drywall touch-ups, and a bundled punch list before a sale or after purchasing a resale home. We scope each project from your photos and list."
   - question: "Can you help with move-in upgrades in new Katy communities?"
-    answer: "Absolutely. New-build homeowners frequently book TV mounting, ceiling fan installation on builder pre-wires, curtain installation, garage overhead storage, cabinet hardware on builder-grade cabinets, and furniture assembly — often bundled into a single visit around closing."
+    answer: "Absolutely. A move-in visit can cover TV mounting, curtain installation, garage overhead storage, cabinet hardware on builder-grade cabinets, and furniture assembly, bundled around your closing date."
   - question: "Do you work in the Heritage Grand or Wellspring 55+ sections?"
     answer: "Yes. We serve active-adult neighborhoods within Katy-area master-planned communities, including Heritage Grand at Cinco Ranch and Wellspring at Tamarron. We plan for quiet, detail-oriented work and protect finished surfaces throughout the visit."
   - question: "Do you do exterior trim and patio work in Katy?"
-    answer: "Yes. Exterior trim, patio woodwork, outdoor-rated fans, and security-camera and video-doorbell mounting are all regular Katy work. Send photos of the area and we will scope it."
+    answer: "Yes. We handle exterior trim, patio woodwork, and security-camera and video-doorbell mounting. Outdoor-rated fans can go on a covered patio with a suitable box and wiring. Send photos of the area and we will scope it."
   - question: "How do I request an estimate in Katy?"
     answer: "Use our contact form or book page with photos and a short project list. Eyad and Elevate Your Space return a clear, itemized estimate before any work begins."
 ---
 
 ## Handyman services across Katy’s diverse neighborhoods
 
-Katy is not a single housing market — it is a patchwork of decades, price points, and lifestyles stitched together by Katy ISD, Cy-Fair ISD in western sections, and some of the most recognized master-planned communities in Greater Houston. Katy ISD alone is projected to grow from 97,795 students in 2025–26 to roughly 101,038 by 2029–30, a pace that keeps new-construction closings — and the move-in work that follows them — steady year over year. Elevate Your Space Handyman (EYS) is based here, and our Katy work reflects that range: keeping maturing homes sharp while helping new buyers turn fresh drywall into a finished home.
+Katy is not a single housing market — it is a patchwork of decades, price points, and lifestyles stitched together by Katy ISD, Cy-Fair ISD in some northeastern sections, and some of the most recognized master-planned communities in Greater Houston. Elevate Your Space Handyman (EYS) is based here, and our Katy work reflects that range: keeping maturing homes sharp while helping new buyers turn fresh drywall into a finished home.
 
 ### Established communities: maintenance that matches the home
 
@@ -62,7 +62,7 @@ Katy’s western and northern growth corridors look entirely different from Cinc
 
 **Sunterra** is a rapidly developing resort-style community in the 77493 zip code, centered around the Crystal Lagoon and Sol Club amenities. Because homes here are largely new construction from 2022 onward, projects focus on enhancement: [TV mounting](/services/tv-mounting/) on fresh drywall, [curtain installation](/services/curtain-installation/) for privacy, ceiling fans on builder pre-wires, and overhead garage storage before moving boxes pile up. Our guide to [move-in upgrades in Sunterra](/blog/move-in-upgrades-sunterra/) covers what new owners book first.
 
-**Elyson** combines modern prairie architecture with miles of trails, community orchards, and the Elyson House amenity hub. Families here often request custom mudroom benches for school gear, garage racks for trail bikes, shiplap accent walls, and covered patio improvements — functional upgrades that match an active, outdoor-oriented lifestyle. Addresses in Elyson may fall under Katy ISD or Cy-Fair ISD depending on location; send your address for confirmation.
+**Elyson** combines modern prairie architecture with miles of trails, community orchards, and the Elyson House amenity hub. Projects that suit these homes include custom mudroom benches for school gear, garage racks for trail bikes, shiplap accent walls, and covered patio improvements — functional upgrades that match an active, outdoor-oriented lifestyle. Addresses in Elyson may fall under Katy ISD or Cy-Fair ISD depending on location; send your address for confirmation.
 
 **Cane Island**, north of I-10, attracts buyers seeking luxury finishes, tall ceilings, and semi-custom or custom estates set among mature oak trees. Work in this area tends toward premium [custom carpentry](/services/custom-carpentry/), media wall builds, heavy drapery installation, and secure TV mounting on stone or tile fireplaces — projects where finish quality matters as much as structural soundness.
 

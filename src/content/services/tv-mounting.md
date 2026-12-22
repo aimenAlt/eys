@@ -6,8 +6,8 @@ seoTitle: "TV Mounting in Katy & Fulshear | EYS"
 metaDescription: "Request secure TV mounting, careful placement and visible-cable planning for living rooms, bedrooms and home offices across Katy and Fulshear."
 heroTitle: "TV Mounting in Katy & Fulshear"
 summary: "Clean, secure TV mounting for living rooms, bedrooms, media rooms, and fireplace walls."
-heroImage: "/images/services/tv-mounting.jpg"
-heroImageAlt: "Living-room feature wall with marble-look tile and dark vertical wood-slat accents"
+heroImage: "/images/projects/tv-niche-wall-linear-fireplace/eys-media-wall-lit-niche-tv-linear-fireplace-after-p039-01.jpg"
+heroImageAlt: "TV mounted on a media wall between lit display niches, above a linear electric fireplace"
 bookingType: "direct-book"
 primaryCTA: "Book TV Mounting"
 secondaryCTA: "Call Us"
@@ -89,7 +89,7 @@ On stone, brick or tile, cables usually cannot go inside the wall after the fact
 
 ## Local examples from Katy to Fulshear
 
-[Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) fireplace mounts above custom stone are a frequent request. [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Cane Island homes often need mounts that respect premium finishes and taller ceilings. Towne Lake and [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/) great rooms frequently pair a floor-to-ceiling stone fireplace with a two-story ceiling, which means masonry bits, heavy-duty anchors, and a plan for running cable cleanly to a mount that high. New builds need careful work on fresh drywall so the living room looks finished on day one. Richmond porch and patio living in [Veranda](/service-areas/richmond/veranda-handyman/) drives covered outdoor mounts when the structure and rating allow.
+[Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes with custom stone fireplaces need masonry bits and heavy-duty anchors. [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and Cane Island homes often need mounts that respect premium finishes and taller ceilings. Towne Lake and [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/) great rooms frequently pair a floor-to-ceiling stone fireplace with a two-story ceiling, which means masonry bits, heavy-duty anchors, and a plan for running cable cleanly to a mount that high. New builds need careful work on fresh drywall so the living room looks finished on day one. Richmond porch and patio living in [Veranda](/service-areas/richmond/veranda-handyman/) drives covered outdoor mounts when the structure and rating allow.
 
 ## What changes the price
 

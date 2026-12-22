@@ -6,11 +6,10 @@ tags:
   - "cabinet-repair"
   - "kitchen-remodel"
   - "backsplash"
-  - "before-after"
 featured: true
 featuredRank: 2
 dateVerified: false
-summary: "Two-tone kitchen refresh with sage and white cabinetry, quartz counters, subway tile, and coordinated brass fixtures."
+summary: "Two-tone kitchen refresh with sage and white cabinetry, quartz counters, subway tile, gold pendant lights and a matching gold faucet."
 scope:
   - "Cabinet refinishing and hardware updates"
   - "Quartz countertops and sink area"
@@ -43,7 +42,7 @@ leadAlt: "Finished kitchen with sage green island, white uppers, quartz counters
 images:
   - src: "/images/projects/sage-kitchen-remodel/eys-kitchen-repair-upgrades-two-tone-kitchen-island-during-p005-05.jpg"
     alt: "Sage green kitchen island during a remodel with unfinished cabinet sections nearby."
-    caption: "Island cabinetry nearing completion during the remodel."
+    caption: "Island and desk cabinets near the end of the job, before the last fronts and shelves were finished."
     stage: "during"
   - src: "/images/projects/sage-kitchen-remodel/eys-kitchen-repair-upgrades-two-tone-kitchen-island-quartz-after-p005-06.jpg"
     alt: "Finished kitchen with sage green island, white uppers, quartz counters, and gold fixtures."
@@ -61,17 +60,11 @@ images:
     alt: "Sage green kitchen peninsula with subway tile backsplash and quartz countertop."
     caption: "Finished peninsula and open-plan view."
     stage: "after"
-beforeAfter:
-  beforeImage: "/images/projects/sage-kitchen-remodel/eys-kitchen-repair-upgrades-two-tone-kitchen-island-during-p005-05.jpg"
-  beforeAlt: "Sage kitchen island during remodel before final cabinet fronts."
-  afterImage: "/images/projects/sage-kitchen-remodel/eys-kitchen-repair-upgrades-two-tone-kitchen-island-quartz-after-p005-06.jpg"
-  afterAlt: "Completed two-tone sage and white kitchen with quartz island."
-  angleMatch: "similar"
 publishable: true
 privacyReviewed: true
 published: true
 seoTitle: "Two-Tone Sage Kitchen Remodel | EYS Handyman"
-metaDescription: "Two-tone sage and white kitchen remodel with quartz counters and subway tile in Katy and West Houston by Elevate Your Space Handyman."
+metaDescription: "Two-tone sage and white kitchen remodel with quartz counters and subway tile in a Katy home by Elevate Your Space Handyman."
 ---
 
 This two-tone kitchen remodel refreshed cabinetry, counters, backsplash, and fixtures into a coordinated sage-and-white palette. The scope included cabinet refinishing and hardware, quartz countertops at the island and perimeter, a subway-tile backsplash, and finishing on the island and peninsula so the open plan reads as one complete kitchen.
@@ -80,6 +73,6 @@ Work progressed from cabinetry and color through hard surfaces and final details
 
 Approach mattered as much as materials. Cabinet faces were prepared for a durable painted finish, hardware pulls stayed consistent, and tile and counters were sequenced so edges meet cleanly at the cook zone and peninsula. That is the core of our [kitchen remodeling](/services/kitchen-remodeling/) work for a full visual refresh without a gut rebuild. Related [cabinet installation](/services/cabinet-installation/) support applies when new boxes or fronts are part of the plan.
 
-The finished kitchen shows a soft green island, bright quartz worktops, and brass accents from peninsula to sink. Before-and-after views capture how unfinished island sections became a polished centerpiece. See more in our [kitchens and cabinetry](/our-work/?category=kitchens-cabinetry) collection.
+The finished kitchen shows a soft green island, bright quartz worktops, and brass accents from peninsula to sink. See more in our [kitchens and cabinetry](/our-work/?category=kitchens-cabinetry) collection.
 
 Homeowners in [Katy](/service-areas/katy/) and West Houston often send cabinet and island photos to start a similar estimate. Share your priority list—paint, counters, tile, or fixtures—and we can outline a practical sequence.

@@ -131,6 +131,6 @@ Room photos, product links, and notes about existing baseboards help. We return 
 
 We are a veteran-owned, owner-led handyman service based in Katy and working across the neighboring cities. That means clear communication, careful protection of your finishes, and a free estimate before work begins — not a vague “we will figure it out on site” visit. When a task requires an appropriately qualified trade professional, we say so early so your project stays safe and on schedule.
 
-If your project is mostly trim, molding, or accent walls after floors are already in, we can often schedule faster than a specialty flooring contractor timeline. Transitions between LVP, tile, and existing hardwood are where DIY projects most often look unfinished — we cut and fit those edges carefully so doorways and hallways feel continuous rather than patched.
+If your project is mostly trim, molding, or accent walls after floors are already in, we can quote that work on its own, without a flooring contractor. Transitions between LVP, tile, and existing hardwood are where DIY projects most often look unfinished — we cut and fit those edges carefully so doorways and hallways feel continuous rather than patched.
 
 Send inspiration photos and room dimensions whenever you can. Clear pictures shorten the free estimate cycle, help us scope material and finish carpentry time accurately, and let us bring the right tools on day one.

@@ -67,13 +67,13 @@ export const serviceCategories: ServiceCategory[] = [
       {
         title: 'Fixture & Fan Installation',
         description:
-          'Ceiling-fan and light-fixture installation on confirmed existing boxes, with referral when regulated electrical work is required.',
+          'Ceiling-fan and light-fixture installation on confirmed existing boxes.',
         serviceSlug: 'electrical-services',
       },
       {
         title: 'After-Hours & Urgent Repairs',
         description:
-          `Open ${hoursSentence()}, with same-night dispatch for urgent repairs at a late-hours rate.`,
+          `Open ${hoursSentence()}, for urgent repairs that cannot wait. Same-night visits depend on the time and your address.`,
         serviceSlug: 'after-hours-repairs',
       },
     ],

@@ -13,7 +13,9 @@ import { breadcrumbList, webPage } from '../../data/schema';
 import { contentMaxClass, contentPaddingClass } from '../../data/layout';
 import { projectCategoryLabel } from '../../data/projectCategories';
 import {
+  beforeLabelFor,
   getLiveProjects,
+  projectCompletedLabel,
   projectHref,
   projectLocationLabel,
   relatedProjects,
@@ -56,6 +58,7 @@ const services = await getCollection('services', ({ data: service }) => service.
 const serviceName =
   services.find((service) => data.serviceUrl === `/services/${service.data.slug}/`)?.data.title ?? 'Related service';
 const areaName = data.city || location;
+const completed = projectCompletedLabel(data);
 
 const supporting = data.images.filter((img) => img.src !== data.leadImage);
 const hasWorksheet =
@@ -89,6 +92,7 @@ const hasWorksheet =
             </p>
           )
         }
+        {completed && <p class="eys-page-hero-lede eys-body mb-4">Completed {completed}</p>}
         <p class="eys-page-hero-lede eys-body max-w-3xl">{data.summary}</p>
       </div>
       <div class="eys-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -123,6 +127,7 @@ const hasWorksheet =
               afterImage={data.beforeAfter.afterImage}
               afterAlt={data.beforeAfter.afterAlt}
               angleMatch={data.beforeAfter.angleMatch}
+              beforeLabel={beforeLabelFor(data)}
             />
           </div>
         </section>
@@ -171,7 +176,7 @@ const hasWorksheet =
         <section class="py-12 bg-brand-lightbg border-y border-brand-line" aria-labelledby="project-worksheet-heading">
           <div class:list={['mx-auto', contentMaxClass, contentPaddingClass]}>
             <h2 id="project-worksheet-heading" class="eys-h2-sm text-eys-ink mb-8">
-              Project Record
+              Project Details
             </h2>
             <div class="grid gap-8 md:grid-cols-2 max-w-5xl">
               {

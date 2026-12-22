@@ -84,8 +84,8 @@ hand you a patch you notice every morning.
 
 ## Nail pops, and why they come back
 
-This is the most common repeat call we get. Filling a nail pop does nothing about the
-fastener that pushed it out.
+Nail pops often come back. Filling one does nothing about the fastener that pushed it
+out.
 
 Clay soils across Katy and Fulshear swell and shrink with the seasons. The framing moves
 with the ground, and a fastener that is only holding by friction works its way loose

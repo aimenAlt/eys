@@ -33,7 +33,7 @@ faqs:
   - question: "Does Elevate Your Space do the electrical work?"
     answer: "No. Elevate Your Space Handyman is not advertising as a licensed electrician or electrical contractor. Licensed electricians are brought in for regulated electrical work, and we manage their scheduling as part of the project."
   - question: "Are the trades you bring in insured?"
-    answer: "Our trade partners are licensed and insured for the work they perform."
+    answer: "Licensed electricians are brought in for regulated electrical work. Ask about insurance for any trade on your project when you request the estimate."
   - question: "What kind of projects suit this best?"
     answer: "Anything that crosses more than one trade. A built-in media wall is the clearest example — it needs carpentry, drywall finishing, and electrical for concealed power and low-voltage. Bathroom and kitchen upgrades often qualify too."
   - question: "Do I get one estimate or several?"
@@ -57,7 +57,7 @@ Elevate Your Space runs multi-trade projects differently in Katy, Fulshear and t
 
 We start with a walkthrough of the actual room. You get **one written estimate** covering the full project — every trade, not just our portion — so there are no separate quotes to chase or reconcile.
 
-From there, sequencing is the job. Carpentry, drywall, and electrical have to happen in a specific order, and each trade has to leave the space ready for the next. That coordination is what we take on. **Licensed electricians are brought in for regulated electrical work**, and our trade partners are licensed and insured for the work they perform. Elevate Your Space Handyman is not advertising as a licensed electrician or electrical contractor — we manage the schedule, we do not perform that work ourselves.
+From there, sequencing is the job. Carpentry, drywall, and electrical have to happen in a specific order, and each trade has to leave the space ready for the next. That coordination is what we take on. **Licensed electricians are brought in for regulated electrical work.** Elevate Your Space Handyman is not advertising as a licensed electrician or electrical contractor — we manage the schedule, we do not perform that work ourselves.
 
 You talk to one person throughout, and the same person walks the finished project with you at the end.
 

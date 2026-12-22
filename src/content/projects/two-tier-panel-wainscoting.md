@@ -18,10 +18,6 @@ images:
     alt: "Empty room with a full wall of two-tier picture-frame wainscoting panels and marble-look tile floor"
     caption: "The finished wall, four panel bays run floor to ceiling."
     stage: "after"
-  - src: "/images/projects/two-tier-panel-wainscoting/eys-trim-carpentry-two-tier-wainscoting-wide-after-p037-02.jpg"
-    alt: "Wide view of a two-tier picture-frame wainscoting wall in an empty room with a ceiling fan"
-    caption: "A wider view of the same wall, showing the full panel run."
-    stage: "after"
 publishable: true
 privacyReviewed: true
 published: true

@@ -89,7 +89,7 @@ export function mentionsHoa(html) {
   const words = html
     .replace(/<script\b(?![^>]*ld\+json)[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>/gi, ' ')
     .replace(/<\/?[a-z][^>]*>/gi, ' ');
-  return /\bHOAs?\b|\bhomeowners?\W{0,8} association/i.test(words);
+  return /\bHOAs?\b|\bhomeowners?\W{0,8} association|\bassociation (?:approval|rules|guidelines)|\barchitectural (?:guidelines|review|committee)/i.test(words);
 }
 
 async function htmlFiles(dir) {

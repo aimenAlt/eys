@@ -130,7 +130,7 @@ need storage the builder never included. Established
 [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes more often need carpentry that respects the
 architecture already there rather than fighting it. In
 [Bridgeland](/service-areas/cypress/bridgeland-handyman/) and [Cane Island](/service-areas/katy/cane-island-handyman/), office
-built-ins and entertainment walls are the two requests that come up most.
+built-ins and entertainment walls are both work we can quote from photos.
 
 ## See our work
 

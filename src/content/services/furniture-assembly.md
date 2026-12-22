@@ -16,12 +16,11 @@ includedServices:
   - "Office desk and shelving assembly"
   - "Outdoor patio furniture setup"
   - "Wall anchoring for tall units when needed"
-  - "Packaging removal and area cleanup"
+  - "Packaging broken down and the area cleaned up"
 priceFactors:
   - "Number of pieces"
   - "Complexity of assembly"
   - "Brand and item type"
-  - "Same-day versus scheduled visit"
 process:
   - "Tell us what needs assembling"
   - "Get a clear estimate"
@@ -31,7 +30,7 @@ faqs:
   - question: "Do you assemble IKEA and flat-pack furniture?"
     answer: "Yes. We assemble flat-pack and RTA furniture from all major retailers."
   - question: "Can you assemble patio furniture?"
-    answer: "Absolutely. Outdoor dining sets, sectionals, and rocking chairs are common requests."
+    answer: "Yes. We assemble outdoor dining sets, sectionals and rocking chairs."
   - question: "Will you haul away boxes?"
     answer: "We break down packaging and leave your space tidy. Haul-away can be discussed on request."
   - question: "Should I book before my furniture is delivered?"

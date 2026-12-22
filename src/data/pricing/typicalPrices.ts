@@ -7,6 +7,7 @@
  *
  * Free of `astro:content` on purpose so node can run its unit test.
  */
+import { curtainPricing } from './curtains.ts';
 import { formatUsd, smallRepairPricing } from './todoList.ts';
 
 export type TypicalPriceUnit = 'each' | 'per sq ft' | 'per linear ft' | 'per room' | 'per wall';
@@ -31,6 +32,8 @@ export type TypicalPrices = {
   faqPlural?: true;
   /** One sentence on what moves this service's price. Its own, never a shared stock line. */
   priceNote: string;
+  /** Lists single items cheaper than a visit, so the page says a minimum can apply. */
+  smallItems?: true;
   /** Booked by the hour, so there is no estimate to confirm from photos. */
   bookedVisit?: true;
   items: TypicalPriceItem[];
@@ -87,7 +90,8 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     basis: 'Labor to assemble furniture you have on site.',
     faqSubject: 'furniture assembly',
     priceNote:
-      'The number of pieces, how complex each build is and any wall anchoring move the price.',
+      'The number of pieces and how complex each build is move the price.',
+    smallItems: true,
     items: [
       { label: 'Small item, such as a nightstand or chair', amount: 85 },
       { label: 'Large item, such as a bed, dresser or desk', amount: 175 },
@@ -102,6 +106,7 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     faqPlural: true,
     priceNote:
       'The number of pieces, their weight, the wall and the height move the price.',
+    smallItems: true,
     items: [
       { label: 'Picture or framed art', amount: 55, unit: 'each' },
       { label: 'Heavy mirror', amount: 160 },
@@ -114,6 +119,7 @@ export const typicalPrices: Record<string, TypicalPrices> = {
     faqSubject: 'door repair and installation',
     priceNote:
       'The type of door, the condition of the frame and whether the casing is reused move the price.',
+    smallItems: true,
     items: [
       { label: 'Interior pre-hung door installed', amount: 325 },
       { label: 'Door knob or lock swap', amount: 75 },
@@ -187,6 +193,21 @@ export const typicalPrices: Record<string, TypicalPrices> = {
       'The length of the wall, doors and drawers, and paint-grade or stain-grade wood move the price.',
     items: [{ label: 'Built-ins', amount: 600, unit: 'per linear ft' }],
   },
+  // Read from curtains.ts, the single source for curtain prices.
+  'curtain-installation': {
+    name: 'Curtain Installation, Standard Height',
+    basis:
+      'Installation labor for rods and tracks mounted 11 feet or lower; you supply the rod or track and the curtains.',
+    faqSubject: 'curtain installation',
+    priceNote:
+      'The number of windows, a rod or a track, and the wall behind the brackets move the price.',
+    items: [
+      { label: `Curtain rods, up to ${curtainPricing.regularCeiling.rod.includedWindows} windows`, amount: curtainPricing.regularCeiling.rod.startingAt, from: true },
+      { label: 'Each additional window with a rod', amount: curtainPricing.regularCeiling.rod.additionalWindow },
+      { label: `Curtain tracks, up to ${curtainPricing.regularCeiling.track.includedWindows} windows`, amount: curtainPricing.regularCeiling.track.startingAt, from: true },
+      { label: 'Each additional window with a track', amount: curtainPricing.regularCeiling.track.additionalWindow },
+    ],
+  },
   // No fixed list: the To-Do List Visit blocks, read from the pricing source.
   'general-handyman-services': {
     name: 'General Handyman Services',
@@ -214,7 +235,9 @@ export function formatTypicalItem(item: TypicalPriceItem): string {
 
 /** What moves the price, and how the estimate is settled. Shared by the price block and the FAQ. */
 export function priceNoteFor(entry: TypicalPrices): string {
-  return entry.bookedVisit ? entry.priceNote : `${entry.priceNote} Your estimate is confirmed from photos.`;
+  if (entry.bookedVisit) return entry.priceNote;
+  const minimum = entry.smallItems ? ' A single small item can carry a minimum visit charge, which the estimate shows.' : '';
+  return `${entry.priceNote} Your estimate is confirmed from photos.${minimum}`;
 }
 
 /** The "how much does it cost" FAQ, built only from the data above. */

@@ -25,11 +25,11 @@ servicesAvailable:
   - "custom-carpentry"
 faqs:
   - question: "Do you serve Energy Corridor professionals with demanding schedules?"
-    answer: "Yes. Many West Houston clients book EYS for efficient punch-list visits, TV mounting, interior repairs, and finishing work they cannot fit into evenings or weekends. We communicate timing and scope upfront so you can plan around work and travel."
+    answer: "Yes. Punch-list visits, TV mounting, interior repairs and finishing work can be planned around work and travel. We communicate timing and scope up front."
   - question: "Which West Houston areas do you cover?"
     answer: "Coverage depends on address and project scope. We serve confirmed addresses across West Houston and adjacent suburbs including Katy and Cypress. Send your address for confirmation before scheduling."
   - question: "Can you handle multiple small repairs in one visit?"
-    answer: "Yes. Bundled handyman visits are one of our most requested West Houston services — drywall patches, door adjustments, fixture swaps, shelving, and mounting handled in a single coordinated appointment."
+    answer: "Yes. A bundled handyman visit can cover drywall patches, door adjustments, shelving, and mounting in a single coordinated appointment."
   - question: "How do you protect the home during work?"
     answer: "Floor protection, dust control, and thorough cleanup are part of normal job-site practice. Scope and access needs are discussed before the visit."
   - question: "What if my project requires plumbing or high-voltage electrical work?"
@@ -42,7 +42,7 @@ faqs:
 
 West Houston homeowners — especially those working in or near the **Energy Corridor** — face a familiar tradeoff: spend a limited weekend on a growing repair list, or hire someone who scopes the work clearly, arrives on schedule, and finishes without leaving a mess. Elevate Your Space Handyman (EYS) is built for the second path.
 
-Based in Katy, EYS serves confirmed West Houston addresses daily with installations, repairs, punch-list visits, and finish work suited to professional households that value reliability over vague promises.
+Based in Katy, EYS serves confirmed West Houston addresses with installations, repairs, punch-list visits, and finish work suited to professional households that value reliability over vague promises.
 
 ### The West Houston homeowner profile
 
@@ -56,9 +56,9 @@ West Houston housing spans several eras and styles within a short drive:
 
 EYS adjusts scope to your home’s age and finish level, whether the project is a touch-up in a maturing property or premium finishing in a newer build.
 
-### Services West Houston clients request most
+### Services for West Houston homes
 
-These projects appear repeatedly in West Houston scheduling — often bundled into a single visit:
+Several of these can be bundled into a single visit:
 
 - **[TV mounting](/services/tv-mounting/)** with clean wire management in living rooms, bedrooms, and home offices
 - **[Drywall repair](/services/drywall-repair/)** and touch-up painting for walls, ceilings, and high-traffic areas

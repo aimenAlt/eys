@@ -55,7 +55,7 @@ Curtains and drapery finish a room — privacy from the Texas sun, softer acoust
 - Families staging bedrooms and living rooms before guests or listing photos
 - Anyone who has stared at a laser level and decided life is too short
 
-Working with a two-story wall or windows above roughly ten feet? That is a
+Working with a two-story wall, or a rod or track mounted above 11 feet? That is a
 different job — lifts, longer unsupported spans, and heavier hardware — and it
 has its own scope and pricing on our
 [high-ceiling curtain installation](/curtain-installation/) page.
@@ -105,7 +105,7 @@ Then measure the curtains. Panels should just touch the floor or sit a little ab
 - **Rods or tracks.** Tracks take longer to install than rods, especially on the ceiling.
 - **Span.** Long rods need more brackets, and every bracket has to land on a stud or a rated anchor.
 - **Wall and trim.** Fresh drywall, older casing and masonry each take different anchoring.
-- **Height.** Windows above roughly ten feet move to the separate [high-ceiling curtain installation](/curtain-installation/) service.
+- **Height.** Rods and tracks mounted above 11 feet move to the separate [high-ceiling curtain installation](/curtain-installation/) service.
 
 Two or three rods on standard windows can also go on a booked [Handyman To-Do List Visit](/services/handyman-to-do-list/) alongside other small jobs.
 

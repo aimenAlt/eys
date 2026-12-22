@@ -18,10 +18,6 @@ images:
     alt: "Black wagon-wheel style candle chandelier hung from a tall foyer ceiling"
     caption: "The finished chandelier, centered above the foyer."
     stage: "after"
-  - src: "/images/projects/wagon-wheel-chandelier-foyer/eys-fixture-installation-foyer-wagon-wheel-chandelier-angle-after-p038-02.jpg"
-    alt: "Second angle of a black wagon-wheel candle chandelier in a two-story foyer"
-    caption: "A second angle showing the chandelier's full sixteen-light ring."
-    stage: "after"
 publishable: true
 privacyReviewed: true
 published: true

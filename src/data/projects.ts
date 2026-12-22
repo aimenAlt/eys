@@ -121,6 +121,18 @@ export function projectLocationLabel(data: ProjectEntry['data']): string | undef
   return undefined;
 }
 
+/** A pair is "Before" only if its first photo was taken before the work; most here were taken during it. */
+export function beforeLabelFor(data: ProjectEntry['data']): 'Before' | 'During' {
+  const first = data.images.find((img) => img.src === data.beforeAfter?.beforeImage);
+  return first?.stage === 'during' ? 'During' : 'Before';
+}
+
+/** "May 2026", and only for a date checked against a job record. */
+export function projectCompletedLabel(data: ProjectEntry['data']): string | undefined {
+  if (!data.dateVerified || !data.date) return undefined;
+  return data.date.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
 export type ProjectEstimateRoute = {
   href: string;
   /** GA4 `service_type` to stamp on the CTA — omitted for the generic form, which needs none. */

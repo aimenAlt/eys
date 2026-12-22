@@ -45,7 +45,7 @@ faqs:
     answer: "Same-night availability depends on where you are and how late it is. Call and we will tell you straight away whether we can reach you tonight."
 ---
 
-Most handyman operations in Katy close at 5 PM. That is precisely when a door stops latching, a lock fails, or a supply line lets go — and the difference between a call answered at 9 PM and one returned at 8 AM the next morning is a night spent with a house that will not lock.
+Things break in the evening too: a door stops latching, a lock fails, or a supply line lets go — and the difference between a call answered at 9 PM and one returned at 8 AM the next morning is a night spent with a house that will not lock.
 
 Elevate Your Space answers the phone **5:30 AM to 11:30 PM, with Fridays until 5:30 PM**. Call and we will tell you what we can do that night and what the late-hours rate would be, before anyone comes out.
 
@@ -72,7 +72,7 @@ Active plumbing emergencies need a licensed plumber, and regulated electrical wo
 
 ## Related services and next steps
 
-Same-night work most often turns into [door repair and installation](/services/door-repair-installation/), [drywall repair](/services/drywall-repair/). Lock and hardware upgrades after the fact are [door repair and installation](/services/door-repair-installation/) work too. This service sits in [repairs and maintenance](/services/repairs-and-maintenance/). Serving [Katy](/service-areas/katy/), [Fulshear](/service-areas/fulshear/), [Cypress](/service-areas/cypress/), and [Richmond](/service-areas/richmond/).
+Same-night work can lead to [door repair and installation](/services/door-repair-installation/) or [drywall repair](/services/drywall-repair/). Lock and hardware upgrades after the fact are [door repair and installation](/services/door-repair-installation/) work too. This service sits in [repairs and maintenance](/services/repairs-and-maintenance/). Serving [Katy](/service-areas/katy/), [Fulshear](/service-areas/fulshear/), [Cypress](/service-areas/cypress/), and [Richmond](/service-areas/richmond/).
 
 ## Need someone tonight?
 

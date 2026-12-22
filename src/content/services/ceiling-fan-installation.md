@@ -40,7 +40,7 @@ faqs:
   - question: "Are you licensed electricians?"
     answer: "No. Elevate Your Space Handyman is not advertising as a licensed electrician or electrical contractor. We are a veteran-owned, insured handyman business. Licensed electricians perform the electrical work, and we manage their scheduling as part of the job."
   - question: "How do I know if my ceiling box is rated for a fan?"
-    answer: "A fan-rated box is marked as such and is fastened to a joist or to a brace spanning between joists. A standard light box is held by nails or a thin bracket and is not built to carry a moving load. A fan hung on a light box is the single most common reason a fan eventually drops. If yours is not rated, the box gets changed — that is part of the quote, not an extra."
+    answer: "A fan-rated box is marked as such and is fastened to a joist or to a brace spanning between joists. A standard light box is held by nails or a thin bracket and is not built to carry a moving load. A fan hung on a light box can work loose and drop. If yours is not rated, the box has to be changed, and the estimate includes that work and its price."
   - question: "What length downrod do I need?"
     answer: "The usual target is blades eight to nine feet off the floor. On a standard eight-foot ceiling that means a flush or hugger mount. Nine feet takes roughly a six-inch downrod, ten feet about twelve inches, and a twelve-foot ceiling around twenty-four. Send us the ceiling height and we will tell you what to order before you buy."
   - question: "What size fan does my room need?"
@@ -48,7 +48,7 @@ faqs:
   - question: "Can you install a fan on a sloped or vaulted ceiling?"
     answer: "Yes. Sloped ceilings need a sloped-ceiling adapter, and every fan has a maximum slope it can be hung on. Two-story rooms also need the right access equipment. Send a photo taken from the floor looking up and we will tell you what the job needs."
   - question: "My fan wobbles. Is that dangerous?"
-    answer: "Usually not, but it is almost always fixable. Wobble normally comes from blades that are not weighted evenly, a bent blade holder, a loose canopy, or a box that was never level. It is a common call after a fan has been up a few years, and it is a short visit rather than a replacement."
+    answer: "Usually not, but it is almost always fixable. Wobble normally comes from blades that are not weighted evenly, a bent blade holder, a loose canopy, or a box that was never level. It is usually a short visit rather than a replacement."
   - question: "What is a builder pre-wire and does it change anything?"
     answer: "In new construction the builder often leaves a capped box in the ceiling. Whether it is fan-rated varies, and whether there is a separate switch leg for the light varies too — which decides whether you need a fan with a remote. It is worth a photo before you buy the fan."
   - question: "Can you install a fan on a covered patio?"
@@ -88,7 +88,7 @@ eight-foot ceiling that means a flush or hugger mount. Around nine feet takes ro
 six-inch downrod, ten feet about twelve inches, and a twelve-foot ceiling around
 twenty-four.
 
-Hugger mounts on higher ceilings are the most common mistake we are called to correct.
+A hugger mount on a higher ceiling is an easy mistake to make.
 The fan is safe and it looks fine, but the air never reaches anyone, so the room stays
 warm and the fan gets blamed.
 

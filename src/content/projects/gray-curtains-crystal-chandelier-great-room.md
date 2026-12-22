@@ -9,7 +9,7 @@ tags:
 featured: false
 dateVerified: false
 summary: "Floor-to-ceiling gray curtain panels and a cascading crystal chandelier, installed together in a two-story great room."
-result: "Gray curtain panels over sheers on a curved two-story window wall, paired with a cascading multi-globe crystal chandelier hung from the high ceiling."
+result: "Gray curtain panels over sheers on a two-story window wall, paired with a cascading multi-globe crystal chandelier hung from the high ceiling."
 serviceUrl: "/services/curtain-installation/"
 leadImage: "/images/projects/gray-curtains-crystal-chandelier-great-room/eys-curtain-installation-great-room-gray-curtains-chandelier-after-p047-01.jpg"
 leadAlt: "Two-story great room with floor-to-ceiling gray curtains and a cascading crystal chandelier"

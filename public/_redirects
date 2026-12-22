@@ -152,3 +152,9 @@
 # lives on his phone's home screen. Link to the TARGET, never this source.
 /eyad/ /essa/ 301
 /eyad /essa/ 301
+
+# Two jobs were each shown as two projects (same photos). One page per job.
+/our-work/sage-green-kitchen-gold-fixtures/ /our-work/sage-kitchen-remodel/ 301
+/our-work/sage-green-kitchen-gold-fixtures /our-work/sage-kitchen-remodel/ 301
+/our-work/tiered-crystal-chandelier-vaulted-ceiling/ /our-work/vaulted-crystal-chandelier/ 301
+/our-work/tiered-crystal-chandelier-vaulted-ceiling /our-work/vaulted-crystal-chandelier/ 301

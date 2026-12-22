@@ -47,7 +47,8 @@ const ogImageAlt = data.heroImageAlt;
 const priceFaq = typicalPriceFaq(data.slug);
 const faqs = [...(data.faqs ?? []), ...(priceFaq ? [priceFaq] : [])];
 
-const relatedProjects = await getProjectsForService(data.slug, 3);
+// Carpentry has eleven finished projects and little else to show for itself; the other services have one to three.
+const relatedProjects = await getProjectsForService(data.slug, data.slug === 'custom-carpentry' ? 6 : 3);
 
 const communityLinks = featuredCommunities.map((c) => ({
   title: c.data.title,

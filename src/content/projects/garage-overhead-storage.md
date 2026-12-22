@@ -1,5 +1,5 @@
 ---
-title: "Garage Wall Shelving & Overhead Storage Rack"
+title: "High Garage Shelving on Wood Brackets"
 slug: "garage-overhead-storage"
 category: "repairs-improvements"
 tags:
@@ -7,24 +7,29 @@ tags:
   - "shelving"
   - "organization"
 featured: false
-dateVerified: false
-summary: "Heavy-duty wood wall shelving and an overhead wire storage rack, built to clear the garage floor."
-result: "A long wall-mounted wood shelf on triangular brackets, paired with an overhead wire storage rack, giving the garage usable wall and ceiling storage instead of floor clutter."
+date: 2026-05-02
+dateVerified: true
+city: "Katy"
+locationUrl: "/service-areas/katy/"
+summary: "A long wood shelf on 2x4 brackets, fixed to the studs high on the garage wall so the floor stays clear."
+result: "A long, high shelf on triangular 2x4 brackets that holds bins and seasonal gear above the floor."
 serviceUrl: "/services/garage-storage-solutions/"
 leadImage: "/images/projects/garage-overhead-storage/eys-shelving-storage-garage-wood-shelves-overhead-rack-after-p015-03.jpg"
-leadAlt: "Residential garage with a long custom wooden wall shelf on triangular brackets and a black overhead wire storage rack"
+leadAlt: "Garage with a long wood shelf on triangular brackets running high along the wall"
 images:
   - src: "/images/projects/garage-overhead-storage/eys-shelving-storage-garage-wood-shelves-overhead-rack-after-p015-03.jpg"
-    alt: "Residential garage with a long custom wooden wall shelf on triangular brackets and a black overhead wire storage rack"
-    caption: "Wall-mounted wood shelving on triangular brackets, plus an overhead rack anchored into the ceiling joists."
+    alt: "Garage with a long wood shelf on triangular brackets running high along the wall"
+    caption: "The finished shelf, running high along the garage wall."
     stage: "after"
 publishable: true
 privacyReviewed: true
 published: true
-seoTitle: "Garage Wall Shelving & Overhead Storage | EYS Handyman"
-metaDescription: "Custom garage wall shelving and overhead storage rack installation by Elevate Your Space Handyman."
+seoTitle: "High Garage Shelving in Katy, TX | EYS Handyman"
+metaDescription: "A long wood shelf on 2x4 brackets fixed to the studs, built in a Katy garage in May 2026 by Elevate Your Space Handyman."
 ---
 
-This garage needed real storage capacity without eating into parking space, so the build went up and across instead of onto the floor: a long custom wood shelf runs the width of the wall on triangular brackets, and a wire overhead rack is anchored into the ceiling joists above the garage door track.
+This Katy garage needed storage that did not take up parking space, so the shelf went high. Triangular brackets built from 2x4s are fixed to the studs, a ladder-style frame ties them together, and plywood decking makes the shelf. It runs above head height, which leaves the floor free for the car, tools and bikes.
 
-Both are built to hold real weight — bins, seasonal gear, and anything else that doesn't need to live on the floor — with mounting points sized to the joists and studs rather than just the drywall. It's the same approach behind our [garage storage](/services/garage-storage-solutions/) work generally: shelving that's rated for what actually gets stored on it, not just what looks good empty.
+We built it in one day in May 2026.
+
+Shelves like this suit bins, seasonal gear and anything else you do not reach for every day. How much one can hold depends on the bracket spacing and the framing behind the wall, so we check the studs before we settle on a length. See more [garage storage](/services/garage-storage-solutions/) options, or send a photo of the wall and its measurements for an estimate.

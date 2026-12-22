@@ -27,9 +27,9 @@ faqs:
   - question: "Do you specialize in new-home move-in work in Fulshear?"
     answer: "Yes. A large share of our Fulshear projects are post-closing upgrades — TV mounting, ceiling fans on builder pre-wires, cabinet hardware, curtain installation, garage storage, and furniture assembly. We recommend reaching out two to three weeks before your closing date to secure preferred scheduling."
   - question: "Which Fulshear communities do you serve?"
-    answer: "We regularly work in Cross Creek Ranch, Jordan Ranch, and surrounding Fulshear neighborhoods. Tamarron addresses on the Fulshear side (77441) are also within our Katy-area service range. Send your address for confirmation."
+    answer: "We serve Cross Creek Ranch, Jordan Ranch, and surrounding Fulshear neighborhoods. Tamarron addresses on the Fulshear side (77441) are also within our Katy-area service range. Send your address for confirmation."
   - question: "Can you install garage racks for bikes and kayaks?"
-    answer: "Absolutely. Cross Creek Ranch’s trail-heavy lifestyle makes overhead garage storage one of our most requested services — racks anchored into ceiling joists for bikes, kayaks, and hiking gear used on Flewellen Creek and community trails."
+    answer: "Yes. Overhead racks are anchored into the ceiling joists for bikes and hiking gear. A kayak depends on the rack or hoist and its weight limit, so send its length and weight."
   - question: "Do you serve the Bonterra 55+ neighborhood in Cross Creek Ranch?"
     answer: "Yes. We provide quiet, detail-oriented service in Bonterra for active adults who want home upgrades handled without disruption — hardware updates, fixture swaps, shelving, and organized garage layouts."
   - question: "Can you install cabinet hardware on new builder-grade cabinets?"
@@ -69,7 +69,7 @@ New Jordan Ranch homeowners typically need the essential post-closing upgrades b
 
 - **[TV mounting](/services/tv-mounting/)** on fresh drywall or masonry fireplaces
 - **Ceiling fan installation** in bedrooms and living spaces with builder pre-wires
-- **Cabinet hardware** on builder-grade kitchen and bath cabinetry — a high-impact, same-week customization
+- **Cabinet hardware** on builder-grade kitchen and bath cabinetry — a high-impact customization
 - **[Curtain installation](/services/curtain-installation/)** for privacy in newly constructed rooms
 - **Garage overhead storage** for gardening tools, soil, and gear tied to Sunset Farm’s programming
 - **Furniture assembly** — beds, dining sets, and patio furniture before the first neighborhood gathering

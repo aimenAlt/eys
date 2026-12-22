@@ -99,7 +99,7 @@ Store-bought floating shelves suit most walls and most loads. When you want some
 
 ## Wall-hanging requests around Katy and Fulshear
 
-Move-in decor finishing is common in Sunterra and Tamarron once furniture and boxes have cleared out and homeowners are ready for the walls. Fulshear new builds follow the same pattern, often starting with an entry mirror or a floating shelf on a wall the builder left bare. In Cane Island's higher-ceiling luxury builds, gallery walls and oversized art are frequent requests where reach and precise leveling both matter.
+Move-in decor finishing is common in Sunterra and Tamarron once furniture and boxes have cleared out and homeowners are ready for the walls. Fulshear new builds follow the same pattern, often starting with an entry mirror or a floating shelf on a wall the builder left bare. In Cane Island's higher-ceiling luxury builds, gallery walls and oversized art need both reach and precise leveling.
 
 ## New walls and older walls
 
