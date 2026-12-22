@@ -57,7 +57,7 @@ Furniture and TV anchoring go into wood studs whenever possible; where a stud is
 
 ## Babyproofing around Katy and Fulshear
 
-Young-family new-build communities like Elyson, [Sunterra](/service-areas/katy/sunterra-handyman/), and [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/) are a natural fit for babyproofing, often timed around a new baby or a toddler's first steps. It's also common to pair babyproofing with a [furniture assembly](/services/furniture-assembly/) visit when a nursery is being set up from scratch — anchoring the new dresser or bookcase as it's assembled rather than as a separate trip.
+Young-family new-build communities like Elyson, [Sunterra](/service-areas/katy/sunterra-handyman/), and [Cross Creek Ranch](/service-areas/fulshear/cross-creek-ranch-handyman/) are a natural fit for babyproofing, best done before a new baby arrives or a toddler takes first steps. It also makes sense to pair babyproofing with a [furniture assembly](/services/furniture-assembly/) visit when a nursery is being set up from scratch — anchoring the new dresser or bookcase as it's assembled rather than as a separate trip.
 
 ## Related services and next steps
 
