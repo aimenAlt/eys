@@ -39,7 +39,7 @@ commonProjects:
 whyChoose: "Cane Island homes are finished with hardwood, stone, and millwork that are expensive to put right once they are damaged. We agree on the scope in writing, cover hardwood and stone floors, control dust during carpentry and keep the work area orderly."
 goodFit: "Cane Island rooms have the height for a centerpiece: a slatted-wood media wall, an 85-inch TV above the fireplace, or a statement chandelier in the dining room."
 localLifestyle: "Cane Island is designed for leisure — dining at The Oaks Kitchen, enjoying Cane Quarter, or admiring the Ambassador Suite treehouse. Let EYS handle the intricate technical details so you can fully enjoy the sophisticated lifestyle Cane Island offers."
-process: "Provide details and photos through our secure form. EYS scopes the work with a transparent estimate, agrees a visit with you, completes the work, and cleans up before leaving."
+process: "Provide details and photos through our secure form. EYS scopes the work with a transparent estimate, schedules a visit with you, completes the work, and cleans up before leaving."
 faqs:
   - question: "Can you safely mount a TV on a custom floor-to-ceiling stone fireplace?"
     answer: "Yes. We use masonry bits and anchors suited to stone, and we check the stone, what is behind it and the weight of the TV before drilling."
