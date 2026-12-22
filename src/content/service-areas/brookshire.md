@@ -44,7 +44,7 @@ Brookshire is a Waller County city of about 5,066 residents (2020 census), sitti
 
 Much of the growth around Brookshire is new construction, where builders hand over a finished shell and leave the details to the owner. **Willow Creek Farms**, a Brookshire-addressed community with lakes, a fishing pier, walking trails, a splash pad and a clubhouse, is typical: families move in and immediately need the work that makes a house usable.
 
-Typical EYS projects in newer Brookshire homes:
+In newer Brookshire homes, EYS handles:
 
 - **[TV mounting](/services/tv-mounting/)** on fresh drywall or over a fireplace
 - **[Ceiling fan installation](/services/ceiling-fan-installation/)** on builder pre-wires in bedrooms and living rooms

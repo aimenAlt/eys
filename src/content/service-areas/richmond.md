@@ -48,7 +48,7 @@ Each neighborhood has its own identity, architectural character, and typical pro
 
 **Aliana** is one of Richmond’s most sought-after master-planned communities in the 77407 zip code, built around resort-style clubhouses — **The Club at Aliana** and **The Westmoor Club** — plus extensive trail systems and a strong community spirit. Homes here were primarily constructed over the last decade by builders like Perry Homes and Highland Homes, which means properties are modern but often ready for personalized upgrades.
 
-Common EYS projects in Aliana include:
+In Aliana, EYS handles:
 
 - **Garage overhead storage** — heavy-duty racks for seasonal items, bikes, and gear, reclaiming floor space in Texas heat
 - **[TV mounting](/services/tv-mounting/)** in living rooms and game rooms with clean wire management
@@ -65,7 +65,7 @@ Aliana’s lifestyle centers on pools, tennis courts, and greenbelt walks — no
 
 **Harvest Green** offers a lifestyle unlike anywhere else in Richmond — a 12-acre working **Village Farm**, the **Farmhouse** amenity center, weekly farmers markets, and **Farm Club** programming rooted in sustainable, outdoor-focused living. Johnson Development built the community around a modern farmhouse and contemporary aesthetic that homeowners often want to extend inside their own walls.
 
-EYS projects in Harvest Green frequently align with that character:
+Projects that suit Harvest Green homes:
 
 - **[Custom carpentry](/services/custom-carpentry/)** — shiplap accent walls, board-and-batten, and mudroom benches by the garage entry for dirty shoes and garden tools
 - **Garage storage** for landscaping equipment, outdoor gear, and supplies from Village Farm activities
@@ -80,7 +80,7 @@ Life in Harvest Green means getting hands dirty at the farm, picking up produce 
 
 **Veranda** is designed around connection, historical Southern charm, and the iconic front porch — a social architecture that shapes how residents live and entertain. The community scene centers on **The Cottage House**, event lawns, and landmarks like the giant rocking chair that define Veranda’s welcoming identity.
 
-Projects in Veranda reflect porch-centric living and community pride:
+Projects that suit porch-centric Veranda homes:
 
 - **Outdoor-rated ceiling fans on front porches** — for comfortable Fort Bend evenings
 - **Patio furniture assembly** — rocking chairs, sectionals, and dining sets for porch and backyard spaces

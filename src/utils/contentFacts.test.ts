@@ -57,11 +57,11 @@ for (const { name, text } of files.filter((f) => f.name.startsWith('reviews/')))
 // equipment and "damage-free" promises on live pages. The business's own records
 // supported none of them. Say what we do, not how popular it is.
 const unprovable: [string, RegExp][] = [
-  ['a demand claim', /most[- ](?:requested|popular)|highly (?:requested|sought)|incredibly popular|one of our most|common requests?\b|frequent(?:ly)? (?:request|book)|often request|we (?:frequently|routinely|regularly) (?:work|install|mount)\b/i],
+  ['a demand claim', /most[- ](?:requested|popular)|highly (?:requested|sought)|incredibly popular|one of our most|one of the most common ways people book|(?:common|typical) EYS projects|common requests?\b|frequent(?:ly)? (?:request|book)|often request|we (?:frequently|routinely|regularly) (?:work|install|mount)\b/i],
   ['a promise we cannot keep', /\bHEPA\b|damage-free|zero (?:splinter|debris|damage)|complete satisfaction|(?:strictly|exactly) on (?:time|schedule)/i],
   ['a package that does not exist', /\\"[^"\\]*(?:Package|Upgrade)\.?\\"/],
 ];
-const live = files.filter((f) => /^(communities|service-areas|services|blog)\//.test(f.name) && /^published: true$/m.test(f.text));
+const live = files.filter((f) => /^(communities|service-areas|services|blog|projects)\//.test(f.name) && /^published: true$/m.test(f.text));
 const claims = live.flatMap(({ name, text }) =>
   unprovable.flatMap(([kind, pattern]) => {
     const hit = text.match(pattern);
