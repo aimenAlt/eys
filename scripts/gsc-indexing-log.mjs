@@ -46,6 +46,7 @@ const ROOT = join(import.meta.dirname, '..');
 const LOG_PATH = join(ROOT, 'docs/gsc-indexing-log.json');
 const SITEMAP_PATH = join(ROOT, 'dist/sitemap-0.xml');
 const COOLDOWN_DAYS = 7;
+const LIVE_MANIFEST = 'https://www.eyshandyman.com/indexnow-manifest.json';
 
 function priorityTier(pathname) {
   if (pathname.startsWith('/service-areas/')) return 1;
@@ -119,6 +120,24 @@ function cooldownOk(entry) {
   return entry.last_requested_at == null || daysSince(entry.last_requested_at) >= COOLDOWN_DAYS;
 }
 
+/**
+ * path -> the day the live page's own content last changed (scripts/indexnow.mjs keeps these).
+ * Only for baselines taken by an older hash rule, which cannot be compared with this build.
+ * null when the manifest is unreachable or older than the current rule.
+ */
+async function livePageDates() {
+  try {
+    const local = process.env.INDEXNOW_PREVIOUS_MANIFEST; // tests and dry runs only
+    const manifest = local
+      ? JSON.parse(await readFile(local, 'utf8'))
+      : await (await fetch(LIVE_MANIFEST, { signal: AbortSignal.timeout(10_000) })).json();
+    if (manifest.hashVersion !== HASH_VERSION) return null;
+    return new Map(Object.entries(manifest.urls).map(([url, page]) => [new URL(url).pathname, page.lastmod.slice(0, 10)]));
+  } catch {
+    return null;
+  }
+}
+
 async function cmdSync() {
   const paths = await loadSitemapPaths();
   const log = await loadLog();
@@ -170,13 +189,16 @@ async function cmdSync() {
   const requeued = [];
   const coolingDown = [];
   const baselined = [];
+  const isOlder = (entry) => entry.content_hash != null && entry.content_hash_version !== HASH_VERSION;
+  const liveDates = log.pages.some((entry) => entry.status === 'requested' && isOlder(entry)) ? await livePageDates() : null;
   for (const entry of log.pages) {
     if (entry.status !== 'requested') continue;
     const current = await hashPageContent(entry.path);
     if (current === null) continue; // page missing from this build; leave as-is
-    const olderBaseline = entry.content_hash != null && entry.content_hash_version !== HASH_VERSION;
-    if (entry.content_hash == null || (olderBaseline && entry.content_hash === current.legacy)) {
-      // No prior baseline, or one taken by the older rule for this same page. Capture it by the current rule.
+    const olderBaseline = isOlder(entry);
+    const unchangedLive = liveDates?.get(entry.path) < entry.last_requested_at;
+    if (entry.content_hash == null || (olderBaseline && (entry.content_hash === current.legacy || unchangedLive))) {
+      // No prior baseline, or one taken by the older rule for a page that has not changed since. Capture it by the current rule.
       entry.content_hash = current.hash;
       entry.content_hash_version = HASH_VERSION;
       baselined.push(entry.path);
@@ -201,7 +223,7 @@ async function cmdSync() {
   if (retired.length > 0) console.log('Retired (left the sitemap, will not be submitted):', retired.join(', '));
   if (requeued.length > 0) console.log('Requeued (content changed, cooldown clear):', requeued.join(', '));
   if (coolingDown.length > 0) console.log('Content changed but still in cooldown (will requeue automatically once clear):', coolingDown.join(', '));
-  if (baselined.length > 0) console.log(`Captured content baseline for ${baselined.length} already-requested page(s) (no prior hash on record).`);
+  if (baselined.length > 0) console.log(`Captured content baseline for ${baselined.length} already-requested page(s) (none on record, or taken by an older rule and unchanged since).`);
 }
 
 async function cmdNext(limit) {
