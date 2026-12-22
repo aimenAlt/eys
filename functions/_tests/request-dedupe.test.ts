@@ -47,10 +47,10 @@ const noteOf = (id: string, message: string, urls: string[] = [], createdAt = '2
   fileAttachments: { nodes: urls.map((url, i) => ({ id: `${id}-f${i}`, url, fileName: `p${i}.jpg`, contentType: 'image/jpeg' })) },
 });
 
-function addPair(h: DeskHarness, o: { quoFiles?: string[]; formCreatedAt?: string; clientId?: string } = {}) {
+function addPair(h: DeskHarness, o: { quoFiles?: string[]; quoCreatedAt?: string; formCreatedAt?: string; clientId?: string } = {}) {
   const clientId = o.clientId ?? 'c1';
   h.jobber.requests.set('quo-1', {
-    ...req('quo-1', { quo: true, client: { id: clientId, name: 'Nora Diaz' } }),
+    ...req('quo-1', { quo: true, createdAt: o.quoCreatedAt ?? '2026-11-20T16:55:00Z', client: { id: clientId, name: 'Nora Diaz' } }),
     notes: { nodes: [noteOf('qn1', 'Caller wants a TV mounted.', o.quoFiles ?? []), noteOf('qn2', 'Back door sticks too.', [], '2026-11-20T16:57:00Z')] },
   });
   h.jobber.requests.set('form-1', {
@@ -58,6 +58,16 @@ function addPair(h: DeskHarness, o: { quoFiles?: string[]; formCreatedAt?: strin
     notes: { nodes: [] },
   });
 }
+
+/**
+ * A pair from the last hour, for the routes that run on the real clock. They
+ * leave requests older than 30 days alone, so a typed date passes for a month
+ * and then blocks every deploy.
+ */
+const recentPair = () => {
+  const minutesAgo = (minutes: number) => new Date(Date.now() - minutes * 60_000).toISOString();
+  return { quoCreatedAt: minutesAgo(60), formCreatedAt: minutesAgo(25) };
+};
 
 const notesCalls = (h: DeskHarness) => h.jobber.mutationCalls.filter((c) => c.name === 'requestCreateNote');
 const archiveCalls = (h: DeskHarness) => h.jobber.mutationCalls.filter((c) => c.name === 'requestArchive');
@@ -204,7 +214,7 @@ async function signed(topic: string, itemId: string, occurredAt = '2026-11-20T19
 
 await check('webhook: REQUEST_CREATE merges in the background after the name fix; the reply never waits on Jobber', async () => {
   const h = await deskHarness();
-  addPair(h);
+  addPair(h, recentPair());
   let release!: () => void;
   const gate = new Promise<void>((resolve) => (release = resolve));
   const slow = async (input: RequestInfo | URL, init?: RequestInit) => {
@@ -293,7 +303,7 @@ function adminPost(h: DeskHarness, body: unknown, options: { key?: string; host?
 
 await check('admin route: 401 without the key, the routine key works, dryRun and a non-live host write nothing', async () => {
   const h = await deskHarness();
-  addPair(h);
+  addPair(h, recentPair());
   assert.equal((await adminPost(h, {}, { key: '' })).status, 401);
   assert.equal((await adminPost(h, {}, { key: 'wrong' })).status, 401);
   assert.deepEqual(h.jobber.mutationCalls, []);

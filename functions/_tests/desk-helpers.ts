@@ -82,7 +82,9 @@ export class FakeDeskJobber {
       quoteNumber: String(300 + n),
       title: 'TV Mounting',
       quoteStatus: 'draft',
-      createdAt: new Date(Date.UTC(2026, 10, 10, 15, 0, 0)).toISOString(),
+      // Two days ago, never a typed date: the desk folds drafts older than 30
+      // days, so a fixed one passes for a month and then blocks every deploy.
+      createdAt: new Date(Date.now() - 2 * 86_400_000).toISOString(),
       clientHubUri: `https://hub.getjobber.com/client_hubs/hub-${n}/quotes/${n}`,
       jobberWebUri: `https://secure.getjobber.com/quotes/${n}`,
       amounts: { subtotal: 400, total: 412, taxAmount: 0, discountAmount: 0, depositAmount: 0 },
