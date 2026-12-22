@@ -90,7 +90,8 @@ const year = new Date().getFullYear();
             ><span aria-hidden="true">★</span><span><strong>{business.googleReviews.rating.toFixed(1)}</strong> · {googleReviewCountDisplay()} Google reviews</span></a>
           )
         }
-        <p class="text-eys-on-dark-2">
+        {/* Taller rows on phones so each city is easy to tap; leading-5 like the rest from lg up. */}
+        <p class="text-eys-on-dark-2 leading-8 lg:leading-5">
           {cities.map((city) => (
             <Fragment><a href={withBase(city.href)} class="eys-footer-link hover:underline">{city.name}</a>{city.after}</Fragment>
           ))}
