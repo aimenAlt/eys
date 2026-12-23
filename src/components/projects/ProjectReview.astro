@@ -1,11 +1,12 @@
 ---
 /**
  * The customer's own words about one finished job. The quote is read from
- * `homeReviews`, the site's checked copy of the Google review; a name that is
- * not there fails the build, so a quote can never be typed into a page.
+ * `jobReviews` or `homeReviews`, the site's checked copies of Google reviews; a
+ * name that is in neither fails the build, so a quote can never be typed into a page.
  */
 import { googleReviewCountDisplay, googleReviewProfileUrl, googleReviews } from '../../data/business';
 import { homeReviews } from '../../data/homeRedesign';
+import { jobReviews } from '../../data/jobReviews';
 
 interface Props {
   author: string;
@@ -15,18 +16,21 @@ interface Props {
 }
 
 const { author, jobTitle, class: className } = Astro.props;
-const review = homeReviews.find((r) => r.author === author);
-if (!review) throw new Error(`ProjectReview: no checked review by "${author}" in homeReviews`);
+const job = jobReviews.find((r) => r.author === author);
+const review = job ?? homeReviews.find((r) => r.author === author);
+if (!review) throw new Error(`ProjectReview: no checked review by "${author}" in jobReviews or homeReviews`);
+const { quote, rating } = review;
+const name = job?.shownAs ?? author;
 const profileUrl = googleReviewProfileUrl();
 ---
 
 <figure class:list={['eys-card eys-quote flex flex-col p-6 lg:p-9', className]}>
-  <div role="img" aria-label="Rated 5 out of 5" class="eys-stars eys-stars--ink text-base leading-5">★★★★★</div>
+  <div role="img" aria-label={`Rated ${rating} out of 5`} class="eys-stars eys-stars--ink text-base leading-5">{'★'.repeat(rating)}</div>
   <blockquote class="relative mt-4 max-w-3xl text-base leading-[25px] text-eys-ink [text-wrap:pretty] lg:text-[17px] lg:leading-[27px]">
-    “{review.quote}”
+    “{quote}”
   </blockquote>
   <figcaption class="mt-5 border-t border-eys-rule pt-4 text-[13px] leading-[18px] text-eys-ink-2 lg:text-sm lg:leading-5">
-    <strong class="text-eys-ink">{review.author}</strong> · Google review about {jobTitle ? `the ${jobTitle} job` : 'this job'}
+    <strong class="text-eys-ink">{name}</strong> · Google review about {jobTitle ? `the ${jobTitle} job` : 'this job'}
     {profileUrl && (
       <a
         href={profileUrl}

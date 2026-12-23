@@ -19,6 +19,17 @@ export type MatchableProject = {
  * page and five chandeliers on the electrical page.
  */
 export const serviceProjectLeads: Record<string, string[]> = {
+  // Ordinary rooms and one TV before the two-story builds.
+  'tv-mounting': ['slat-tv-wall-floating-shelf', 'black-acoustic-slat-tv-wall', 'framed-tv-black-slats-console'],
+  painting: ['gray-door-added-molding', 'geometric-accent-wall-stairs', 'limewash-fireplace-wall-mantel-tv'],
+  'closet-shelving-organization': ['white-closet-double-rods', 'understair-curved-shelving'],
+  'drywall-repair': ['wall-niches-closed-fireplace', 'new-wall-with-door', 'new-walls-beside-kitchen'],
+  'door-repair-installation': ['new-wall-with-door', 'gray-door-added-molding'],
+  'wallpaper-accent-wall-installation': [
+    'floral-wallpaper-long-wall',
+    'bedroom-wallpaper-accent-wall',
+    'geometric-accent-wall-stairs',
+  ],
   'custom-carpentry': [
     'library-ladder-bookcase',
     'navy-office-builtins',
@@ -26,6 +37,7 @@ export const serviceProjectLeads: Record<string, string[]> = {
     'curved-stair-paneling',
     'window-seat-built-in-hutch',
     'marble-wood-slat-feature-wall',
+    'bedroom-picture-frame-wainscoting',
   ],
   // This page is for standard heights, so the one single-story job leads.
   'curtain-installation': [
@@ -33,7 +45,7 @@ export const serviceProjectLeads: Record<string, string[]> = {
     'gray-curtains-crystal-chandelier-great-room',
     'bowed-window-curtain-panels',
   ],
-  'electrical-services': ['kitchen-island-pendant-lights'],
+  'electrical-services': ['kitchen-island-pendant-lights', 'black-orb-chandelier', 'linear-glass-chandelier'],
   'general-handyman-services': ['garage-overhead-storage', 'kitchen-island-pendant-lights'],
 };
 
@@ -62,6 +74,9 @@ export const serviceProjectTags: Record<string, string[]> = {
   'drywall-repair': ['drywall'],
   'general-handyman-services': ['everyday-job'],
   'flooring-and-decor': ['picture-frame-molding', 'baseboards'],
+  'furniture-assembly': ['furniture-assembly'],
+  'limewash-walls': ['limewash'],
+  'wallpaper-accent-wall-installation': ['wallpaper', 'accent-wall'],
 };
 
 /**

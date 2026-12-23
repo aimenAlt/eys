@@ -7,7 +7,7 @@ metaDescription: "Fence, gate and deck repair, pergolas, patio covers and privac
 heroTitle: "Fence Repair, Deck Repair, Pergolas and Patio Covers"
 summary: "Exterior woodwork for West Houston backyards — fence and gate repair, deck board and railing work, pergolas, patio covers, and privacy screens. We fix sections instead of selling you a tear-out."
 heroImage: "/images/services/outdoor-carpentry.jpg"
-heroImageAlt: "Dark-stained wood pergola and privacy-slat wall under construction on a West Houston concrete patio"
+heroImageAlt: "Dark-stained wood pergola and privacy-slat wall under construction over a new concrete pad in Fulshear"
 bookingType: "quote-request"
 primaryCTA: "Get an Outdoor Project Quote"
 secondaryCTA: "Call Us"
@@ -16,7 +16,7 @@ includedServices:
   - "Gate repair and rebuild — sagging gates, dragging latches, hinge and post failure"
   - "New fence sections, replacement runs, and gates where a full tear-out is not warranted"
   - "Deck repair — board replacement, railing repair, stair treads, and re-securing loose framing"
-  - "Pergolas, arbors, and shade structures over an existing patio or slab"
+  - "Pergolas, arbors, and shade structures over an existing patio or a new concrete pad"
   - "Patio covers and attached shade framing"
   - "Privacy screens and slat walls for patios, hot tubs, and pool equipment"
   - "Exterior trim, fascia, soffit, column wrap, and porch carpentry repair"
@@ -90,9 +90,9 @@ We are built the other way around. Small, defined exterior repair is normal work
 
 **Decks and porches.** Board replacement, railing repair and replacement, stair treads and stringers, re-securing loose framing and ledger connections, and rot repair where the deck meets the house.
 
-**Pergolas, patio covers, and shade structures.** Heavy timber posts and beams over an existing slab, attached or freestanding, with the footing depth our soil actually requires. Set square on the concrete, posts plumb, spans consistent, exterior-grade connections and fasteners throughout.
+**Pergolas, patio covers, and shade structures.** Heavy timber posts and beams over an existing slab or a new one, attached or freestanding, with the footing depth our soil actually requires. Set square on the concrete, posts plumb, spans consistent, exterior-grade connections and fasteners throughout.
 
-**Privacy screens and slat walls.** Patio edges, hot tubs, pool equipment, and AC units. Vertical slats spaced to screen sightlines while still letting air through — shade and privacy both matter on a West Houston patio, and a solid wall gives you one at the cost of the other.
+**Privacy screens and slat walls.** Patio edges, hot tubs, pool equipment, and AC units. Slats spaced to screen sightlines while still letting air through — shade and privacy both matter on a West Houston patio, and a solid wall gives you one at the cost of the other.
 
 **Exterior trim and porch carpentry.** Fascia, soffit, column wrap, porch ceilings, and the rot repair that shows up where wood meets brick or concrete.
 
@@ -130,7 +130,7 @@ Outdoor projects often arrive attached to something else — a patio cover that 
 
 ## See our work
 
-Our [wood pergola and privacy wall](/our-work/pergola-privacy-wall/) shows how these projects come together — posts set on an existing concrete patio, beam and rafter package built to consistent spans, and a vertical slat wall spaced for screening without killing the airflow. More examples are in [Our Work — outdoor projects](/our-work/?category=outdoor-projects).
+Our [wood pergola and privacy wall](/our-work/pergola-privacy-wall/) in Fulshear shows how these projects come together: a new concrete pad, 6x6 posts, beams and rafters overhead, and a wall of horizontal slats on one side that screens the patio and still lets air through. More examples are in [Our Work — outdoor projects](/our-work/?category=outdoor-projects).
 
 We work throughout [Katy](/service-areas/katy/), [Fulshear](/service-areas/fulshear/), [Cypress](/service-areas/cypress/), [Richmond](/service-areas/richmond/), and [West Houston](/service-areas/west-houston/).
 

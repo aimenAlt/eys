@@ -31,8 +31,10 @@ processSteps:
   - "Prepare seams and edges and apply white paint finish"
 result: "Usable built-in storage that follows the under-stair curve for books, bins, or décor."
 serviceUrl: "/services/custom-carpentry/"
-locationUrl: "/service-areas/west-houston/"
-city: "West Houston"
+city: "Katy"
+locationUrl: "/service-areas/katy/"
+placeVerified: true
+reviewAuthor: "Aaron Puiszis"
 leadImage: "/images/projects/understair-curved-shelving/eys-shelving-storage-under-stair-curved-shelving-after-p007-01.jpg"
 leadAlt: "Custom white built-in shelves following a curved under-stairs space."
 images:
@@ -53,16 +55,16 @@ beforeAfter:
 publishable: true
 privacyReviewed: true
 published: true
-seoTitle: "Curved Under-Stair Shelving | EYS Handyman"
-metaDescription: "Custom curved under-stair shelving that turns unused closet space into storage for West Houston homes by Elevate Your Space Handyman in Katy."
+seoTitle: "Curved Under-Stair Shelving in Katy, TX | EYS"
+metaDescription: "Curved shelving built to fit a storage closet under the stairs in Katy, Texas, shown in raw plywood and then painted white."
 ---
 
-Under-stair closets often waste their odd footprint. This project fitted custom curved shelving into a tight under-stair space, moving from raw plywood install to a clean painted finish that follows the stair’s radius instead of forcing straight boards into a curved void.
+Under-stair closets often waste their odd footprint. This project in Katy fitted custom curved shelving into a storage closet under the stairs. The shelves were cut from plywood to follow the curve of the stairs, then painted white.
 
 Scope started with templates. We mapped the curve and depth at each shelf height, cut shelves to match, and dry-fit before fastening so gaps stay even along the wall. Mounting in a constrained closet means working with limited swing room, confirming solid backing, and keeping shelf elevations usable for everyday storage—not just decorative ledges. Once the curved pieces were secure, seams and edges were prepared for paint so the unit reads as built-in millwork.
 
-Materials were practical: sturdy shelf stock shaped to the template, hidden or low-profile fasteners where possible, and a white finish that brightens the closet and matches common interior trim. The during photo shows unfinished curved shelves in place; the after shot shows the same geometry cleaned up and painted. That before-and-after path is typical of small-space [custom carpentry](/services/custom-carpentry/) where the fit is the whole job.
+Materials were practical: sturdy shelf stock shaped to the template, hidden or low-profile fasteners where possible, and a white finish that brightens the closet and matches common interior trim. The "during" photo shows the first three curved shelves in raw plywood. The finished photo shows them painted white, with the upright posts and the top shelf added. That before-and-after path is typical of small-space [custom carpentry](/services/custom-carpentry/) where the fit is the whole job.
 
 The outcome is usable storage that follows the architecture: books, bins, or décor can sit on shelves that no longer fight the curve. Related stair craft appears in our [curved stair wall paneling](/our-work/curved-stair-paneling/) project and across the [carpentry and built-ins](/our-work/?category=carpentry-built-ins) gallery.
 
-If your Katy or [West Houston](/service-areas/west-houston/) home has a similar under-stair closet, share a few photos and approximate depths. Odd geometries are exactly when custom shelving outperforms store-bought units.
+If your Katy or [West Houston](/service-areas/west-houston/) home has a similar under-stair closet, share a few photos and approximate depths. Store-bought shelves rarely fit a space like this.

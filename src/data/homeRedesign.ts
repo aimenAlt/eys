@@ -18,21 +18,24 @@ export const heroReview = {
 } as const;
 
 /** "What customers say" — three cards, in board order. `author: null` shows just "Google review". */
-export const homeReviews: readonly { quote: string; author: string | null }[] = [
+export const homeReviews: readonly { quote: string; author: string | null; rating: 1 | 2 | 3 | 4 | 5 }[] = [
   {
     quote:
       'Essa did a great job installing our curtains 18 feet high up. He was professional, came on said time and left the job in a clean place. He even helped touch up some paint up there.',
     author: null,
+    rating: 5,
   },
   {
     quote:
       'Essa and his staffs were very helpful. He took the time to do the cabinets/shelf for my boutique Bows in Bloom located in Cinco Ranch. He understands the design that we wanted for this project. Great quality and craftsmanship.',
     author: 'FAUZ Belle',
+    rating: 5,
   },
   {
     quote:
       'Essa did great jobs today. He arrived on time, maintained clean workspace. completed all work fast and neatly.',
     author: 'Yong Sun',
+    rating: 5,
   },
 ];
 
@@ -68,8 +71,7 @@ export const homeRedesignImages = {
 /**
  * "Our Work" gallery — eight tiles in board order. `crop` is object-position
  * [phone, desktop]. Alt text and town come from the project's content entry
- * (`projectSlug`); tile 5 is a different house with no project entry, so it
- * carries its own alt and shows no town.
+ * (`projectSlug`). A tile without a project entry carries its own alt and shows no town.
  */
 export type GalleryTile = {
   caption: string;
@@ -125,9 +127,8 @@ export const homeGallery: readonly GalleryTile[] = [
     width: 1820,
     height: 1100,
     crop: ['50% 50%', '50% 50%'],
-    href: '/our-work/',
-    projectSlug: null,
-    alt: 'Curved staircase wall with picture-frame wall paneling',
+    href: '/our-work/curved-staircase-picture-frame-molding/',
+    projectSlug: 'curved-staircase-picture-frame-molding',
   },
   {
     caption: 'Blue island and window-seat built-ins',

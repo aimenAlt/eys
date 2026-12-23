@@ -8,7 +8,8 @@ tags:
   - "backsplash"
 featured: true
 featuredRank: 2
-dateVerified: false
+date: 2025-12-19
+dateVerified: true
 summary: "Two-tone kitchen refresh with sage and white cabinetry, quartz counters, subway tile, gold pendant lights and a matching gold faucet."
 scope:
   - "Cabinet refinishing and hardware updates"

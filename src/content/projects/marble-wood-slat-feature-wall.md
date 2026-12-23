@@ -8,7 +8,8 @@ tags:
   - "tile"
 featured: true
 featuredRank: 1
-dateVerified: false
+date: 2025-12-09
+dateVerified: true
 summary: "Floor-to-ceiling living-room feature wall pairing marble-look tile with dark vertical wood-slat accents."
 scope:
   - "Marble-look tile feature panel"

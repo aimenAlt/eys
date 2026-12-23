@@ -127,7 +127,7 @@ export function beforeLabelFor(data: ProjectEntry['data']): 'Before' | 'During' 
   return first?.stage === 'during' ? 'During' : 'Before';
 }
 
-/** "May 2026", and only for a date checked against a job record. */
+/** "May 2026", and only for a date read from the job record or from the camera record inside a finished photo. */
 export function projectCompletedLabel(data: ProjectEntry['data']): string | undefined {
   if (!data.dateVerified || !data.date) return undefined;
   return data.date.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });

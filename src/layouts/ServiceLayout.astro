@@ -13,7 +13,7 @@ import ServiceAreaCrossLinks from '../components/services/ServiceAreaCrossLinks.
 import LocalAreaCTA from '../components/areas/local/LocalAreaCTA.astro';
 import BeforeAfter from '../components/projects/BeforeAfter.astro';
 import RelatedProjects from '../components/projects/RelatedProjects.astro';
-import { beforeLabelFor, getProjectsForService, projectHref } from '../data/projects';
+import { beforeLabelFor, getLiveProjects, getProjectsForService, projectHref } from '../data/projects';
 import { servicePairs } from '../utils/projectMatch';
 import { typicalPriceFaq } from '../data/pricing/typicalPrices';
 import InlineEstimateBand from '../components/common/InlineEstimateBand.astro';
@@ -53,10 +53,17 @@ const faqs = [...(data.faqs ?? []), ...(priceFaq ? [priceFaq] : [])];
 const cardLimit = data.slug === 'custom-carpentry' ? 6 : 3;
 const matchedProjects = await getProjectsForService(data.slug, cardLimit + 1);
 // A job photographed both ways is shown on the page itself, not behind a click.
-const pairJob = matchedProjects.find((project) => project.data.slug === servicePairs[data.slug] && project.data.beforeAfter);
+// Looked up by name, so a page that gains more jobs than it has cards never loses its pair.
+const pairJob = (await getLiveProjects()).find(
+  (project) => project.data.slug === servicePairs[data.slug] && project.data.beforeAfter,
+);
 // The pair already shows that job and links to it, so the cards below leave it out.
-const relatedProjects = matchedProjects.filter((project) => project !== pairJob).slice(0, cardLimit);
+const relatedProjects = matchedProjects
+  .filter((project) => project.data.slug !== pairJob?.data.slug)
+  .slice(0, cardLimit);
 const pair = pairJob?.data.beforeAfter;
+// What the customer of one of the jobs on this page said about it.
+const reviewAuthor = relatedProjects.find((project) => project.data.reviewAuthor)?.data.reviewAuthor;
 const pairCaption = (src: string) => pairJob?.data.images.find((img) => img.src === src)?.caption;
 
 const communityLinks = featuredCommunities.map((c) => ({
@@ -130,6 +137,7 @@ const schemaGraph = [
               afterImage={pair.afterImage}
               afterAlt={pair.afterAlt}
               angleMatch={pair.angleMatch}
+              frame={pair.frame}
               beforeLabel={beforeLabelFor(pairJob.data)}
               beforeCaption={pairCaption(pair.beforeImage)}
               afterCaption={pairCaption(pair.afterImage)}
@@ -150,6 +158,7 @@ const schemaGraph = [
       projects={relatedProjects}
       headingId="related-projects"
       title={`Completed Projects: ${data.title}`}
+      reviewAuthor={reviewAuthor}
     />
     <InlineEstimateBand ctaLocation="service_midpage" />
     <ServiceReviews slug={data.slug} />

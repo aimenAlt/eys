@@ -28,6 +28,8 @@ const projectImageSchema = imageSchema
   .extend({
     alt: z.string().min(1),
     stage: projectImageStageSchema,
+    /** An upright photo that only makes sense whole: shown 3:4, not cut to 4:3. */
+    frame: z.enum(['portrait']).optional(),
   });
 
 const projectCategorySchema = z.enum([
@@ -230,7 +232,7 @@ const projects = defineCollection({
         .optional(),
       /** True only when a job record, the photo's own data or the customer proves the place. */
       placeVerified: z.boolean().default(false),
-      /** Name on a Google review in src/data/homeRedesign.ts that is about this job. */
+      /** Name on a Google review about this job, as written in src/data/jobReviews.ts or `homeReviews`. */
       reviewAuthor: z.string().optional(),
       leadImage: imagePathSchema,
       leadAlt: z.string().min(1),
@@ -242,6 +244,8 @@ const projects = defineCollection({
           afterImage: imagePathSchema,
           afterAlt: z.string().min(1),
           angleMatch: z.enum(['exact', 'similar', 'different']),
+          /** Both photos are upright: show the pair 3:4, not cut to 4:3. */
+          frame: z.enum(['portrait']).optional(),
         })
         .optional(),
       publishable: z.boolean().default(false),

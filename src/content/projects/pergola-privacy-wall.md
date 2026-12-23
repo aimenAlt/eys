@@ -9,27 +9,24 @@ tags:
 featured: true
 featuredRank: 8
 dateVerified: false
-summary: "Dark-stained wood pergola with integrated privacy-slat wall framed over a concrete patio."
+city: "Fulshear"
+locationUrl: "/service-areas/fulshear/"
+placeVerified: true
+summary: "A dark-stained wood pergola, about 12 by 10 feet, with a slat privacy wall on one side, built over a new concrete pad."
 scope:
-  - "Heavy timber pergola framing"
-  - "Privacy-slat wall construction"
-  - "Patio attachment and alignment"
-problem: "An open concrete patio needed overhead structure and a privacy screen on one side."
+  - "A new concrete pad, about 12 by 10 feet"
+  - "Pergola on 6x6 posts, with 2x8 beams and 2x6 rafters"
+  - "A privacy wall of horizontal slats on one side"
+  - "Dark stain on all of it"
+problem: "The backyard needed a bigger patio, shade overhead and a screen on one side."
 exclusions:
   - "Full screen-room or enclosed patio build"
 materials:
-  - "Outdoor-ready wood with dark stain"
-  - "Exterior-grade connections and fasteners"
-constraints:
-  - "Post locations, beam heights, and privacy wall tie-in must stay square on the concrete slab"
-  - "Horizontal slats spaced for screening while allowing airflow"
-  - "Patio attachment must keep the structure aligned along the slab"
-processSteps:
-  - "Layout post locations, beam heights, and privacy wall integration"
-  - "Square the footprint on the concrete and set posts plumb"
-  - "Build the beam and rafter package with consistent spans"
-  - "Construct the horizontal slat privacy wall"
-result: "A pergola and privacy wall framed over the patio for shaded seating and a more private outdoor edge without a full screen room."
+  - "6x6 posts on metal post bases"
+  - "2x8 beams, 2x6 rafters and 2x4s across the top"
+  - "1x4 slats for the privacy wall"
+  - "Dark exterior stain"
+result: "A pergola for shade over the new patio, with a slat wall for privacy on one side."
 serviceUrl: "/services/outdoor-carpentry/"
 leadImage: "/images/projects/pergola-privacy-wall/eys-exterior-repair-wood-pergola-privacy-wall-during-p019-01.jpg"
 leadAlt: "Dark-stained wood pergola under construction on a concrete patio with an orange ladder."
@@ -41,16 +38,14 @@ images:
 publishable: true
 privacyReviewed: true
 published: true
-seoTitle: "Wood Pergola & Privacy Wall | EYS Handyman"
-metaDescription: "Dark-stained wood pergola with a horizontal-slat privacy wall over a concrete patio, built by Elevate Your Space Handyman of Katy, Texas."
+seoTitle: "Wood Pergola & Privacy Wall in Fulshear, TX | EYS"
+metaDescription: "A dark-stained wood pergola with a slat privacy wall over a new 12-by-10-foot concrete pad in Fulshear, Texas, by Elevate Your Space Handyman."
 ---
 
-This outdoor project framed a dark-stained wood pergola with an integrated privacy-slat wall over a concrete patio. The scope covered heavy timber posts and beams, slat privacy screening, and clean alignment so the structure feels anchored to the house rather than freestanding in the yard.
+This Fulshear backyard got a wood pergola, about 12 by 10 feet, over a concrete pad poured for it. The posts are 6x6, the beams 2x8 and the rafters 2x6, with 2x4s laid across the top. One side is closed with horizontal slats that screen the patio and still let air through, and all of it is stained dark.
 
-Exterior framing starts with layout: post locations, beam heights, and how the privacy wall ties into the pergola without twisting the posts. We square the footprint on the concrete, set posts plumb, and build the beam and rafter package so spans stay consistent. The privacy wall uses horizontal slats spaced to screen the patio while still letting air through.
+The photo was taken during the build, with the posts, beams and slat wall up. A [stepping-stone path](/our-work/river-rock-walkway/) along the side of the house was part of the same job.
 
-Materials were outdoor-ready wood with a dark stain that highlights the grain. Connections and fasteners are chosen for exterior conditions, and patio attachment is checked so the structure stays aligned along the slab. This work falls under [outdoor carpentry](/services/outdoor-carpentry/), and under [custom carpentry](/services/custom-carpentry/) when the focus is timber detailing and slats.
+See [outdoor carpentry](/services/outdoor-carpentry/) for pergolas, fences and decks, and [custom carpentry](/services/custom-carpentry/) for slat walls indoors.
 
-The photo was taken during the build, with the posts and beams up and the slat wall in place. A pergola like this gives shaded seating and a more private patio edge without a full screen room.
-
-If you are planning a similar patio upgrade in [Katy](/service-areas/katy/) or [West Houston](/service-areas/west-houston/), share patio photos and approximate dimensions for an estimate.
+If you are planning a similar patio upgrade in [Fulshear](/service-areas/fulshear/), [Katy](/service-areas/katy/) or [West Houston](/service-areas/west-houston/), share patio photos and approximate dimensions for an estimate.

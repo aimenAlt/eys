@@ -63,7 +63,8 @@ const share =
     : {};
 
 // The link says what it leads to: "Curtain Installation", not "Related service".
-const services = await getCollection('services', ({ data: service }) => service.published === true);
+// Media walls is its own page file, so its content entry is unpublished; its title still names it.
+const services = await getCollection('services');
 const serviceName =
   services.find((service) => data.serviceUrl === `/services/${service.data.slug}/`)?.data.title ?? 'Related service';
 // A neighborhood path opens the neighborhood's page, so the button names the neighborhood.
@@ -141,6 +142,7 @@ const hasWorksheet =
               afterImage={data.beforeAfter.afterImage}
               afterAlt={data.beforeAfter.afterAlt}
               angleMatch={data.beforeAfter.angleMatch}
+              frame={data.beforeAfter.frame}
               beforeLabel={beforeLabelFor(data)}
               beforeCaption={captionOf(data.beforeAfter.beforeImage)}
               afterCaption={captionOf(data.beforeAfter.afterImage)}
@@ -164,11 +166,11 @@ const hasWorksheet =
                     <SiteImage
                       src={imageOrPlaceholder(img.src)}
                       alt={img.alt}
-                      width={800}
-                      height={600}
+                      width={img.frame === 'portrait' ? 900 : 800}
+                      height={img.frame === 'portrait' ? 1200 : 600}
                       loading="lazy"
                       sizes="(max-width: 640px) 100vw, 50vw"
-                      class="w-full aspect-[4/3] object-cover"
+                      class={img.frame === 'portrait' ? 'w-full aspect-[3/4] object-cover' : 'w-full aspect-[4/3] object-cover'}
                     />
                     {(img.caption || img.stage) && (
                       <figcaption class="p-4 text-sm text-neutral-600 bg-white">

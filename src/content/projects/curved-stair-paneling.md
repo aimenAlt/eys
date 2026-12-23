@@ -32,7 +32,7 @@ processSteps:
   - "Dry-fit each layer before fastening"
   - "Align fluted panels for even shadow lines and frame with multi-layer molding"
   - "Wrap the handrail during finishing, then caulk, sand, and paint transitions"
-result: "A finished stair wall with cohesive panel rhythm, crisp molding edges, and the protected handrail as the primary wood accent."
+result: "A light gray stair wall with evenly spaced panels, set off by the dark wood handrail."
 serviceUrl: "/services/custom-carpentry/"
 leadImage: "/images/projects/curved-stair-paneling/eys-trim-carpentry-curved-stair-fluted-wall-paneling-after-p011-07.jpg"
 leadAlt: "Curved staircase with light-gray fluted wall paneling and dark wood handrail."
@@ -43,18 +43,19 @@ images:
     stage: "during"
   - src: "/images/projects/curved-stair-paneling/eys-trim-carpentry-curved-stair-fluted-wall-paneling-after-p011-07.jpg"
     alt: "Curved staircase with light-gray fluted wall paneling and dark wood handrail."
-    caption: "Finished curved-stair architectural paneling."
+    caption: "The finished wall. The steps also went from carpet to wood between the two photos."
     stage: "after"
-  - src: "/images/projects/curved-stair-paneling/eys-trim-carpentry-curved-wall-picture-frame-molding-after-p011-03.jpg"
-    alt: "Curved stair wall with layered picture-frame molding and a lit crystal wall sconce."
-    caption: "Close view of finished picture-frame molding on the curve."
-    stage: "detail"
+  - src: "/images/projects/curved-stair-paneling/eys-curved-stair-paneling-handrail-work-during-p011-08.jpg"
+    alt: "Crew member working at the handrail of a curved staircase beside gray fluted wall paneling"
+    caption: "Working on the handrail in December 2025, after the paneling was painted gray."
+    stage: "during"
 beforeAfter:
   beforeImage: "/images/projects/curved-stair-paneling/eys-trim-carpentry-curved-stair-handrail-protected-during-p011-02.jpg"
   beforeAlt: "Curved stair molding during finishing with protected handrail."
   afterImage: "/images/projects/curved-stair-paneling/eys-trim-carpentry-curved-stair-fluted-wall-paneling-after-p011-07.jpg"
   afterAlt: "Finished curved-stair fluted wall paneling."
   angleMatch: "similar"
+  frame: "portrait"
 publishable: true
 privacyReviewed: true
 published: true
@@ -62,12 +63,12 @@ seoTitle: "Curved Stair Wall Paneling | EYS Handyman"
 metaDescription: "Custom fluted paneling and picture-frame molding installed along a curved staircase wall by Elevate Your Space Handyman of Katy, Texas."
 ---
 
-This staircase project turned a plain curved wall into a layered architectural feature with picture-frame molding and fluted paneling. The scope focused on layout along a continuous curve, clean handrail transitions, and a finished paint surface that reads as intentional trim rather than flat drywall.
+This staircase project turned a plain curved wall into a layered architectural feature with picture-frame molding and fluted paneling. We laid out the panels along the curve, worked around the handrail and painted everything light gray.
 
 Working on a curve means the stock approach fails quickly. We template the wall, cut molding and panel sections to follow the radius, and dry-fit each layer before fastening. Fluted panels were aligned for even shadow lines, then framed with multi-layer molding for depth from the landing to the upper floor. The dark wood handrail stayed in place and was wrapped during finishing so paint and dust did not mark the railing.
 
 Materials stayed practical: primed trim stock, fastening into solid backing, and a light-gray finish that complements the stair wood. Caulk, sanding, and paint transitions kept joints tight where the wall bends. That attention is what separates [custom carpentry](/services/custom-carpentry/) on curved walls from a simple rectangle of wainscoting.
 
-The outcome is a finished stair wall with cohesive panel rhythm, crisp molding edges, and a protected handrail as the primary wood accent. Similar work appears in our [carpentry and built-ins gallery](/our-work/?category=carpentry-built-ins), including [curved under-stair shelving](/our-work/understair-curved-shelving/).
+The finished wall is light gray with evenly spaced panels, and the dark wood handrail stands out against it. Similar work appears in our [carpentry and built-ins gallery](/our-work/?category=carpentry-built-ins), including [curved under-stair shelving](/our-work/understair-curved-shelving/) and [picture-frame molding on another curved staircase](/our-work/curved-staircase-picture-frame-molding/).
 
-This kind of upgrade adds architecture to a stairwell without a full remodel. Share stair photos and notes about curve tightness if you are planning comparable paneling.
+This kind of upgrade adds architecture to a stairwell without a full remodel. Planning something similar? Send a photo from the bottom of the stairs and one from the top.
