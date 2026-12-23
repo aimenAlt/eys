@@ -105,7 +105,7 @@ Fort Bend County homeowners juggle diverse priorities — resort amenities in Al
 - **Clear estimates** from photos and project lists before work begins
 - **Bundled visits** for multiple punch-list items in one appointment
 - **Floor protection and dust control** during carpentry and installation
-- **Coordination with licensed trades** when plumbing, high-voltage electrical, or other specialized work is required
+- **Coordination with licensed trades** when plumbing, electrical, or other specialized work is required
 
 ### Getting started in Richmond
 

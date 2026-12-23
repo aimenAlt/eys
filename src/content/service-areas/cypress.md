@@ -88,7 +88,7 @@ Cypress attracts affluent professionals and families who value architectural qua
 - **Clear estimates** from photos and project details before the visit
 - **Floor protection and dust control** during carpentry and installation
 - **Efficient bundled visits** — multiple items handled in one appointment
-- **Coordination with licensed trades** when plumbing, high-voltage electrical, or other specialized work is required
+- **Coordination with licensed trades** when plumbing, electrical, or other specialized work is required
 
 ### Getting started in Cypress
 

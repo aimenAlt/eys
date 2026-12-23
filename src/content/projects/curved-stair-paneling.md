@@ -34,8 +34,6 @@ processSteps:
   - "Wrap the handrail during finishing, then caulk, sand, and paint transitions"
 result: "A finished stair wall with cohesive panel rhythm, crisp molding edges, and the protected handrail as the primary wood accent."
 serviceUrl: "/services/custom-carpentry/"
-locationUrl: "/service-areas/katy/"
-city: "Katy"
 leadImage: "/images/projects/curved-stair-paneling/eys-trim-carpentry-curved-stair-fluted-wall-paneling-after-p011-07.jpg"
 leadAlt: "Curved staircase with light-gray fluted wall paneling and dark wood handrail."
 images:

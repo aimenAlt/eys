@@ -1,4 +1,5 @@
 ---
+import SiteImage from '../ui/SiteImage.astro';
 import { imageOrPlaceholder } from '../../data/images';
 
 interface Props {
@@ -9,6 +10,8 @@ interface Props {
   angleMatch?: 'exact' | 'similar' | 'different';
   /** "During" when the first photo was taken while the work was under way. */
   beforeLabel?: 'Before' | 'During';
+  beforeCaption?: string;
+  afterCaption?: string;
   id?: string;
 }
 
@@ -19,12 +22,14 @@ const {
   afterAlt,
   angleMatch = 'similar',
   beforeLabel = 'Before',
+  beforeCaption,
+  afterCaption,
   id = 'before-after',
 } = Astro.props;
 
 const note =
   angleMatch === 'different'
-    ? 'Angles differ between these photographs; compare the overall condition rather than an exact overlay.'
+    ? 'The two photos were taken from different spots.'
     : angleMatch === 'similar'
       ? beforeLabel === 'During'
         ? 'Photographed from a similar angle, during the work and after.'
@@ -66,29 +71,29 @@ const note =
   </div>
 
   <div class="ba-panels grid grid-cols-1 md:grid-cols-2 gap-4" data-ba-panels data-mode="side">
-    <figure class="ba-panel ba-before m-0 overflow-hidden rounded-xl ring-1 ring-brand-line bg-neutral-100 shadow-card">
+    <figure class="ba-panel ba-before m-0 flex flex-col overflow-hidden rounded-xl ring-1 ring-brand-line bg-neutral-100 shadow-card">
       <p class="eys-eyebrow eys-kicker text-eys-ink-2 px-3 pt-3 mb-2">{beforeLabel}</p>
-      <img
+      <SiteImage
         src={imageOrPlaceholder(beforeImage)}
         alt={beforeAlt}
-        width="800"
-        height="600"
-        loading="lazy"
-        decoding="async"
+        width={800}
+        height={600}
+        sizes="(max-width: 768px) 100vw, 640px"
         class="w-full aspect-[4/3] object-cover"
       />
+      {beforeCaption && <figcaption class="grow p-4 text-sm text-neutral-600 bg-white">{beforeCaption}</figcaption>}
     </figure>
-    <figure class="ba-panel ba-after m-0 overflow-hidden rounded-xl ring-1 ring-brand-line bg-neutral-100 shadow-card">
+    <figure class="ba-panel ba-after m-0 flex flex-col overflow-hidden rounded-xl ring-1 ring-brand-line bg-neutral-100 shadow-card">
       <p class="eys-eyebrow eys-kicker text-eys-ink-2 px-3 pt-3 mb-2">After</p>
-      <img
+      <SiteImage
         src={imageOrPlaceholder(afterImage)}
         alt={afterAlt}
-        width="800"
-        height="600"
-        loading="lazy"
-        decoding="async"
+        width={800}
+        height={600}
+        sizes="(max-width: 768px) 100vw, 640px"
         class="w-full aspect-[4/3] object-cover"
       />
+      {afterCaption && <figcaption class="grow p-4 text-sm text-neutral-600 bg-white">{afterCaption}</figcaption>}
     </figure>
   </div>
 

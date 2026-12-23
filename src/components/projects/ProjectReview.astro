@@ -1,0 +1,44 @@
+---
+/**
+ * The customer's own words about one finished job. The quote is read from
+ * `homeReviews`, the site's checked copy of the Google review; a name that is
+ * not there fails the build, so a quote can never be typed into a page.
+ */
+import { googleReviewCountDisplay, googleReviewProfileUrl, googleReviews } from '../../data/business';
+import { homeReviews } from '../../data/homeRedesign';
+
+interface Props {
+  author: string;
+  /** Name the job when the quote stands beside several. */
+  jobTitle?: string;
+  class?: string;
+}
+
+const { author, jobTitle, class: className } = Astro.props;
+const review = homeReviews.find((r) => r.author === author);
+if (!review) throw new Error(`ProjectReview: no checked review by "${author}" in homeReviews`);
+const profileUrl = googleReviewProfileUrl();
+---
+
+<figure class:list={['eys-card eys-quote flex flex-col p-6 lg:p-9', className]}>
+  <div role="img" aria-label="Rated 5 out of 5" class="eys-stars eys-stars--ink text-base leading-5">★★★★★</div>
+  <blockquote class="relative mt-4 max-w-3xl text-base leading-[25px] text-eys-ink [text-wrap:pretty] lg:text-[17px] lg:leading-[27px]">
+    “{review.quote}”
+  </blockquote>
+  <figcaption class="mt-5 border-t border-eys-rule pt-4 text-[13px] leading-[18px] text-eys-ink-2 lg:text-sm lg:leading-5">
+    <strong class="text-eys-ink">{review.author}</strong> · Google review about {jobTitle ? `the ${jobTitle} job` : 'this job'}
+    {profileUrl && (
+      <a
+        href={profileUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-shared
+        data-track-review
+        data-cta-location="project_review"
+        class="eys-text-link mt-2 flex min-h-11 items-center underline underline-offset-[3px]"
+      >
+        {googleReviews.rating.toFixed(1)} from {googleReviewCountDisplay()} Google reviews
+      </a>
+    )}
+  </figcaption>
+</figure>

@@ -60,7 +60,7 @@ The **Heritage Grand** 55+ enclave within Cinco Ranch draws homeowners who want 
 
 Katy’s western and northern growth corridors look entirely different from Cinco Ranch’s mature streets. These neighborhoods skew toward new construction and customization rather than aging-in-place repairs.
 
-**Sunterra** is a rapidly developing resort-style community in the 77493 zip code, centered around the Crystal Lagoon and Sol Club amenities. Because homes here are largely new construction from 2022 onward, projects focus on enhancement: [TV mounting](/services/tv-mounting/) on fresh drywall, [curtain installation](/services/curtain-installation/) for privacy, ceiling fans on builder pre-wires, and overhead garage storage before moving boxes pile up. Our guide to [move-in upgrades in Sunterra](/blog/move-in-upgrades-sunterra/) covers what new owners book first.
+**Sunterra** is a rapidly developing resort-style community in the 77493 zip code, centered around the Crystal Lagoon and Sol Club amenities. Because homes here are largely new construction from 2022 onward, projects focus on enhancement: [TV mounting](/services/tv-mounting/) on fresh drywall, [curtain installation](/services/curtain-installation/) for privacy, ceiling fans on builder pre-wires, and overhead garage storage before moving boxes pile up. Our guide to [move-in upgrades in Sunterra](/blog/move-in-upgrades-sunterra/) covers what is worth planning before you move in.
 
 **Elyson** combines modern prairie architecture with miles of trails, community orchards, and the Elyson House amenity hub. Projects that suit these homes include custom mudroom benches for school gear, garage racks for trail bikes, shiplap accent walls, and covered patio improvements — functional upgrades that match an active, outdoor-oriented lifestyle. Addresses in Elyson may fall under Katy ISD or Cy-Fair ISD depending on location; send your address for confirmation.
 
@@ -77,7 +77,7 @@ EYS focuses on:
 - **Transparent scoping** from your photos and project list before work begins
 - **Bundled [handyman to-do list](/services/handyman-to-do-list/) visits** — multiple items handled in one coordinated appointment
 - **Floor protection and cleanup** as standard practice, especially in new homes with pristine finishes
-- **Coordination with licensed trades** when a project requires plumbing, high-voltage electrical, or other specialized work beyond handyman scope
+- **Coordination with licensed trades** when a project requires plumbing, electrical, or other specialized work beyond handyman scope
 
 When a project requires licensed trade support — swapping a hardwired chandelier, adding a new outlet for a wall-mounted TV, or exterior electrical for a patio fan — EYS can help coordinate appropriate specialists alongside the carpentry and installation work.
 

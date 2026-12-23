@@ -6,8 +6,8 @@ seoTitle: "General Handyman Services in Katy & Fulshear | EYS"
 metaDescription: "Bundled punch-list handyman service in Katy and Fulshear. Multiple repairs handled in one efficient visit."
 heroTitle: "General Handyman & Punch-List Services"
 summary: "Multiple small repairs and upgrades handled in one coordinated visit — the efficient choice for busy homeowners."
-heroImage: "/images/services/general-handyman.jpg"
-heroImageAlt: "Finished living room with custom drapes and chandelier after installation work"
+heroImage: "/images/services/general-handyman-job-in-progress.jpg"
+heroImageAlt: "Two ring pendant lights just hung over a kitchen island, with a drill and packaging on the counter and a step ladder in front"
 bookingType: "quote-request"
 primaryCTA: "Request a Punch-List Quote"
 secondaryCTA: "Call Us"
@@ -30,7 +30,7 @@ faqs:
   - question: "How many items can you handle in one visit?"
     answer: "It depends on the items. Ten quick items can take less time than three that each need a diagnosis and a part. Send your list and we will tell you what fits."
   - question: "Do you do electrical or plumbing work?"
-    answer: "We handle light fixture swaps and minor tasks. Licensed trade support is coordinated when required."
+    answer: "Light fixtures, fans, outlets and switches can go on your list; our electrical services page says who does the wiring. A faucet or fixture swap can be part of a larger job, with licensed trade partners brought in where it needs them. Gas lines and major plumbing are outside our scope."
   - question: "Is there a minimum charge?"
     answer: "The smallest booking is a one-hour Handyman To-Do List Visit at $175, labor only. If you have a single job, send a photo and we will give you its price before you book anything."
   - question: "Should I book a To-Do List Visit or ask for a quote?"
@@ -54,7 +54,7 @@ General handyman work is the backbone of Elevate Your Space — the punch lists,
 
 ## What a punch-list visit can include
 
-Drywall patches, door adjustments, hardware installs, fixture swaps, furniture assembly, garage storage, picture hanging, caulk touch-ups, and other items that fit a skilled handyman visit. We scope the whole list up front so you know what belongs in one appointment versus what needs a specialist. When the list is mostly small repairs, many homeowners prefer our [Handyman To-Do List Visit](/services/handyman-to-do-list/) for a reserved time block; larger or mixed scopes stay on a custom free estimate. Exterior items — a dragging gate, rotted fence posts, soft deck boards, trim rot where wood meets brick — belong with [outdoor carpentry](/services/outdoor-carpentry/).
+Drywall patches, door adjustments, hardware installs, fixture swaps, furniture assembly, garage storage, picture hanging, caulk touch-ups, and other items that fit a skilled handyman visit. We scope the whole list up front so you know what belongs in one appointment versus what needs a specialist. When the list is mostly small repairs, our [Handyman To-Do List Visit](/services/handyman-to-do-list/) reserves a block of time for it; larger or mixed scopes stay on a custom free estimate. Exterior items — a dragging gate, rotted fence posts, soft deck boards, trim rot where wood meets brick — belong with [outdoor carpentry](/services/outdoor-carpentry/).
 
 ## Two ways to book a list
 
@@ -92,7 +92,7 @@ A handyman list covers the small repairs and installs that keep a house working.
 
 - **Move-in lists in new builds.** In communities like [Sunterra](/service-areas/katy/sunterra-handyman/), [Tamarron](/service-areas/katy/tamarron-handyman/) and [Jordan Ranch](/service-areas/fulshear/jordan-ranch-handyman/), the list is mostly additions: TV mounts, curtains, shelves, furniture and hardware. Defects the builder covers go to the builder first.
 - **Pre-sale lists.** In established [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes, built anywhere from 1991 to 2015, the list is wear: patches, touch-ups, sticking doors, loose hardware and caulk, usually with a listing date attached.
-- **Active-adult homes.** In 55+ neighborhoods such as Heritage Grand in Cinco Ranch, Bonterra in Cross Creek Ranch and Lagos at Aliana, the request is usually for organized, scoped visits with minimal disruption: fixture updates, shelving and hardware refreshes.
+- **Active-adult homes.** In 55+ neighborhoods such as Heritage Grand in Cinco Ranch, Bonterra in Cross Creek Ranch and Lagos at Aliana, we plan organized, scoped visits with minimal disruption: fixture updates, shelving and hardware refreshes.
 
 ## When one job deserves its own page
 
@@ -104,7 +104,7 @@ Send photos with your list. We confirm materials, access, and sequence, then sho
 
 ## Local context
 
-Mature [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes often need maintenance and modernization. Fulshear and [Sunterra](/service-areas/katy/sunterra-handyman/) skew toward customization of new builds. Richmond’s diverse housing stock needs a partner who can switch between new-MPC finishes and older subdivision realities. Across [Cypress](/service-areas/cypress/), [Katy](/service-areas/katy/), and [Richmond](/service-areas/richmond/), reputation is local — we live and work here.
+Mature [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) homes often need maintenance and modernization. Fulshear and [Sunterra](/service-areas/katy/sunterra-handyman/) skew toward customization of new builds. Richmond has both new master-planned homes and older subdivisions, and the work differs between them. Across [Cypress](/service-areas/cypress/), [Katy](/service-areas/katy/), and [Richmond](/service-areas/richmond/), reputation is local — we live and work here.
 
 ## Ready for a free estimate?
 
@@ -114,5 +114,5 @@ Send your list and photos. We return a free estimate and recommend sequencing. E
 
 We are a veteran-owned, owner-led handyman service based in Katy and serving the cities around it. That means clear communication, careful protection of your finishes, and a free estimate before work begins — not a vague “we will figure it out on site” visit. When a task needs a licensed trade partner, we say so early so your project stays safe and on schedule.
 
-Many clients keep a running note on their phone and send it before guests arrive or before listing photos. The sooner we see the full list, the better we can bundle tools and materials into one efficient visit instead of multiple trips.
+Keep a running note on your phone and send it before guests arrive or before listing photos. The sooner we see the full list, the better we can bundle tools and materials into one efficient visit instead of multiple trips.
 

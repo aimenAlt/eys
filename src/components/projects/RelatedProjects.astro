@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import SectionHeading from '../ui/SectionHeading.astro';
 import ProjectCard from './ProjectCard.astro';
+import ProjectReview from './ProjectReview.astro';
 import { contentMaxClass, contentPaddingClass } from '../../data/layout';
 
 interface Props {
@@ -9,11 +10,18 @@ interface Props {
   headingId: string;
   title: string;
   allHref?: string;
+  /** Show the Google review about one of these jobs (a name in `homeReviews`). */
+  reviewAuthor?: string;
   /** Set when the parent already supplies the page container and ground (city pages). */
   inShell?: boolean;
 }
 
-const { projects, headingId, title, allHref = '/our-work/', inShell = false } = Astro.props;
+const { projects, headingId, title, allHref = '/our-work/', reviewAuthor, inShell = false } = Astro.props;
+// The quote fills what the cards leave open in the last row (two across on tablets, three on desktop).
+const quoteSpan = [
+  ['md:col-span-2', 'md:col-span-1'][projects.length % 2],
+  ['lg:col-span-3', 'lg:col-span-2', 'lg:col-span-1'][projects.length % 3],
+];
 ---
 
 {
@@ -29,6 +37,16 @@ const { projects, headingId, title, allHref = '/our-work/', inShell = false } = 
           {projects.map((project) => (
             <ProjectCard project={project} />
           ))}
+          {/* A customer's words about one of these jobs, in the space left beside the cards. */}
+          {
+            reviewAuthor && (
+              <ProjectReview
+                author={reviewAuthor}
+                jobTitle={projects.length > 1 ? projects.find((p) => p.data.reviewAuthor === reviewAuthor)?.data.title : undefined}
+                class={quoteSpan.join(' ')}
+              />
+            )
+          }
         </div>
         <p class="mt-8">
           <a

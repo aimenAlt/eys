@@ -26,7 +26,8 @@ import {
 import { imageOrPlaceholder } from '../../data/images';
 
 const projects = await getLiveProjects();
-const featured = getFeaturedProjects(projects, 6);
+// Eight fill the grid: the first card is two columns wide.
+const featured = getFeaturedProjects(projects, 8);
 const featuredSlugs = new Set(featured.map((entry) => entry.data.slug));
 // Browse holds every project so each category chip's count matches its cards.
 // The "All" view skips the ones Featured already shows so nothing appears twice

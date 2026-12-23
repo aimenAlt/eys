@@ -7,6 +7,7 @@ tags:
   - "custom-carpentry"
   - "door-repair"
   - "home-office"
+  - "before-after"
 featured: true
 featuredRank: 3
 dateVerified: false
@@ -34,8 +35,6 @@ processSteps:
   - "Install decorative fluted casing and corner blocks at the entry"
 result: "A finished office with storage below, open shelves for books and décor, and a white doorway that balances the navy millwork."
 serviceUrl: "/services/custom-carpentry/"
-locationUrl: "/service-areas/west-houston/"
-city: "West Houston"
 leadImage: "/images/projects/navy-office-builtins/eys-custom-project-navy-builtin-office-shelving-after-p006-03.jpg"
 leadAlt: "Floor-to-ceiling navy custom built-in shelving and cabinets in a home office."
 images:
@@ -47,14 +46,28 @@ images:
     alt: "White French doors with sidelights, transom, and fluted casing opening to a navy office."
     caption: "Matching French doors with custom trim."
     stage: "after"
+  - src: "/images/projects/navy-office-builtins/eys-office-open-doorway-before-p006-04.jpg"
+    alt: "Sitting room open to the entry through a wide doorway with no doors"
+    caption: "The room was open to the entry."
+    stage: "before"
+  - src: "/images/projects/navy-office-builtins/eys-office-french-doors-inside-after-p006-05.jpg"
+    alt: "White French doors with sidelights and a transom closing the same doorway, seen from inside the office"
+    caption: "The same doorway, seen from inside the office."
+    stage: "after"
+beforeAfter:
+  beforeImage: "/images/projects/navy-office-builtins/eys-office-open-doorway-before-p006-04.jpg"
+  beforeAlt: "Sitting room open to the entry through a wide doorway with no doors"
+  afterImage: "/images/projects/navy-office-builtins/eys-office-french-doors-inside-after-p006-05.jpg"
+  afterAlt: "White French doors with sidelights and a transom closing the same doorway, seen from inside the office"
+  angleMatch: "similar"
 publishable: true
 privacyReviewed: true
 published: true
 seoTitle: "Navy Office Built-Ins & French Doors | EYS Handyman"
-metaDescription: "Custom navy office built-ins with open shelving, cabinets, and French door trim in Katy and West Houston by Elevate Your Space Handyman."
+metaDescription: "Custom navy office built-ins with open shelving and cabinets, and white French doors with sidelights, by Elevate Your Space Handyman."
 ---
 
-This home-office project combined a floor-to-ceiling navy built-in wall with white French doors, sidelights, and fluted casing. The scope covered open shelving above lower cabinets, a painted finish with hardware, and a door assembly that frames the office as a distinct room while keeping light from the adjacent space.
+This room used to be a sitting room, open to the entry through a wide doorway with no doors. The project turned it into an office: a floor-to-ceiling navy built-in wall, with white French doors, sidelights, and fluted casing closing the doorway. The scope covered open shelving above lower cabinets, a painted finish with hardware, and a door assembly that frames the office as a distinct room while keeping light from the adjacent space.
 
 Built-ins were laid out for storage below and display above, with consistent shelf spacing and cabinet reveals so the wall reads as one unit. Cabinetry and shelving were installed plumb and level, then finished in a deep navy that contrasts the white door and trim package. Hardware pulls completed the furniture-like look without overcomplicating the face.
 
@@ -62,4 +75,4 @@ On the entry side, French doors with sidelights and a transom were assembled and
 
 The result is a finished office that feels intentional: storage where it is needed, open shelves for books and décor, and a bright white doorway that balances the navy millwork. Browse more examples in our [carpentry and built-ins](/our-work/?category=carpentry-built-ins) gallery, including stair and shelving projects with a similar craft focus.
 
-Homeowners across [West Houston](/service-areas/west-houston/) can use this mix of built-ins and door trim when converting a flex room into a permanent office. Photos of the wall and doorway help us estimate layout and trim scope before materials are ordered.
+This mix of built-ins and door trim suits any flex room that is becoming a permanent office. Photos of the wall and doorway help us estimate layout and trim scope before materials are ordered.

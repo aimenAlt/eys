@@ -33,7 +33,7 @@ process:
   - "Final check in daylight before we leave"
 faqs:
   - question: "Do I need a drywall company for this?"
-    answer: "For a ceiling that has come down or a whole room being re-hung, yes — call a drywall specialist. For six nail pops, a doorknob hole and the scars where a shelf used to be, a specialist is an awkward booking and you usually wait. That is the work we do, often alongside whatever else is on your list that day."
+    answer: "For a ceiling that has come down or a whole room being re-hung, usually yes: a drywall specialist is set up for that. We have drywalled a garage, so a photo is still worth sending. For six nail pops, a doorknob hole and the scars where a shelf used to be, a specialist is an awkward booking and you usually wait. That is the work we do, often alongside whatever else is on your list that day."
   - question: "Why do patches still show after they are painted?"
     answer: "Almost always one of three things: the texture was not matched, the compound was not feathered far enough so there is a visible halo, or the touch-up paint has a different sheen from the wall. Flat paint hides a lot and eggshell hides almost nothing. Daylight raking across a wall finds all three."
   - question: "Can you match my texture?"
@@ -56,11 +56,12 @@ you should not be able to find the repair from across it in daylight.
 ## Do you actually need a drywall company?
 
 If a ceiling has come down, a room is being re-hung, or you have water damage across
-several sheets, call a drywall specialist. That is what they are set up for and they are
-good at it.
+several sheets, a drywall specialist is usually the better call. That is what they are set
+up for and they are good at it.
 
-Most of our drywall work is smaller: a doorknob hole, two anchor holes
-where a shelf used to be, and a crack over the pantry door. A drywall company can do
+We have drywalled a [garage](/our-work/garage-drywall-and-paint/), the one shown above, but
+most of our drywall work is smaller: a hole, a patch where a shelf used to be, a crack over
+the pantry door. A drywall company can do
 that work, but a half-day of patching is an awkward booking for a crew that prices by
 the room — so it sits, and you wait. That list is a normal day for us, and it usually
 comes with a TV to re-hang or a door that sticks, which we handle in the same visit.

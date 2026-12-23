@@ -15,7 +15,7 @@ includedServices:
   - "Built-ins beside a fireplace, in an alcove, or under a stair"
   - "Floating shelves with concealed hardware and blocking"
   - "Mudroom benches, lockers and drop-zone storage"
-  - "Closet systems built to the wall instead of to a box size"
+  - "Closet systems built to the wall, priced on our closet shelving page"
   - "Board-and-batten, shiplap and wood-slat wall paneling"
   - "Crown molding, baseboard and door casing upgrades"
   - "Window seats, banquettes and bench seating"
@@ -62,7 +62,7 @@ set of built-ins, and treat it like the only job that week.
 
 ## When you want a carpenter, not a cabinet shop
 
-A millwork shop is the right call when you are commissioning a kitchen, a library, or a
+A millwork shop is the right call when you are commissioning a kitchen or a
 whole-house trim package. Their crew size, material orders and shop time are organised
 around work at that scale, which is exactly why a request to build one bench beside the
 back door tends to go unanswered.

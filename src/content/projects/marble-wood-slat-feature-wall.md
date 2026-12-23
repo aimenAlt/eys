@@ -3,7 +3,6 @@ title: "Marble & Wood-Slat Feature Wall"
 slug: "marble-wood-slat-feature-wall"
 category: "tv-media-walls"
 tags:
-  - "media-wall"
   - "feature-wall"
   - "wood-slats"
   - "tile"

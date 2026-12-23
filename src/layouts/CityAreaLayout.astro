@@ -30,7 +30,8 @@ const description =
   data.metaDescription ?? data.summary ?? `Handyman services in ${data.title}.`;
 
 const cityName = data.title.replace(/,\s*TX$/, '');
-const relatedProjects = await getProjectsForArea(`/service-areas/${data.slug}/`, 3);
+const relatedProjects = await getProjectsForArea(`/service-areas/${data.slug}/`, 6);
+const reviewAuthor = relatedProjects.find((project) => project.data.reviewAuthor)?.data.reviewAuthor;
 
 const communityLinks = communities.map((c) => ({
   title: c.data.title,
@@ -111,7 +112,8 @@ const schemaGraph = [
       <RelatedProjects
         projects={relatedProjects}
         headingId="related-projects"
-        title={`Completed Projects in ${cityName}`}
+        title={`${relatedProjects.length === 1 ? 'A Completed Project' : 'Completed Projects'} in ${cityName}`}
+        reviewAuthor={reviewAuthor}
         inShell
       />
 
