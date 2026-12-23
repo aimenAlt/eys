@@ -32,10 +32,10 @@ Detail pages: `/our-work/{slug}/`
    | `outdoor-projects` | Outdoor Projects |
 
 5. **Write accurate alt text**  
-   Describe what is visible. No keyword stuffing. Omit city unless verified (`city` + `dateVerified`).
+   Describe what is visible. No keyword stuffing. Omit city unless the place is proven (`placeVerified: true`).
 
 6. **Featured (optional)**  
-   Set `featured: true` and `featuredRank` (1–6). Featured projects appear in the Featured Work section.
+   Set `featured: true` and `featuredRank` (1–8; eight fill the grid). Featured projects appear in the Featured Work section.
 
 7. **Validate**  
    From `eys/`:
@@ -56,11 +56,17 @@ Detail pages: `/our-work/{slug}/`
 ## Optional fields
 
 - `tags[]` — internal (related projects, SEO context); not filter chips
-- `city`, `neighborhood` — only when verified
+- `city`, `neighborhood`, `locationUrl` — only when verified. A neighborhood's path
+  (`/service-areas/katy/cinco-ranch-handyman/`) also puts the job on its city page
+- `placeVerified` — true only when a job record, the photo's own location data or the
+  customer proves the place; these jobs come first on city pages
+- `reviewAuthor` — a name in `homeReviews` whose Google review is about this job; the
+  quote shows on the project page and on its city and neighborhood pages
 - `date`, `dateVerified`
 - `scope[]` — bullet list on detail page
 - `serviceUrl` — e.g. `/services/custom-carpentry/`
-- `beforeAfter` — labeled before/after pair
+- `beforeAfter` — labeled before/after pair. It also shows on the service page of the
+  first matching job that has one, so use two photos of the same spot
 - `seoTitle`, `metaDescription`
 
 ## Design notes

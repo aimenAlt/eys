@@ -11,8 +11,10 @@ import ServiceReviews from '../components/services/ServiceReviews.astro';
 import ServiceFAQ from '../components/services/ServiceFAQ.astro';
 import ServiceAreaCrossLinks from '../components/services/ServiceAreaCrossLinks.astro';
 import LocalAreaCTA from '../components/areas/local/LocalAreaCTA.astro';
+import BeforeAfter from '../components/projects/BeforeAfter.astro';
 import RelatedProjects from '../components/projects/RelatedProjects.astro';
-import { getProjectsForService } from '../data/projects';
+import { beforeLabelFor, getProjectsForService, projectHref } from '../data/projects';
+import { servicePairs } from '../utils/projectMatch';
 import { typicalPriceFaq } from '../data/pricing/typicalPrices';
 import InlineEstimateBand from '../components/common/InlineEstimateBand.astro';
 import { absoluteUrl, localityShort, resolveOgImage } from '../data/business';
@@ -47,8 +49,15 @@ const ogImageAlt = data.heroImageAlt;
 const priceFaq = typicalPriceFaq(data.slug);
 const faqs = [...(data.faqs ?? []), ...(priceFaq ? [priceFaq] : [])];
 
-// Carpentry has eleven finished projects and little else to show for itself; the other services have one to three.
-const relatedProjects = await getProjectsForService(data.slug, data.slug === 'custom-carpentry' ? 6 : 3);
+// Carpentry has the most finished projects and little else to show for itself; the other services have one to three.
+const cardLimit = data.slug === 'custom-carpentry' ? 6 : 3;
+const matchedProjects = await getProjectsForService(data.slug, cardLimit + 1);
+// A job photographed both ways is shown on the page itself, not behind a click.
+const pairJob = matchedProjects.find((project) => project.data.slug === servicePairs[data.slug] && project.data.beforeAfter);
+// The pair already shows that job and links to it, so the cards below leave it out.
+const relatedProjects = matchedProjects.filter((project) => project !== pairJob).slice(0, cardLimit);
+const pair = pairJob?.data.beforeAfter;
+const pairCaption = (src: string) => pairJob?.data.images.find((img) => img.src === src)?.caption;
 
 const communityLinks = featuredCommunities.map((c) => ({
   title: c.data.title,
@@ -108,6 +117,35 @@ const schemaGraph = [
     <ServiceTypicalPrices slug={data.slug} />
     <ServiceProcess steps={data.process} />
     {/* Proof before prose: finished jobs and the matching review sit above the guide text. */}
+    {
+      pairJob && pair && (
+        <section
+          class:list={['pt-12 md:pt-16 bg-white', relatedProjects.length === 0 && 'pb-12 md:pb-16']}
+          data-analytics-section="before_after"
+        >
+          <div class:list={['mx-auto', contentMaxClass, contentPaddingClass]}>
+            <BeforeAfter
+              beforeImage={pair.beforeImage}
+              beforeAlt={pair.beforeAlt}
+              afterImage={pair.afterImage}
+              afterAlt={pair.afterAlt}
+              angleMatch={pair.angleMatch}
+              beforeLabel={beforeLabelFor(pairJob.data)}
+              beforeCaption={pairCaption(pair.beforeImage)}
+              afterCaption={pairCaption(pair.afterImage)}
+            />
+            <p class="mt-4">
+              <a
+                href={projectHref(pairJob.data.slug)}
+                class="eys-text-link eys-arrow-link font-bold underline underline-offset-[3px]"
+              >
+                {pairJob.data.title} <span aria-hidden="true">→</span>
+              </a>
+            </p>
+          </div>
+        </section>
+      )
+    }
     <RelatedProjects
       projects={relatedProjects}
       headingId="related-projects"

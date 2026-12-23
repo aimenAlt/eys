@@ -39,7 +39,7 @@ faqs:
   - question: "Can you mount a TV on a covered patio?"
     answer: "Yes, when the TV is rated for outdoor use and the structure can carry the mount. A covered patio usually offers either the brick house wall or a beam on the patio cover, and each takes different hardware. Send a photo of the patio from a few steps back, the wall or beam you want to use, and how far rain reaches when it blows in."
   - question: "Do I need to buy the mount myself?"
-    answer: "You can, and many customers do. Tell us the brand and model so we can confirm it is rated for your TV's size and weight before install day. If you would rather we supply the mount, it goes on the estimate as its own line, separate from the installation, so you can see what each part costs."
+    answer: "No, but you can. If you buy it, tell us the brand and model so we can confirm it is rated for your TV's size and weight before install day. If you would rather we supply the mount, it goes on the estimate as its own line, separate from the installation, so you can see what each part costs."
   - question: "Can you hang a soundbar or a floating console under the TV in the same visit?"
     answer: "Yes. A soundbar, a floating console or a shelf for a streaming box is usually best planned with the TV, because the TV height decides where everything below it goes. Send the console's size and a photo of the outlets and cable plates on that wall, since a plate in the wrong spot can decide the layout."
   - question: "We are in a Cinco Ranch home from the 1990s. Does older drywall change the mount?"

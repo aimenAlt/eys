@@ -34,9 +34,9 @@ faqs:
   - question: "Do you handle baseboards and trim with flooring?"
     answer: "Yes. Trim removal, reinstall, and new baseboards are commonly bundled with flooring-adjacent finish projects."
   - question: "Can you add accent walls and décor details?"
-    answer: "Absolutely. Board-and-batten, shiplap accents, and shelving are popular décor upgrades we handle."
+    answer: "Yes. We install board-and-batten, shiplap accents and shelving."
   - question: "Do you handle Cinco Ranch homes pairing new flooring with molding or chandelier updates?"
-    answer: "Yes. Cinco Ranch dining and living spaces frequently pair new flooring with molding and chandelier updates, and we handle that finish carpentry and mounting work once the flooring itself is in."
+    answer: "Yes. Once the flooring is in, we install the molding, and a chandelier change can go on the same estimate."
   - question: "Can you fit transitions between different flooring types, like LVP to tile or existing hardwood?"
     answer: "Yes. Transitions between LVP, tile, and existing hardwood are where DIY projects most often look unfinished. We cut and fit those edges carefully so doorways and hallways feel continuous rather than patched."
   - question: "Will you move and protect furniture during the work?"
@@ -93,7 +93,7 @@ After a leak, it is tempting to swap only the swollen boards. With click-lock fl
 
 ## Local context
 
-Established Katy homes often need careful trim work around older casings when floors change. New [Fulshear](/service-areas/fulshear/) and [Sunterra](/service-areas/katy/sunterra-handyman/) homes need décor and privacy installs quickly after furniture arrives. Richmond communities mix farmhouse décor ([Harvest Green](/service-areas/richmond/harvest-green-handyman/)) with resort-style [Aliana](/service-areas/richmond/aliana-handyman/) living — mounting and finish details should match that character. [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) dining and living spaces frequently pair new floors with molding and chandelier updates.
+Established Katy homes often need careful trim work around older casings when floors change. New [Fulshear](/service-areas/fulshear/) and [Sunterra](/service-areas/katy/sunterra-handyman/) homes need décor and privacy installs quickly after furniture arrives. Richmond communities mix farmhouse décor ([Harvest Green](/service-areas/richmond/harvest-green-handyman/)) with resort-style [Aliana](/service-areas/richmond/aliana-handyman/) living — mounting and finish details should match that character. In [Cinco Ranch](/service-areas/katy/cinco-ranch-handyman/) dining and living rooms, new floors are a good time to update the molding too.
 
 ## Trim, molding and accent walls
 

@@ -6,11 +6,13 @@ tags:
   - "garage-storage"
   - "shelving"
   - "organization"
+  - "everyday-job"
 featured: false
 date: 2026-05-02
 dateVerified: true
 city: "Katy"
 locationUrl: "/service-areas/katy/"
+placeVerified: true
 summary: "A long wood shelf on 2x4 brackets, fixed to the studs high on the garage wall so the floor stays clear."
 result: "A long, high shelf on triangular 2x4 brackets that holds bins and seasonal gear above the floor."
 serviceUrl: "/services/garage-storage-solutions/"

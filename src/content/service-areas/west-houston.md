@@ -32,7 +32,7 @@ faqs:
     answer: "Yes. A bundled handyman visit can cover drywall patches, door adjustments, shelving, and mounting in a single coordinated appointment."
   - question: "How do you protect the home during work?"
     answer: "Floor protection, dust control, and thorough cleanup are part of normal job-site practice. Scope and access needs are discussed before the visit."
-  - question: "What if my project requires plumbing or high-voltage electrical work?"
+  - question: "What if my project requires plumbing or electrical work?"
     answer: "EYS can help coordinate appropriate licensed trade support when a project goes beyond handyman scope — such as new circuits for a wall-mounted TV, hardwired fixture swaps, or plumbing adjustments for an outdoor kitchen prep area."
   - question: "How do I request an estimate in West Houston?"
     answer: "Use our contact form or book page with photos and a punch list. Elevate Your Space returns a clear, itemized estimate before work begins."

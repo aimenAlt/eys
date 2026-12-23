@@ -125,6 +125,6 @@ Share room photos, approximate sizes, and whether you already have paint selecte
 
 We are a veteran-owned, owner-led handyman service based in Katy and working the surrounding cities. That means clear communication, careful protection of your finishes, and a free estimate before work begins — not a vague “we will figure it out on site” visit. When a task needs a licensed trade partner, we say so early so your project stays safe and on schedule.
 
-Accent walls behind beds, dining banquettes, or office built-ins are especially popular after [custom carpentry](/services/custom-carpentry/) or molding installs. Tell us sheen preferences for kids' rooms, kitchens, and baths so the finish matches daily use, not just the sample chip under showroom lights.
+An accent wall behind a bed, a dining banquette or an office built-in can be painted as soon as the [custom carpentry](/services/custom-carpentry/) or molding is in. Tell us sheen preferences for kids' rooms, kitchens, and baths so the finish matches daily use, not just the sample chip under showroom lights.
 Drywall patches and painting can go on one estimate, and doing both together keeps color blends consistent. Ask about combining scopes when you send your free estimate request.
 

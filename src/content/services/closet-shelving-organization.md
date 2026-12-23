@@ -37,9 +37,9 @@ faqs:
   - question: "Do you organize pantries and mudrooms too, not just bedroom closets?"
     answer: "Yes. Pantry shelving, linen closets and mudroom systems can go on the same estimate as bedroom closets."
   - question: "Is this the same as your custom carpentry service?"
-    answer: "Not quite. This service covers wire and modular shelving systems built for organization. If you want fully custom, built-in cabinetry with a finished woodwork look, see custom carpentry — we'll point you to whichever fits your goal."
+    answer: "Not quite. Closets are quoted here, whether wire, laminate or painted wood built in place. For built-ins outside a closet, such as bookcases, benches and window seats, see custom carpentry."
   - question: "Do new-build homes in Sunterra and Tamarron need different closet work than older Katy homes?"
-    answer: "Usually, yes. New builds typically ship with a single wire shelf and rod, so most requests are straightforward reach-in upgrades right after closing, before the first round of moving boxes gets unpacked. In established Katy neighborhoods, closet requests are more often a resale refresh — replacing a dated or worn system before the home goes on the market."
+    answer: "Usually, yes. New builds typically ship with a single wire shelf and rod, so the job is a straightforward reach-in upgrade, easiest before the closet is filled. In an established Katy home there is usually an older system to take out and anchor holes to patch first."
   - question: "Do you install closet and pantry systems in Fulshear and Cypress, or just Katy?"
     answer: "Yes to both, along with Richmond. We install reach-in, pantry, and mudroom systems throughout Katy communities like Sunterra and Tamarron, in Fulshear, Cypress, and Richmond."
   - question: "Can you take out the builder wire shelving in our new home and patch the wall before the new system goes in?"
@@ -65,7 +65,7 @@ Wire and wood reach-in systems, pantry and linen-closet shelving, and mudroom or
 
 **Laminate or melamine** is the boxed-system look: flat panels, adjustable shelves, drawers and hanging sections. It is clean, easy to wipe, and comes in colors beyond white.
 
-**Painted wood** is built in the closet and scribed to the walls, so it fits an out-of-square corner, a sloped ceiling or an under-stair space that a box will not. It costs more in labor and reads as part of the house. The [curved under-stair shelving](/our-work/understair-curved-shelving/) is that kind of build, where the fit is the whole job.
+**Painted wood** is built in the closet and scribed to the walls, so it fits an out-of-square corner, a sloped ceiling or an under-stair space that a box will not. It costs more in labor and reads as part of the house. The [curved under-stair shelving](/our-work/understair-curved-shelving/) and this [walk-in closet with a drawer island](/our-work/walk-in-closet-drawer-island/) are that kind of build.
 
 If you already have a layout from a closet design company, send it. We can quote building that layout, and tell you where it does or does not fit the actual walls.
 
@@ -99,11 +99,11 @@ A closet project is also the natural time to replace a hinged closet door that b
 
 ## Closet work around Katy and Fulshear
 
-In new-build communities like Elyson and [Sunterra](/service-areas/katy/sunterra-handyman/) or [Tamarron](/service-areas/katy/tamarron-handyman/), most requests are straightforward reach-in upgrades right after closing — swapping the single builder wire shelf for a real system before the first round of moving boxes gets unpacked. Walk-in pantries in newer Fulshear floor plans tend to get the same treatment in that first month, sized around what the family actually stocks. Cane Island homeowners more often pair closet systems with custom millwork elsewhere in the house, wanting the closet finish to match the rest of the room. Across established Katy neighborhoods, primary-closet refreshes are a common part of preparing a home for resale.
+In new-build communities like Elyson and [Sunterra](/service-areas/katy/sunterra-handyman/) or [Tamarron](/service-areas/katy/tamarron-handyman/), a closet often starts as one builder wire shelf, and the easiest time to swap it for a real system is before the moving boxes are unpacked. The same goes for the walk-in pantries in newer Fulshear floor plans, sized around what the family actually stocks. In a Cane Island house with custom millwork, send a photo of it so the closet finish can match. In established Katy neighborhoods, a closet refresh is one way to get a home ready for resale.
 
 ## Related services and next steps
 
-Want built-in, finished woodwork instead of a modular system? See [custom carpentry](/services/custom-carpentry/). Need kitchen or bath cabinetry instead? See [cabinet installation](/services/cabinet-installation/). Reclaiming garage space too? See [garage storage solutions](/services/garage-storage-solutions/). This service sits in [home upgrades and custom projects](/services/remodeling-and-upgrades/). Closet and pantry installs are available across [Katy](/service-areas/katy/), [Fulshear](/service-areas/fulshear/), and [Cypress](/service-areas/cypress/).
+Want a built-in outside the closet, such as a bookcase or a bench? See [custom carpentry](/services/custom-carpentry/). Need kitchen or bath cabinetry instead? See [cabinet installation](/services/cabinet-installation/). Reclaiming garage space too? See [garage storage solutions](/services/garage-storage-solutions/). This service sits in [home upgrades and custom projects](/services/remodeling-and-upgrades/). Closet and pantry installs are available across [Katy](/service-areas/katy/), [Fulshear](/service-areas/fulshear/), and [Cypress](/service-areas/cypress/).
 
 ## Ready for a free estimate?
 

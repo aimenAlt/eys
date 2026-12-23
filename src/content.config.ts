@@ -228,6 +228,10 @@ const projects = defineCollection({
           message: 'locationUrl must be a site path starting with /',
         })
         .optional(),
+      /** True only when a job record, the photo's own data or the customer proves the place. */
+      placeVerified: z.boolean().default(false),
+      /** Name on a Google review in src/data/homeRedesign.ts that is about this job. */
+      reviewAuthor: z.string().optional(),
       leadImage: imagePathSchema,
       leadAlt: z.string().min(1),
       images: z.array(projectImageSchema).min(1),

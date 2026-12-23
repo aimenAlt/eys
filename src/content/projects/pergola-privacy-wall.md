@@ -7,7 +7,7 @@ tags:
   - "exterior-carpentry"
   - "privacy-wall"
 featured: true
-featuredRank: 6
+featuredRank: 8
 dateVerified: false
 summary: "Dark-stained wood pergola with integrated privacy-slat wall framed over a concrete patio."
 scope:

@@ -1,4 +1,6 @@
 ---
+import { statSync } from 'node:fs';
+import { join } from 'node:path';
 import { getCollection, render } from 'astro:content';
 import ContentLayout from '../../layouts/ContentLayout.astro';
 import BreadcrumbNav from '../../components/seo/BreadcrumbNav.astro';
@@ -7,8 +9,9 @@ import CTASection from '../../components/home/CTASection.astro';
 import BeforeAfter from '../../components/projects/BeforeAfter.astro';
 import ProjectCard from '../../components/projects/ProjectCard.astro';
 import ProjectCTA from '../../components/projects/ProjectCTA.astro';
+import ProjectReview from '../../components/projects/ProjectReview.astro';
 import SiteImage from '../../components/ui/SiteImage.astro';
-import { absoluteUrl, site } from '../../data/business';
+import { absoluteUrl, resolveOgImage, site } from '../../data/business';
 import { breadcrumbList, webPage } from '../../data/schema';
 import { contentMaxClass, contentPaddingClass } from '../../data/layout';
 import { projectCategoryLabel } from '../../data/projectCategories';
@@ -51,16 +54,27 @@ const crumbs = [
   { name: data.title, url: canonical },
 ];
 
-const schemaGraph = [webPage(title, canonical, description), breadcrumbList(crumbs)];
+// The job's own photo. WhatsApp drops share pictures over 600 KB, so a page whose photo is heavier keeps the site's.
+const leadPhoto = resolveOgImage(data.leadImage);
+const schemaGraph = [webPage(title, canonical, description, leadPhoto), breadcrumbList(crumbs)];
+const share =
+  statSync(join(process.cwd(), 'public', data.leadImage)).size < 600_000
+    ? { ogImage: leadPhoto, ogImageAlt: data.leadAlt }
+    : {};
 
 // The link says what it leads to: "Curtain Installation", not "Related service".
 const services = await getCollection('services', ({ data: service }) => service.published === true);
 const serviceName =
   services.find((service) => data.serviceUrl === `/services/${service.data.slug}/`)?.data.title ?? 'Related service';
-const areaName = data.city || location;
+// A neighborhood path opens the neighborhood's page, so the button names the neighborhood.
+const opensNeighborhood = (data.locationUrl ?? '').split('/').filter(Boolean).length > 2;
+const areaName = (opensNeighborhood && data.neighborhood) || data.city || location;
 const completed = projectCompletedLabel(data);
 
-const supporting = data.images.filter((img) => img.src !== data.leadImage);
+// Each photo shows once: the pair keeps its captions, so its photos leave the grid.
+const paired = [data.beforeAfter?.beforeImage, data.beforeAfter?.afterImage];
+const captionOf = (src?: string) => data.images.find((img) => img.src === src)?.caption;
+const supporting = data.images.filter((img) => img.src !== data.leadImage && !paired.includes(img.src));
 const hasWorksheet =
   Boolean(data.problem) ||
   Boolean(data.constraints?.length) ||
@@ -70,7 +84,7 @@ const hasWorksheet =
   Boolean(data.result);
 ---
 
-<ContentLayout seo={{ title, description, canonical }} schemaGraph={schemaGraph}>
+<ContentLayout seo={{ title, description, canonical, ...share }} schemaGraph={schemaGraph}>
   <article>
 
     <header class="eys-page-hero eys-on-dark">
@@ -128,6 +142,8 @@ const hasWorksheet =
               afterAlt={data.beforeAfter.afterAlt}
               angleMatch={data.beforeAfter.angleMatch}
               beforeLabel={beforeLabelFor(data)}
+              beforeCaption={captionOf(data.beforeAfter.beforeImage)}
+              afterCaption={captionOf(data.beforeAfter.afterImage)}
             />
           </div>
         </section>
@@ -158,7 +174,7 @@ const hasWorksheet =
                       <figcaption class="p-4 text-sm text-neutral-600 bg-white">
                         {img.stage && (
                           <span class="text-xs font-bold uppercase text-brand-red mr-2">{img.stage}</span>
-                        )}
+                        )}{' '}
                         {img.caption}
                       </figcaption>
                     )}
@@ -166,6 +182,17 @@ const hasWorksheet =
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+      )
+    }
+
+    {
+      data.reviewAuthor && (
+        <section class="py-12 md:py-16 bg-brand-lightbg border-y border-brand-line" aria-labelledby="project-review-heading">
+          <div class:list={['mx-auto', contentMaxClass, contentPaddingClass]}>
+            <h2 id="project-review-heading" class="eys-h2 text-eys-ink mb-8">What the customer said</h2>
+            <ProjectReview author={data.reviewAuthor} class="max-w-3xl" />
           </div>
         </section>
       )
@@ -281,7 +308,7 @@ const hasWorksheet =
     <section class="py-12 md:py-14 bg-white border-t border-brand-line" aria-labelledby="project-story-heading">
       <div class:list={['mx-auto', contentMaxClass, contentPaddingClass]}>
         <h2 id="project-story-heading" class="eys-h2 text-eys-ink mb-6">
-          Project Details
+          About This Job
         </h2>
         <div class="prose prose-gray max-w-3xl">
           <Content />

@@ -7,7 +7,7 @@ tags:
   - "chandelier"
   - "high-ceiling"
 featured: true
-featuredRank: 5
+featuredRank: 7
 dateVerified: false
 summary: "Statement crystal chandelier installed and leveled on a high vaulted living-room ceiling."
 scope:
