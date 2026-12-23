@@ -6,8 +6,8 @@ seoTitle: "TV Mounting in Katy & Fulshear | EYS"
 metaDescription: "Request secure TV mounting, careful placement and visible-cable planning for living rooms, bedrooms and home offices across Katy and Fulshear."
 heroTitle: "TV Mounting in Katy & Fulshear"
 summary: "Clean, secure TV mounting for living rooms, bedrooms, media rooms, and fireplace walls."
-heroImage: "/images/projects/tv-niche-wall-linear-fireplace/eys-media-wall-lit-niche-tv-linear-fireplace-after-p039-01.jpg"
-heroImageAlt: "TV mounted on a media wall between lit display niches, above a linear electric fireplace"
+heroImage: "/images/services/tv-mounting-shelf-niches.jpg"
+heroImageAlt: "Large TV mounted on a white living-room wall between two niches with wood-look shelves, above a long wood-look bench"
 bookingType: "direct-book"
 primaryCTA: "Book TV Mounting"
 secondaryCTA: "Call Us"
@@ -121,7 +121,7 @@ Mounting puts a bracket and a screen on the wall you already have. A [media wall
 
 ## See our work and related services
 
-Browse related projects in our gallery: [marble & wood-slat feature wall](/our-work/marble-wood-slat-feature-wall/) and the broader [our work](/our-work/) collection. TV mounting sits under [installation and assembly](/services/installation-and-assembly/). Pair with [curtain installation](/services/curtain-installation/) or [furniture assembly](/services/furniture-assembly/) for a full move-in day.
+Browse finished TV walls in our gallery: a [TV between two shelf niches](/our-work/tv-between-shelf-niches/), [slats with a floating shelf](/our-work/slat-tv-wall-floating-shelf/), a [framed TV on black slats](/our-work/framed-tv-black-slats-console/), and the rest of [our work](/our-work/?category=tv-media-walls). TV mounting sits under [installation and assembly](/services/installation-and-assembly/). Pair with [curtain installation](/services/curtain-installation/) or [furniture assembly](/services/furniture-assembly/) for a full move-in day.
 
 ## Ready for a free estimate?
 

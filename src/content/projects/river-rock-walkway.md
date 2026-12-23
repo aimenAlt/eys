@@ -8,6 +8,9 @@ tags:
   - "outdoor"
 featured: false
 dateVerified: false
+city: "Fulshear"
+locationUrl: "/service-areas/fulshear/"
+placeVerified: true
 summary: "A stepping-stone walkway set in river rock, built through a tight side yard between the house and fence."
 result: "A concrete paver stepping-stone path set in river rock, connecting the front and back yards through a narrow side-yard passage."
 serviceUrl: "/services/outdoor-carpentry/"
@@ -16,15 +19,17 @@ leadAlt: "Concrete paver stepping-stone walkway set in river rock through a narr
 images:
   - src: "/images/projects/river-rock-walkway/eys-outdoor-carpentry-river-rock-stepping-stone-walkway-after-p045-01.jpg"
     alt: "Concrete paver stepping-stone walkway set in river rock through a narrow side yard"
-    caption: "The finished path, pavers set in river rock between the fence and the house."
-    stage: "after"
+    caption: "The path nearly done, with the sand still to be swept up."
+    stage: "during"
 publishable: true
 privacyReviewed: true
 published: true
-seoTitle: "River-Rock Stepping-Stone Walkway | EYS Handyman"
-metaDescription: "Concrete paver stepping-stone walkway set in river rock through a side yard, by Elevate Your Space Handyman."
+seoTitle: "River-Rock Stepping-Stone Path, Fulshear | EYS"
+metaDescription: "A stepping-stone path of concrete pavers set in river rock, through a narrow side yard between the house and the fence in Fulshear, Texas."
 ---
 
-A narrow side yard between the house and fence line got a real path instead of bare dirt: concrete pavers set as stepping stones, bedded in river rock over landscape fabric to keep weeds down and drainage moving. The path connects the front and back yards without tracking mud through either.
+A narrow side yard in Fulshear got a real path between the house and the fence: concrete pavers set as stepping stones in river rock, over landscape fabric that keeps weeds down and lets water drain. The plan called for about 60 feet of it. You can walk between the front and back yards without stepping in mud.
 
-See more outdoor work under [outdoor carpentry](/services/outdoor-carpentry/) in our [gallery](/our-work/?category=outdoor-projects).
+It was part of the same job as this [pergola and privacy wall](/our-work/pergola-privacy-wall/).
+
+See [outdoor carpentry](/services/outdoor-carpentry/), or more [outdoor projects](/our-work/?category=outdoor-projects) in our gallery.

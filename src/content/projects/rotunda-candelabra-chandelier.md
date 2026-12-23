@@ -7,7 +7,8 @@ tags:
   - "light-fixture"
   - "high-ceiling"
 featured: false
-dateVerified: false
+date: 2025-08-28
+dateVerified: true
 summary: "A candelabra-style chandelier hung high in a tiered domed rotunda ceiling above a curved staircase."
 result: "A black candelabra chandelier centered in a tiered, stepped domed ceiling two stories above a curved staircase, installed from rolling scaffolding."
 serviceUrl: "/services/electrical-services/"

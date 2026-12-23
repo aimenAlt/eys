@@ -130,7 +130,7 @@ assert.deepEqual(serviceProjectTags['painting'], ['room-painting', 'accent-wall'
   for (const [service, leads] of Object.entries(serviceProjectLeads)) {
     for (const slug of leads) assert.ok(liveSlugs.includes(slug), `${service} leads with "${slug}", which is not a live project`);
   }
-  // A page's photo pair is a live job that has one, and that the page would list anyway.
+  // A page's photo pair is a live job that has one, and that is about that page's own work.
   const jobs = live.map((text) => ({
     data: {
       slug: text.match(/^slug: "(.*)"$/m)?.[1] ?? '',
@@ -141,25 +141,28 @@ assert.deepEqual(serviceProjectTags['painting'], ['room-painting', 'accent-wall'
   for (const [service, slug] of Object.entries(servicePairs)) {
     const text = live[liveSlugs.indexOf(slug)];
     assert.ok(text?.includes('\nbeforeAfter:\n'), `${service}: ${slug} has no before-and-after pair`);
-    assert.ok(slugs(matchProjectsForService(service, jobs, 7)).includes(slug), `${service} does not list ${slug}`);
+    assert.ok(slugs(matchProjectsForService(service, jobs, jobs.length)).includes(slug), `${service} does not list ${slug}`);
   }
   for (const [service, tags] of Object.entries(serviceProjectTags)) {
     for (const tag of tags) {
       assert.ok(live.some((text) => text.includes(`  - "${tag}"\n`)), `${service}: no live project has the tag "${tag}"`);
     }
   }
-  // A town on a page needs a record. These four were live before that rule and wait for the owner's answer.
+  // A town on a page needs a record. These three were live before that rule and wait for the owner's answer.
   const waiting = new Set([
     'marble-wood-slat-feature-wall',
     'sage-kitchen-remodel',
-    'understair-curved-shelving',
     'vaulted-crystal-chandelier',
   ]);
   for (const [i, text] of live.entries()) {
     if (!/^(?:city|neighborhood|locationUrl): /m.test(text)) continue;
     const slug = liveSlugs[i] ?? '';
     assert.ok(/^placeVerified: true$/m.test(text) || waiting.has(slug), `${slug} names a town, but placeVerified is not true`);
-    // and the page it points at exists.
+    // and the page it points at exists. A proven town we have no page for (Spring, Hockley) points nowhere.
+    if (!/^locationUrl: /m.test(text)) {
+      assert.ok(/^city: /m.test(text) && !waiting.has(slug), `${slug}: a town without a page must be proven`);
+      continue;
+    }
     const [, city, area] = text.match(/^locationUrl: "\/service-areas\/([a-z-]+)\/(?:([a-z-]+)\/)?"$/m) ?? [];
     const pages = join(dir, '..', area ? 'communities' : 'service-areas');
     assert.ok(

@@ -73,28 +73,23 @@ export const cityHeroImages: Record<string, string> = {
 /**
  * LICENSED STOCK — NOT EYS's OWN WORK.
  *
- * Four service pages have no EYS photograph of that work yet, and were shipping
- * the branded placeholder. These are Pexels photographs, verified individually
+ * One service page still has no EYS photograph of that work and was shipping the
+ * branded placeholder. This is a Pexels photograph, verified
  * against the frame before use and confirmed "Free to use" under the Pexels
  * License (commercial use permitted, no attribution required), checked
- * 2026-09-13. They are ILLUSTRATION, not proof: alt text must describe what is
- * in the frame and must never imply EYS built or installed it. Replace each one
+ * 2026-09-13. It is ILLUSTRATION, not proof: alt text must describe what is
+ * in the frame and must never imply EYS built or installed it. Replace it
  * as soon as a real job photo exists.
  *
  *   after-hours-repairs      pexels.com/photo/5691693  (Faceless man repairing door in room)
- *   furniture-assembly       pexels.com/photo/5805494  (Hammer, screwdrivers and assembly instructions)
- *   limewash-walls           pexels.com/photo/27522843 (Studio with limewash textured walls and wood armchair)
  *
- * The furniture-assembly instruction sheet is printed in Portuguese — illegible at
- * hero size, carries no brand or claim, and is deliberately kept. Not a defect.
+ * Furniture assembly and limewash used stock until 23 Dec 2026. Both now show EYS jobs.
  *
  * Still on the placeholder and needing a real photo from Eyad:
  *   grab-bar-installation, babyproofing-child-safety
  */
 const licensedStockHeroImages: Record<string, string> = {
   'after-hours-repairs': '/images/services/after-hours-repairs.jpg',
-  'furniture-assembly': '/images/services/furniture-assembly.jpg',
-  'limewash-walls': '/images/services/limewash-walls.jpg',
 };
 
 /** EYS's own project photography, except where merged from the stock block below. */
@@ -103,7 +98,9 @@ export const serviceHeroImages: Record<string, string> = {
   // EYS's own pergola project photo, resized for hero use.
   'outdoor-carpentry': '/images/services/outdoor-carpentry.jpg',
   'handyman-to-do-list': '/images/services/general-handyman.jpg',
-  'tv-mounting': '/images/services/tv-mounting.jpg',
+  'tv-mounting': '/images/services/tv-mounting-shelf-niches.jpg',
+  'furniture-assembly': '/images/services/furniture-assembly-sofa.jpg',
+  'limewash-walls': '/images/services/limewash-look-fireplace-wall.jpg',
   'ceiling-fan-installation': '/images/services/ceiling-fan.jpg',
   'general-handyman-services': '/images/services/general-handyman.jpg',
   'drywall-repair': '/images/services/drywall-repair.jpg',
@@ -119,7 +116,7 @@ export const serviceHeroImages: Record<string, string> = {
   'curtain-installation': '/images/services/curtain-install.jpg',
   'media-walls': '/images/services/media-walls.jpg',
   'closet-shelving-organization': '/images/services/closet-shelving-organization.jpg',
-  'wallpaper-accent-wall-installation': '/images/services/wallpaper-accent-wall-installation.jpg',
+  'wallpaper-accent-wall-installation': '/images/services/wallpaper-floral-wall.jpg',
   'picture-hanging-floating-shelves': '/images/services/picture-hanging-floating-shelves.jpg',
   'babyproofing-child-safety': '/images/services/babyproofing-child-safety.jpg',
   'garage-storage-solutions': '/images/services/garage-storage-solutions.jpg',

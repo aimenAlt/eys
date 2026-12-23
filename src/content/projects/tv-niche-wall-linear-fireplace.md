@@ -8,7 +8,9 @@ tags:
   - "tv-mounting"
   - "before-after"
 featured: false
-dateVerified: false
+date: 2025-02-20
+dateVerified: true
+reviewAuthor: "Patrice Plustache"
 summary: "A full-height media wall with lit display niches framing a mounted TV over a linear electric fireplace."
 result: "A floor-to-ceiling media wall with twelve lit niches framing a wall-mounted TV, set above a linear electric fireplace."
 serviceUrl: "/services/custom-carpentry/"
@@ -44,4 +46,4 @@ This media wall runs floor to ceiling: twelve lit display niches surround a cent
 
 It started as metal framing on a two-story living room wall, with scaffolding to reach the top. The niches, the recess for the TV and the opening for the fireplace came next, then the lights, the dark backs and the TV.
 
-See more [media wall](/services/custom-carpentry/) builds in our [gallery](/our-work/?category=tv-media-walls).
+See more [media wall](/services/media-walls/) builds in our [gallery](/our-work/?category=tv-media-walls).

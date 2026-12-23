@@ -60,14 +60,30 @@ Detail pages: `/our-work/{slug}/`
   (`/service-areas/katy/cinco-ranch-handyman/`) also puts the job on its city page
 - `placeVerified` — true only when a job record, the photo's own location data or the
   customer proves the place; these jobs come first on city pages
-- `reviewAuthor` — a name in `homeReviews` whose Google review is about this job; the
-  quote shows on the project page and on its city and neighborhood pages
-- `date`, `dateVerified`
+- `reviewAuthor` — a name in `jobReviews` (`src/data/jobReviews.ts`) or `homeReviews` whose
+  Google review is about this job; the quote shows on the project page. A service, city or
+  neighborhood page shows one quote, from the first of its job cards that has one. Match a review to a job by the customer's own photos or the
+  job record, copy the words exactly, and record the stars that customer gave
+- `date`, `dateVerified` — true only when the month comes from the job record or from the
+  camera record inside a photo of the finished work, never from the day a photo was posted
 - `scope[]` — bullet list on detail page
 - `serviceUrl` — e.g. `/services/custom-carpentry/`
-- `beforeAfter` — labeled before/after pair. It also shows on the service page of the
-  first matching job that has one, so use two photos of the same spot
+- `beforeAfter` — labeled before/after pair. It also shows on a service page when
+  `servicePairs` (`src/utils/projectMatch.ts`) names the job, so use two photos of the same spot. `frame: "portrait"`
+  shows two upright photos whole instead of cutting them to 4:3
+- `images[].frame: "portrait"` — the same, for one upright photo
 - `seoTitle`, `metaDescription`
+
+## Where the photos come from
+
+- The July 2026 library and the WhatsApp folder outside git, and EYS's public Google profile
+  (the "By owner" tab). Only photos EYS posted itself; never a customer's.
+- Read the camera record before anything else (`DateTimeOriginal`): Google keeps it, and it
+  is what matches a photo to a job record.
+- Two photos of similar work are not a before and after until a fixed object matches: a
+  window, a vent, an outlet. Two closets that looked like one pair were two sections.
+- Cover a TV screen edge to edge if it shows a person or a broadcast, and look at the result
+  enlarged. Crop out names, faces, address labels and medicine.
 
 ## Design notes
 
@@ -87,6 +103,6 @@ Documented for maintainers:
 
 - `npm run check` / `npm run build`: pass (gallery pages + 8 project detail routes).
 - Progressive enhancement: index cards are `<a href="/our-work/{slug}/">`; JS opens native `<dialog>` for same-tab clicks.
-- Empty categories (currently `repairs-improvements`) are omitted from filter chips.
+- Empty categories are omitted from filter chips.
 - Manual checks recommended after deploy: keyboard Esc/arrows in dialog, no-JS detail pages, `prefers-reduced-motion`, ~320px width, Safari `<dialog>`.
 - Lighthouse: spot-check on preview when convenient; record scores here when available.

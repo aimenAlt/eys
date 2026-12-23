@@ -8,6 +8,8 @@ interface Props {
   afterImage: string;
   afterAlt: string;
   angleMatch?: 'exact' | 'similar' | 'different';
+  /** Two upright photos: show them whole instead of cut to 4:3. */
+  frame?: 'portrait';
   /** "During" when the first photo was taken while the work was under way. */
   beforeLabel?: 'Before' | 'During';
   beforeCaption?: string;
@@ -21,11 +23,16 @@ const {
   afterImage,
   afterAlt,
   angleMatch = 'similar',
+  frame,
   beforeLabel = 'Before',
   beforeCaption,
   afterCaption,
   id = 'before-after',
 } = Astro.props;
+
+const upright = frame === 'portrait';
+const size = upright ? { width: 900, height: 1200 } : { width: 800, height: 600 };
+const photoClass = ['w-full object-cover', upright ? 'aspect-[3/4]' : 'aspect-[4/3]'].join(' ');
 
 const note =
   angleMatch === 'different'
@@ -76,10 +83,9 @@ const note =
       <SiteImage
         src={imageOrPlaceholder(beforeImage)}
         alt={beforeAlt}
-        width={800}
-        height={600}
+        {...size}
         sizes="(max-width: 768px) 100vw, 640px"
-        class="w-full aspect-[4/3] object-cover"
+        class={photoClass}
       />
       {beforeCaption && <figcaption class="grow p-4 text-sm text-neutral-600 bg-white">{beforeCaption}</figcaption>}
     </figure>
@@ -88,10 +94,9 @@ const note =
       <SiteImage
         src={imageOrPlaceholder(afterImage)}
         alt={afterAlt}
-        width={800}
-        height={600}
+        {...size}
         sizes="(max-width: 768px) 100vw, 640px"
-        class="w-full aspect-[4/3] object-cover"
+        class={photoClass}
       />
       {afterCaption && <figcaption class="grow p-4 text-sm text-neutral-600 bg-white">{afterCaption}</figcaption>}
     </figure>

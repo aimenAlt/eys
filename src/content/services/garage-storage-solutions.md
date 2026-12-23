@@ -7,7 +7,7 @@ metaDescription: "Overhead racks, wall-mounted shelving, and garage organization
 heroTitle: "Garage Storage Solutions in Katy & Fulshear"
 summary: "Overhead storage racks, wall-mounted shelving, and slat-wall organization systems that get bikes, seasonal decor, and gear off the garage floor."
 heroImage: "/images/services/garage-storage-solutions.jpg"
-heroImageAlt: "Overhead garage storage rack with wood framing and bike hoist installed above a garage wall"
+heroImageAlt: "Garage with a long wood shelf on 2x4 brackets high on the wall and a wire rack of bins overhead"
 bookingType: "quote-request"
 primaryCTA: "Book Garage Storage"
 secondaryCTA: "Call Us"

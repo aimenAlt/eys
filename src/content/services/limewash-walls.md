@@ -5,9 +5,9 @@ published: true
 seoTitle: "Limewash Wall Painting | Katy & Fulshear | EYS"
 metaDescription: "Limewash accent and feature walls for Katy and Fulshear homes — a soft, breathable, matte mineral finish. Free estimate before we schedule."
 heroTitle: "Limewash Walls — A Soft, Textured Mineral Finish"
-summary: "A breathable, matte, mineral-based wall finish with a soft cloud-like texture that regular paint doesn't replicate — applied to accent walls, feature walls, and full rooms."
-heroImage: "/images/services/limewash-walls.jpg"
-heroImageAlt: "A room with warm limewashed plaster walls in cream and tan tones, with a wood-frame leather sling chair"
+summary: "A soft, matte, cloud-like wall finish, in true mineral limewash or in limewash-look paint. For accent walls, feature walls and full rooms."
+heroImage: "/images/services/limewash-look-fireplace-wall.jpg"
+heroImageAlt: "Tall fireplace wall in dark gray limewash-look paint, with a mounted TV and a stained wood mantel"
 bookingType: "quote-request"
 primaryCTA: "Get a Limewash Quote"
 secondaryCTA: "Call Us"
@@ -40,7 +40,7 @@ faqs:
     answer: "Yes. Wall photos, dimensions, and the look you're going for are enough for a free estimate."
 ---
 
-Limewash has become a popular alternative to standard paint for homeowners who want a softer, more textured, more organic-looking wall than a flat acrylic finish can give. Elevate Your Space applies limewash accent and feature walls in Katy and Fulshear, with the same surface prep discipline we use for wallpaper and painted accent walls.
+Limewash gives a wall a softer, cloudier look than flat paint. The wall in the photo at the top of this page is limewash-look paint, which we explain below. Elevate Your Space applies limewash accent and feature walls in Katy and Fulshear, with the same surface prep discipline we use for wallpaper and painted accent walls.
 
 ## Who this service is for
 
@@ -52,6 +52,8 @@ Limewash has become a popular alternative to standard paint for homeowners who w
 ## What goes into a limewash wall
 
 Limewash is a mineral-based finish, not standard paint, and it behaves differently — coverage, drying, and coat count all depend on the wall's existing texture and the look you want. Most houses in Katy and Fulshear were finished with textured builder walls that benefit from being floated smoother first, the same prep wallpaper needs, so the limewash texture reads intentionally rather than uneven. We scope surface prep, coat count, and pigment as part of the estimate rather than treating every wall the same.
+
+There is also limewash-look paint, which gives a similar soft, cloudy finish without the lime. We used it on this [20-foot fireplace wall in Hockley](/our-work/limewash-fireplace-wall-mantel-tv/). Tell us which one you want. If you are not sure, send a picture of the look you like and we will tell you which one to use.
 
 ## Related services and next steps
 
