@@ -44,7 +44,7 @@ faqs:
   - question: "Do you build custom mudrooms or drop-zones?"
     answer: "Absolutely. Custom carpentry is one of our core specialties, perfect for keeping kids' gear organized after a day at the park."
   - question: "Can you install heavy chandeliers in two-story entryways?"
-    answer: "We can help coordinate appropriate licensed trade support when the project requires scaffolding or complex high-voltage electrical work."
+    answer: "We can help coordinate appropriate licensed trade support when the project requires scaffolding or complex electrical work."
   - question: "Do you service all the villages in Bridgeland?"
     answer: "Yes, we serve Lakeland, Parkland, Prairieland, and the rapidly growing Creekland Village."
   - question: "How do you handle TV mounting on custom stone fireplaces?"

@@ -43,7 +43,9 @@ export function googleReviewCountDisplay(count: number = googleReviews.count): s
  */
 export const socialProfiles = {
   facebook: 'https://www.facebook.com/profile.php?id=61558074716141',
-  instagram: 'https://www.instagram.com/eys_handyman/',
+  // Instagram answers 200 for a handle that no longer exists, so a link checker
+  // cannot catch a rename: open it. eys_handyman was dead when read 2026-12-22.
+  instagram: 'https://www.instagram.com/eyshandyman/',
   yelp: 'https://www.yelp.com/biz/elevate-your-space-handyman-katy',
   // The Nextdoor page the business login manages: right phone, address hidden.
   // Two older duplicate pages exist (aimenAlt/eys#42); do not link to them.
